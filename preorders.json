@@ -196,7 +196,7 @@
       "date": "2026-11-29", "time": "18:30", "guests": 26,
       "name": "Helen C. (Hamiltons)",
       "alerts": ["Andy J.: nut allergy"],
-      "notes": ["Chris J. confirmed lobster ravioli for his starter, replacing the platter. Check it matches the ravioli on the set menu.", "Libby N. and Richard N. have steak only, without prawns.", "Dawn F., Rachael T. and Helen W. have no starter on the sheet.", "Ben C. has no dessert."],
+      "notes": ["Chris J. is having ravioli for his starter, replacing the platter.", "Libby N. and Richard N. have steak only, without prawns.", "Dawn F., Rachael T. and Helen W. have no starter on the sheet.", "Ben C. has no dessert."],
       "changes": ["25 Nov: Sarah N. swapped Ravioli for Burrata."],
       "courses": [
         { "course": "Starters", "items": [
@@ -204,9 +204,8 @@
           { "qty": 4, "dish": "Burrata", "guests": ["Liz L.", "Libby N.", "Louise T.", "Sarah N."] },
           { "qty": 3, "dish": "Calamari fritti", "guests": ["Tom C.", "Robbie C.", "Mia W."] },
           { "qty": 1, "dish": "Carpaccio", "guests": ["Jess B."] },
-          { "qty": 1, "dish": "Lobster ravioli", "guests": ["Chris J."] },
           { "qty": 1, "dish": "Prawn cocktail", "guests": ["Andy H."] },
-          { "qty": 10, "dish": "Ravioli", "guests": ["Anna H.", "Helen C.", "Gurd K.", "Andy J. [NUT ALLERGY]", "Jin A.", "Lauren B.", "Bukola", "Mall P.", "Ruth", "Amy"] }
+          { "qty": 11, "dish": "Ravioli", "guests": ["Anna H.", "Helen C.", "Gurd K.", "Chris J.", "Andy J. [NUT ALLERGY]", "Jin A.", "Lauren B.", "Bukola", "Mall P.", "Ruth", "Amy"] }
         ]},
         { "course": "Mains", "items": [
           { "qty": 4, "dish": "Chicken", "guests": ["Andy H.", "Dawn F.", "Rachael T.", "Sarah N."] },
