@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -168,7 +168,7 @@
       "date": "2026-11-28", "time": "20:15", "guests": 10,
       "name": "Lisa P.",
       "alerts": ["#1: gluten, garlic, onion and mushroom intolerance"],
-      "notes": ["Booking reduced from 16 to 10 guests. Gemma amended the numbers.", "Dish counts only; no guest names given. #1 is the guest with the gluten, garlic and onion intolerance.", "#1 ordered a gluten-free Pizza prosciutto e rucola, but Fiume cannot do gluten-free pizza. Lisa has now chosen a gluten-free Pasta pollo Alfredo with no onion, garlic or mushrooms. Gemma has not yet replied to confirm.", "#1's Mozzarella caprese is dressed with olive oil only.", "No desserts on the pre-order."],
+      "notes": ["Booking reduced from 16 to 10 guests. Gemma amended the numbers.", "Dish counts only; no guest names given. #1 is the guest with the gluten, garlic and onion intolerance.", "#1 ordered a gluten-free Pizza prosciutto e rucola, but Fiume cannot do gluten-free pizza. Lisa has now chosen a gluten-free Pasta pollo Alfredo with no onion, garlic or mushrooms. Gemma confirmed on 27 Nov and will make sure there is no onion, garlic or mushrooms.", "#1's Mozzarella caprese is dressed with olive oil only.", "No desserts on the pre-order."],
       "changes": ["27 Nov: #1 swapped the gluten-free Pizza prosciutto e rucola (not available) for a gluten-free Pasta pollo Alfredo with no onion, garlic or mushrooms."],
       "courses": [
         { "course": "Starters", "items": [
