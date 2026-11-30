@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -226,21 +226,22 @@
     },
     {
       "id": "2026-12-01-1500-emma-w",
-      "date": "2026-12-01", "time": "15:00", "guests": 13,
+      "date": "2026-12-01", "time": "15:00", "guests": 12,
       "name": "Emma W. (OSB Group)",
       "alerts": [],
-      "notes": ["Christmas set menu.", "One more guest was added; Gemma amended the numbers to 13.", "Jagdeep K. has no starter.", "Abiodun A. would like the steak medium well rather than medium rare. David O.'s steak: cooking not given, set menu default is medium rare."],
+      "notes": ["Christmas set menu.", "One more guest was added; Gemma amended the numbers to 13. Louise D. has since dropped out (ill), so now 12.", "Jagdeep K. has no starter.", "Abiodun A. would like the steak medium well rather than medium rare. David O.'s steak: cooking not given, set menu default is medium rare."],
+      "changes": ["30 Nov: Louise D. is ill and cannot attend. Removed her Prawns, Salmon and Tiramisu; now 12 guests."],
       "courses": [
         { "course": "Starters", "items": [
           { "qty": 2, "dish": "Arancini", "guests": ["Clair V.", "Ellie B."] },
           { "qty": 1, "dish": "Beef carpaccio", "guests": ["Peter O."] },
           { "qty": 3, "dish": "Bruschetta", "guests": ["Matt C.", "Lauren L.", "Louise H."] },
-          { "qty": 5, "dish": "Prawns", "guests": ["Emma W.", "Louise D.", "Semilore A.", "David O.", "Abiodun A."] },
+          { "qty": 4, "dish": "Prawns", "guests": ["Emma W.", "Semilore A.", "David O.", "Abiodun A."] },
           { "qty": 1, "dish": "Pulled pork", "guests": ["Eva J."] }
         ]},
         { "course": "Mains", "items": [
           { "qty": 4, "dish": "Chicken breast", "guests": ["Matt C.", "Emma W.", "Lauren L.", "Clair V."] },
-          { "qty": 5, "dish": "Salmon", "guests": ["Eva J.", "Louise H.", "Louise D.", "Semilore A.", "Peter O."] },
+          { "qty": 4, "dish": "Salmon", "guests": ["Eva J.", "Louise H.", "Semilore A.", "Peter O."] },
           { "qty": 2, "dish": "Short pasta with mushrooms (V)", "guests": ["Jagdeep K.", "Ellie B."] },
           { "qty": 1, "dish": "Steak", "guests": ["David O."] },
           { "qty": 1, "dish": "Steak (medium well)", "guests": ["Abiodun A."] }
@@ -248,7 +249,7 @@
         { "course": "Desserts", "items": [
           { "qty": 5, "dish": "Cheesecake of the day", "guests": ["Emma W.", "Lauren L.", "Semilore A.", "Clair V.", "Peter O."] },
           { "qty": 2, "dish": "Profiteroles", "guests": ["Jagdeep K.", "David O."] },
-          { "qty": 6, "dish": "Tiramisu", "guests": ["Matt C.", "Eva J.", "Louise H.", "Louise D.", "Ellie B.", "Abiodun A."] }
+          { "qty": 5, "dish": "Tiramisu", "guests": ["Matt C.", "Eva J.", "Louise H.", "Ellie B.", "Abiodun A."] }
         ]}
       ]
     },
@@ -510,8 +511,8 @@
       "date": "2026-12-05", "time": "20:30", "guests": 21,
       "name": "Gemma H.",
       "alerts": [],
-      "notes": ["Guest names requested. Numbers follow the guest order in the submitted sheet.", "Email confirms 5 December. The spreadsheet tab is labelled 7 December.", "One more guest has pulled out, so 21 guests. Not yet known which one, so all 22 sheet orders are still listed. Two more may drop out because of a funeral (19 at worst). Gemma H. will now send the final list with names on Tuesday 1 Dec (one set of parents still sorting childcare).", "Gemma H. would like to pop in and pay for the food in advance, so only drinks are paid on the night."],
-      "changes": ["26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.", "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet."],
+      "notes": ["Guest names requested. Numbers follow the guest order in the submitted sheet.", "Email confirms 5 December. The spreadsheet tab is labelled 7 December.", "One more guest has pulled out, so 21 guests. Not yet known which one, so all 22 sheet orders are still listed. Two more may drop out because of a funeral (19 at worst). Gemma H. will now send the final list with names on Tuesday 1 Dec (one set of parents still sorting childcare).", "Gemma H. would like to pop in and pay for the food in advance, so only drinks are paid on the night. She will come in around midday on Tuesday 1 Dec to pay and bring the final spreadsheet with names and orders."],
+      "changes": ["26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.", "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet.", "30 Nov: Gemma H. will come in around midday on Tuesday 1 Dec to pay for the food and bring the final spreadsheet; Gemma agreed. No dishes changed yet."],
       "courses": [
         { "course": "Starters", "items": [
           { "qty": 6, "dish": "Arancini", "guests": ["#4", "#5", "#6", "#7", "#12", "#22"] },
