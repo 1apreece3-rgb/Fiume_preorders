@@ -449,6 +449,15 @@
       ]
     },
     {
+      "id": "2026-12-03-1830-sarah-h",
+      "date": "2026-12-03", "time": "18:30", "guests": 0,
+      "name": "Sarah H. (SHINE Academies)",
+      "guestsLabel": "guests (number to check)",
+      "alerts": [],
+      "notes": ["Pre-order form arrived on 1 Dec as a scanned PDF that could not be read here, so no dishes or guest count are listed yet. Please check the email from Sarah (subject \"Booking pre-order form please - Sarah - 03/12/2026 6:30pm\") and enter the order by hand.", "Time to check: the email subject says 18:30 but the PDF file name says 4:30pm, and Gemma's reply says Thursday afternoon.", "Marie does not want a starter; the group asked for a carpaccio for the table to share instead."],
+      "courses": []
+    },
+    {
       "id": "2026-12-04-2000-chloe-b",
       "date": "2026-12-04", "time": "20:00", "guests": 13,
       "name": "Chloe B.",
@@ -589,6 +598,14 @@
           { "qty": 7, "dish": "Tiramisu", "guests": ["James", "Caitlin", "Marie", "Mollie", "Josh", "Krishna", "Sapphire"] }
         ]}
       ]
+    },
+    {
+      "id": "2026-12-11-1715-jay-c",
+      "date": "2026-12-11", "time": "17:15", "guests": 10,
+      "name": "Jay C.",
+      "alerts": [],
+      "notes": ["Pre-order form arrived on 1 Dec as a handwritten scanned PDF that could not be read here, so no dishes are listed yet. Please check the email from Jay (subject \"Fw: Your scanned document\") and enter the order by hand.", "Gemma confirmed receipt of the pre-order on 1 Dec."],
+      "courses": []
     },
     {
       "id": "2026-12-12-1645-mollie-h",
