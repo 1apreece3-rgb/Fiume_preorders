@@ -297,24 +297,24 @@
       "date": "2026-12-01", "time": "20:15", "guests": 7,
       "name": "Francesca K. (People Team)",
       "alerts": [],
-      "notes": ["Rachel and Sarah cancelled by phone on 1 Dec, so now 7 guests."],
-      "changes": ["1 Dec: Rachel and Sarah cancelled (phoned in). Removed Rachel's Pork arancini balls, Fillet of salmon and Cheesecake, and Sarah's Mushroom and mozzarella crêpe, Chicken and Profiteroles; now 7 guests."],
+      "notes": ["Rachel and Anne did not come, so now 7 guests. Sarah is here."],
+      "changes": ["1 Dec: Rachel and Sarah cancelled (phoned in). Removed Rachel's Pork arancini balls, Fillet of salmon and Cheesecake, and Sarah's Mushroom and mozzarella crêpe, Chicken and Profiteroles; now 7 guests.", "1 Dec: Correction, Sarah came and Anne did not. Put back Sarah's Mushroom and mozzarella crêpe, Chicken and Profiteroles; removed Anne's Bruschetta, Fillet of salmon and Cheesecake. Still 7 guests."],
       "courses": [
         { "course": "Starters", "items": [
           { "qty": 1, "dish": "Beef carpaccio", "guests": ["Francesca"] },
           { "qty": 1, "dish": "Breaded prawns", "guests": ["Kelly"] },
-          { "qty": 3, "dish": "Bruschetta", "guests": ["Kal", "Lorraine", "Anne"] },
-          { "qty": 1, "dish": "Mushroom and mozzarella crêpe", "guests": ["Tricia"] },
+          { "qty": 2, "dish": "Bruschetta", "guests": ["Kal", "Lorraine"] },
+          { "qty": 2, "dish": "Mushroom and mozzarella crêpe", "guests": ["Tricia", "Sarah"] },
           { "qty": 1, "dish": "Pork arancini balls", "guests": ["Tracy"] }
         ]},
         { "course": "Mains", "items": [
-          { "qty": 2, "dish": "Chicken", "guests": ["Kal", "Tricia"] },
-          { "qty": 3, "dish": "Fillet of salmon", "guests": ["Anne", "Tracy", "Francesca"] },
+          { "qty": 3, "dish": "Chicken", "guests": ["Kal", "Tricia", "Sarah"] },
+          { "qty": 2, "dish": "Fillet of salmon", "guests": ["Tracy", "Francesca"] },
           { "qty": 2, "dish": "Mushroom and walnut pasta", "guests": ["Lorraine", "Kelly"] }
         ]},
         { "course": "Desserts", "items": [
-          { "qty": 2, "dish": "Cheesecake", "guests": ["Kal", "Anne"] },
-          { "qty": 2, "dish": "Profiteroles", "guests": ["Tricia", "Tracy"] },
+          { "qty": 1, "dish": "Cheesecake", "guests": ["Kal"] },
+          { "qty": 3, "dish": "Profiteroles", "guests": ["Tricia", "Tracy", "Sarah"] },
           { "qty": 3, "dish": "Tiramisu", "guests": ["Lorraine", "Kelly", "Francesca"] }
         ]}
       ]
