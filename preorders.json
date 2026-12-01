@@ -255,14 +255,14 @@
     },
     {
       "id": "2026-12-01-1845-paul-b",
-      "date": "2026-12-01", "time": "18:45", "guests": 16,
+      "date": "2026-12-01", "time": "18:45", "guests": 15,
       "name": "Paul B. (Team Dinner)",
       "alerts": ["Carolyn D.: peanut allergy", "Karen B.: fish allergy, including crustaceans", "Sandeep: gluten intolerance"],
-      "notes": ["Booking reduced from 18 to 16 guests (Paul's email, 27 Nov).", "Table back by 21:15.", "Sandeep would like Calamari fritti if it can be made gluten free; if not, Crespella ai funghi. Confirm with the kitchen, and check his Scallopina ai funghi can be made gluten free.", "Mark C.'s rib eye: cooking not given, ask on the night.", "No desserts on the pre-order."],
+      "notes": ["Booking reduced from 18 to 16 guests (Paul's email, 27 Nov), then to 15 when Calvin dropped out on 1 Dec. Gemma amended the numbers.", "Table back by 21:15.", "Sandeep would like Calamari fritti if it can be made gluten free; if not, Crespella ai funghi. Confirm with the kitchen, and check his Scallopina ai funghi can be made gluten free.", "Mark C.'s rib eye: cooking not given, ask on the night.", "No desserts on the pre-order."],
+      "changes": ["1 Dec: Calvin dropped out. Removed his Bruschetta al pomodoro starter and Pasta con agnello brasato; now 15 guests."],
       "courses": [
         { "course": "Starters", "items": [
           { "qty": 4, "dish": "Arancine con pulled pork", "guests": ["Tiffany G.", "Karen B. [FISH ALLERGY]", "Lia G.", "Neil T."] },
-          { "qty": 1, "dish": "Bruschetta al pomodoro", "guests": ["Calvin"] },
           { "qty": 2, "dish": "Calamari fritti", "guests": ["Mark C.", "Gary D."] },
           { "qty": 1, "dish": "Calamari fritti, gluten free if possible (otherwise Crespella ai funghi) [CHECK]", "guests": ["Sandeep [GF]"] },
           { "qty": 3, "dish": "Carpaccio di bresaola", "guests": ["Carolyn D. [PEANUT ALLERGY]", "Mark W.", "Shaun G."] },
@@ -276,7 +276,6 @@
           { "qty": 3, "dish": "Lasagna al forno", "guests": ["Karen B. [FISH ALLERGY]", "Kully", "Lia G."] },
           { "qty": 1, "dish": "Pasta alla bolognese", "guests": ["Carolyn D. [PEANUT ALLERGY]"] },
           { "qty": 1, "dish": "Pasta alla genovese", "guests": ["Paul B."] },
-          { "qty": 1, "dish": "Pasta con agnello brasato", "guests": ["Calvin"] },
           { "qty": 1, "dish": "Pasta con salsiccia piccante", "guests": ["Neil T."] },
           { "qty": 1, "dish": "Pasta pollo Alfredo", "guests": ["Shaun G."] },
           { "qty": 1, "dish": "Pesce spada alla pizzaiola", "guests": ["Mark W."] },
@@ -512,8 +511,8 @@
       "date": "2026-12-05", "time": "20:30", "guests": 21,
       "name": "Gemma H.",
       "alerts": [],
-      "notes": ["Guest names requested. Numbers follow the guest order in the submitted sheet.", "Email confirms 5 December. The spreadsheet tab is labelled 7 December.", "One more guest has pulled out, so 21 guests. Not yet known which one, so all 22 sheet orders are still listed. Two more may drop out because of a funeral (19 at worst). Gemma H. will now send the final list with names on Tuesday 1 Dec (one set of parents still sorting childcare).", "Gemma H. would like to pop in and pay for the food in advance, so only drinks are paid on the night. She will come in around midday on Tuesday 1 Dec to pay and bring the final spreadsheet with names and orders."],
-      "changes": ["26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.", "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet.", "30 Nov: Gemma H. will come in around midday on Tuesday 1 Dec to pay for the food and bring the final spreadsheet; Gemma agreed. No dishes changed yet."],
+      "notes": ["Guest names requested. Numbers follow the guest order in the submitted sheet.", "Email confirms 5 December. The spreadsheet tab is labelled 7 December.", "One more guest has pulled out, so 21 guests. Not yet known which one, so all 22 sheet orders are still listed. Two more may drop out because of a funeral (19 at worst). Gemma H. will now send the final list with names on Tuesday 1 Dec (one set of parents still sorting childcare).", "Gemma H. would like to pop in and pay for the food in advance, so only drinks are paid on the night. She will come in around midday on Tuesday 1 Dec to pay and bring the final spreadsheet with names and orders.", "The final list with names and orders was sent on 1 Dec as a OneDrive link (Christmas night out 2026.xlsx) that could not be opened here. Check it and update the names, numbers and dishes."],
+      "changes": ["26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.", "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet.", "30 Nov: Gemma H. will come in around midday on Tuesday 1 Dec to pay for the food and bring the final spreadsheet; Gemma agreed. No dishes changed yet.", "1 Dec: Gemma H. sent the final spreadsheet with names and orders as a OneDrive link; everyone has paid and she is coming in around 3pm to pay for the food. The link could not be opened here, so no dishes changed yet."],
       "courses": [
         { "course": "Starters", "items": [
           { "qty": 6, "dish": "Arancini", "guests": ["#4", "#5", "#6", "#7", "#12", "#22"] },
