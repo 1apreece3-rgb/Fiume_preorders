@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -352,13 +352,14 @@
     },
     {
       "id": "2026-12-03-1530-rachael-t",
-      "date": "2026-12-03", "time": "15:30", "guests": 11,
+      "date": "2026-12-03", "time": "15:30", "guests": 10,
       "name": "Rachael T. (Precise)",
       "alerts": [],
-      "notes": ["Square table in the new area, as Gemma confirmed.", "Table back by 18:15.", "Mix of Christmas set menu and main menu dishes (Calamari fritti, Insalata noci, Mozzarella caprese, Rib eye funghi, Flambé di gamberoni, Pasta con funghi e olive are from the main menu).", "Booked for 15:30 per Rachael's email. The form header says 15:45 and 27 Nov 2025, which looks like an old template.", "Only 7 desserts: Max, Rachael, Laura and Gordon have no dessert."],
+      "notes": ["Square table in the new area, as Gemma confirmed.", "Table back by 18:15.", "Mix of Christmas set menu and main menu dishes (Calamari fritti, Insalata noci, Mozzarella caprese, Rib eye funghi, Flambé di gamberoni, Pasta con funghi e olive are from the main menu).", "Booked for 15:30 per Rachael's email. The form header says 15:45 and 27 Nov 2025, which looks like an old template.", "Only 6 desserts: Max, Rachael, Laura and Gordon have no dessert."],
+      "changes": ["2 Dec: Mollie dropped out due to ill health. Removed her bruschetta, fillet steak (medium rare), cheesecake of the day and chips; now 10 guests."],
       "courses": [
         { "course": "Starters", "items": [
-          { "qty": 2, "dish": "Bruschetta", "guests": ["Mollie", "Claire A."] },
+          { "qty": 1, "dish": "Bruschetta", "guests": ["Claire A."] },
           { "qty": 2, "dish": "Calamari fritti", "guests": ["Max", "Gordon"] },
           { "qty": 1, "dish": "Insalata noci barbabietola e caprino", "guests": ["Rachael"] },
           { "qty": 1, "dish": "Mozzarella caprese", "guests": ["Laura"] },
@@ -366,7 +367,7 @@
           { "qty": 1, "dish": "Pulled pork arancini balls", "guests": ["Jake"] }
         ]},
         { "course": "Mains", "items": [
-          { "qty": 2, "dish": "Fillet steak (medium rare)", "guests": ["Mollie", "Hayley"] },
+          { "qty": 1, "dish": "Fillet steak (medium rare)", "guests": ["Hayley"] },
           { "qty": 2, "dish": "Fillet steak (medium well)", "guests": ["Suzanne", "Leigh"] },
           { "qty": 1, "dish": "Fillet steak (well done)", "guests": ["Jake"] },
           { "qty": 1, "dish": "Flambé di gamberoni", "guests": ["Rachael"] },
@@ -377,11 +378,11 @@
           { "qty": 1, "dish": "Short pasta with sausage", "guests": ["Claire B."] }
         ]},
         { "course": "Desserts", "items": [
-          { "qty": 5, "dish": "Cheesecake of the day", "guests": ["Suzanne", "Mollie", "Hayley", "Jake", "Leigh"] },
+          { "qty": 4, "dish": "Cheesecake of the day", "guests": ["Suzanne", "Hayley", "Jake", "Leigh"] },
           { "qty": 2, "dish": "Italian tiramisu", "guests": ["Claire B.", "Claire A."] }
         ]},
         { "course": "Sides and extras", "items": [
-          { "qty": 3, "dish": "Chips instead of mash", "guests": ["Mollie", "Hayley", "Jake"] }
+          { "qty": 2, "dish": "Chips instead of mash", "guests": ["Hayley", "Jake"] }
         ]}
       ]
     },
@@ -569,6 +570,37 @@
           { "qty": 1, "dish": "Spaghetti bolognese", "guests": ["#3"] },
           { "qty": 1, "dish": "Steak platter (medium)", "guests": ["#2"] },
           { "qty": 1, "dish": "Steak platter (medium rare), new potatoes [CHECK]", "guests": ["#1"] }
+        ]}
+      ]
+    },
+    {
+      "id": "2026-12-09-1500-emma-r",
+      "date": "2026-12-09", "time": "15:00", "guests": 49,
+      "name": "Emma R. (Wolves Women)",
+      "alerts": ["Charlotte G.: nut allergy", "Craig B.: no mushrooms in the chicken", "Joanna: pescatarian"],
+      "notes": ["Booked for 15:00 on the main floor. Table back by 18:30 at the latest.", "Numbers went up to 49, as Gemma agreed on 1 Dec. The spreadsheet lists 49 guests (21 staff and 28 players).", "The spreadsheet lists both \"Arancini\" and the BBQ pulled pork arancini as starters. Check whether \"Arancini\" is the same pulled pork arancini.", "Craig B. wants no mushrooms in his chicken.", "Ellen J. asked for zero sugar drinks.", "Kate W. has no dessert. Mel F. has no starter."],
+      "courses": [
+        { "course": "Starters", "items": [
+          { "qty": 14, "dish": "Arancini", "guests": ["Russ", "Karl M.", "Lee R.", "Nathan M.", "Tom M.", "Macca", "Charlotte G. [NUT ALLERGY]", "Yana D.", "Amelia H.", "AJ", "Tammi G.", "Hollie O.", "Ellen J.", "Robbo"] },
+          { "qty": 1, "dish": "Beetroot, goats cheese and walnut salad", "guests": ["Kate W."] },
+          { "qty": 6, "dish": "Mozzarella on aubergine mousse (v)", "guests": ["Emma", "Joanna [PESCATARIAN]", "Luke", "Nathan S.", "Tara O.", "Skye O."] },
+          { "qty": 5, "dish": "Mushroom and mozzarella crêpe (v)", "guests": ["KJ", "Alex B.", "Jas M.", "Amber H.", "Milly R."] },
+          { "qty": 22, "dish": "Pulled pork arancini", "guests": ["Erica H.", "Craig B. [NO MUSHROOMS]", "Hadyn", "Katie M.", "Matt J.", "Royston W.", "Anna P.", "Jon R.", "Jerry T.", "Alex", "Georgia M.", "Louanne W.", "Becky A.", "Cadi D.", "Emily O.", "Amy S.", "Layla", "Olivia F.", "Chloe W.", "Anna M.", "Melissa L.", "Lil"] }
+        ]},
+        { "course": "Mains", "items": [
+          { "qty": 10, "dish": "Chicken breast sous vide", "guests": ["Craig B. [NO MUSHROOMS]", "Karl M.", "Kate W.", "Royston W.", "Lee R.", "Charlotte G. [NUT ALLERGY]", "Becky A.", "Amber H.", "Chloe W.", "Melissa L."] },
+          { "qty": 6, "dish": "Lasagna al forno", "guests": ["Katie M.", "Nathan M.", "Tom M.", "Macca", "Yana D.", "KJ"] },
+          { "qty": 6, "dish": "Pizza Carla", "guests": ["Hadyn", "Louanne W.", "Cadi D.", "Mel F.", "Anna M.", "Robbo"] },
+          { "qty": 5, "dish": "Pizza Margherita (v)", "guests": ["Jas M.", "AJ", "Olivia F.", "Skye O.", "Lil"] },
+          { "qty": 3, "dish": "Pizza sorpresa", "guests": ["Luke", "Amelia H.", "Amy S."] },
+          { "qty": 8, "dish": "Risotto with tiger prawns, chorizo and n'duja", "guests": ["Erica H.", "Matt J.", "Nathan S.", "Alex B.", "Emily O.", "Layla", "Hollie O.", "Milly R."] },
+          { "qty": 6, "dish": "Sea bass fillet", "guests": ["Russ", "Emma", "Joanna [PESCATARIAN]", "Anna P.", "Jerry T.", "Tara O."] },
+          { "qty": 5, "dish": "Short pasta with braised pork", "guests": ["Jon R.", "Alex", "Georgia M.", "Tammi G.", "Ellen J."] }
+        ]},
+        { "course": "Desserts", "items": [
+          { "qty": 19, "dish": "Cheesecake of the day", "guests": ["Russ", "Hadyn", "Katie M.", "Nathan M.", "Anna P.", "Luke", "Jon R.", "Macca", "Georgia M.", "Becky A.", "Yana D.", "Cadi D.", "Jas M.", "Layla", "Olivia F.", "Amber H.", "Tammi G.", "Ellen J.", "Milly R."] },
+          { "qty": 14, "dish": "Chocolate profiteroles", "guests": ["Craig B. [NO MUSHROOMS]", "Royston W.", "Lee R.", "Charlotte G. [NUT ALLERGY]", "KJ", "Alex B.", "AJ", "Amy S.", "Chloe W.", "Tara O.", "Skye O.", "Robbo", "Melissa L.", "Lil"] },
+          { "qty": 15, "dish": "Italian tiramisu", "guests": ["Erica H.", "Emma", "Karl M.", "Matt J.", "Joanna [PESCATARIAN]", "Jerry T.", "Tom M.", "Alex", "Nathan S.", "Louanne W.", "Mel F.", "Amelia H.", "Emily O.", "Anna M.", "Hollie O."] }
         ]}
       ]
     },
