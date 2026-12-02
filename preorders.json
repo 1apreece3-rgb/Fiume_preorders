@@ -672,15 +672,27 @@
     },
     {
       "id": "2026-12-12-1830-shander-h",
-      "date": "2026-12-12", "time": "18:30", "guests": 15,
+      "date": "2026-12-12", "time": "18:45", "guests": 19,
       "name": "Shander H. (collection)",
       "provisional": true,
       "guestsLabel": "portions",
-      "alerts": [],
-      "notes": ["Provisional. Collection around 18:30. Final quote and acceptance outstanding.", "Mashed potato, vegetables and creamy sauce with each portion.", "No additional or children's meals confirmed."],
+      "alerts": ["One chicken scaloppina portion: nut and seed allergy. All other diners fine."],
+      "notes": ["Collection at 18:45. Shan asked for the balance to be confirmed; deposit already paid, balance to be paid on or before collection.", "Chicken scaloppina comes with mashed potato, vegetables and creamy sauce, as agreed in October. Shan asked for it extra saucy.", "Rib eye steak with its usual potatoes; cooking not given, check with Shan.", "Includes 2 children's meals (mac and cheese, chicken goujons).", "Pack in paper bags that can be carried upright and placed in a car boot.", "Shan asked Adam to acknowledge the final order."],
+      "changes": ["2 Dec: Shan sent the final order. Now 19 meals: 3 lasagne, 1 penne arrabbiata with chicken, 1 branzino al vino bianco, 1 pasta con salsiccia piccante, 1 children's mac and cheese, 1 children's chicken goujons and 11 chicken scaloppina ai funghi (extra saucy), plus 3 large chips. Collection time moved to 18:45. One chicken scaloppina diner has a nut and seed allergy.", "2 Dec: Shan swapped 1 chicken scaloppina for a rib eye steak with its usual potatoes; now 10 chicken scaloppina."],
       "courses": [
         { "course": "Mains", "items": [
-          { "qty": 15, "dish": "Chicken scaloppini", "guests": [] }
+          { "qty": 1, "dish": "Branzino al vino bianco", "guests": [] },
+          { "qty": 1, "dish": "Chicken goujons (child)", "guests": [] },
+          { "qty": 9, "dish": "Chicken scaloppina ai funghi, extra saucy", "guests": [] },
+          { "qty": 1, "dish": "Chicken scaloppina ai funghi, extra saucy [NUT ALLERGY] [SEED ALLERGY]", "guests": [] },
+          { "qty": 3, "dish": "Lasagne", "guests": [] },
+          { "qty": 1, "dish": "Mac and cheese (child)", "guests": [] },
+          { "qty": 1, "dish": "Pasta con salsiccia piccante", "guests": [] },
+          { "qty": 1, "dish": "Penne arrabbiata with chicken", "guests": [] },
+          { "qty": 1, "dish": "Rib eye steak (cooking not given)", "guests": [] }
+        ]},
+        { "course": "Sides and extras", "items": [
+          { "qty": 3, "dish": "Chips (large portion)", "guests": [] }
         ]}
       ]
     },
