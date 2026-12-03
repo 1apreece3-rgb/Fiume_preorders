@@ -2136,7 +2136,8 @@
         "2 Dec: Order entered from the handwritten form. Time corrected to 16:30, 10 guests.",
         "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests.",
         "3 Dec: Lissie cannot come (sickness). Removed her pork arancini, short pasta with mushrooms and profiteroles; now 8 guests.",
-        "3 Dec: Katy's fillet steak set to medium rare (house default, as no cooking was written)."
+        "3 Dec: Katy's fillet steak set to medium rare (house default, as no cooking was written).",
+        "3 Dec: One tiramisu changed to profiteroles (Katy or Alison, not specified). Now 1 tiramisu and 5 profiteroles."
       ],
       "photos": [
         "photos/2026-12-03-1830-sarah-h-1.jpg"
@@ -2239,21 +2240,21 @@
               ]
             },
             {
-              "qty": 4,
+              "qty": 5,
               "dish": "Profiteroles",
               "guests": [
                 "Kate",
                 "Gemma",
                 "Marie",
-                "Katie T."
+                "Katie T.",
+                "Katy or Alison"
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Tiramisu",
               "guests": [
-                "Katy",
-                "Alison"
+                "Katy or Alison"
               ]
             }
           ]
@@ -2272,7 +2273,7 @@
         "Table back by 19:30.",
         "Booking reduced from 10 to 9 guests. Gemma amended the numbers.",
         "Dish counts only; no guest names given.",
-        "Only 8 desserts: the ninth guest does not want a dessert."
+        "Only 7 desserts: two guests do not want a dessert."
       ],
       "courses": [
         {
@@ -2334,7 +2335,7 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Cheesecake",
               "guests": []
             },
@@ -2345,6 +2346,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "3 Dec: One cheesecake removed. Now 4 cheesecake and 3 profiteroles (7 desserts)."
       ]
     },
     {
