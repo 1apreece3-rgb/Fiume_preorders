@@ -2119,7 +2119,7 @@
       "id": "2026-12-03-1830-sarah-h",
       "date": "2026-12-03",
       "time": "16:30",
-      "guests": 9,
+      "guests": 8,
       "name": "Sarah H. (SHINE Academies)",
       "alerts": [],
       "notes": [
@@ -2128,11 +2128,14 @@
         "Marie does not want a starter; the group asked for a carpaccio for the table to share instead.",
         "Katy's fillet steak: cooking not given, ask on the night.",
         "No allergies, dietary needs or sides written on the form.",
-        "Sarah (the booker) has cancelled due to illness; Adam confirmed there is no charge for her meal. The other 9 are still attending."
+        "Sarah (the booker) has cancelled due to illness; Adam confirmed there is no charge for her meal.",
+        "Lissie also cannot come (sickness), so 8 are now attending.",
+        "Sarah confirmed by email on 3 Dec that the time is 4:30pm."
       ],
       "changes": [
         "2 Dec: Order entered from the handwritten form. Time corrected to 16:30, 10 guests.",
-        "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests."
+        "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests.",
+        "3 Dec: Lissie cannot come (sickness). Removed her pork arancini, short pasta with mushrooms and profiteroles; now 8 guests."
       ],
       "photos": [
         "photos/2026-12-03-1830-sarah-h-1.jpg"
@@ -2166,11 +2169,10 @@
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Pork arancini balls",
               "guests": [
-                "Alison",
-                "Lissie"
+                "Alison"
               ]
             }
           ]
@@ -2203,11 +2205,10 @@
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Short pasta with mushrooms",
               "guests": [
-                "Suki",
-                "Lissie"
+                "Suki"
               ]
             },
             {
@@ -2237,12 +2238,11 @@
               ]
             },
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Profiteroles",
               "guests": [
                 "Kate",
                 "Gemma",
-                "Lissie",
                 "Marie",
                 "Katie T."
               ]
