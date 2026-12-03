@@ -2265,7 +2265,7 @@
       "id": "2026-12-03-1700-pam-m",
       "date": "2026-12-03",
       "time": "17:00",
-      "guests": 9,
+      "guests": 8,
       "name": "Pam M.",
       "alerts": [],
       "notes": [
@@ -2273,7 +2273,8 @@
         "Table back by 19:30.",
         "Booking reduced from 10 to 9 guests. Gemma amended the numbers.",
         "Dish counts only; no guest names given.",
-        "Only 7 desserts: two guests do not want a dessert."
+        "Only 7 desserts: one guest does not want a dessert.",
+        "One guest cancelled and did not come on the day, so 8 attended."
       ],
       "courses": [
         {
@@ -2348,7 +2349,7 @@
         }
       ],
       "changes": [
-        "3 Dec: One cheesecake removed. Now 4 cheesecake and 3 profiteroles (7 desserts)."
+        "3 Dec: One guest cancelled and did not come; now 8 guests. Their cheesecake removed (now 4 cheesecake, 3 profiteroles)."
       ]
     },
     {
