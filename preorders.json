@@ -3910,6 +3910,179 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-16-1330-sangeeta-s",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "guests": 15,
+      "name": "Sangeeta S. (LGPS Central)",
+      "alerts": [
+        "Ryan C.: vegan and nut free",
+        "Matt R.: gluten free and dairy free",
+        "Yousif A.: alcohol-free sauce"
+      ],
+      "notes": [
+        "Christmas set menu. Booked 13:30 to 15:30, so the table is needed back by 15:30.",
+        "Numbers reduced to 15 because Mandip R. cannot attend; Gemma amended this on 3 Dec.",
+        "Matt R. has not chosen yet. He is happy with any gluten free and dairy free option; Sangeeta asked Fiume to email him with the options.",
+        "Sonia G. has not sent her choices yet; Sangeeta is chasing them.",
+        "Rachel T. asked for the Italian sausage pasta without the sausage.",
+        "Ryan C. needs vegan and nut free: bruschetta without mozzarella, and the pasta without sausage and without cheese fondue.",
+        "Yousif A. asked for an alcohol-free sauce on his salmon.",
+        "Only 13 starters and mains: Matt R. and Sonia G. have not chosen yet.",
+        "Only 11 desserts: Matt R., Sonia G., Rachel T. and Ryan C. have not chosen a dessert."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio",
+              "guests": [
+                "David K."
+              ]
+            },
+            {
+              "qty": 5,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Aaron K.",
+                "Anyes G.",
+                "Emma S.",
+                "Marchay V.",
+                "Tim M."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Rachel T."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta, no mozzarella (vegan)",
+              "guests": [
+                "Ryan C. [VEGAN] [NUT FREE]"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Italian crêpe with mushrooms",
+              "guests": [
+                "Baljinder M.",
+                "Yousif A. [ALCOHOL FREE]"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Chris N.",
+                "Christine B.",
+                "Ezinne A."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 7,
+              "dish": "Chicken breast sous vide",
+              "guests": [
+                "Aaron K.",
+                "Anyes G.",
+                "Chris N.",
+                "David K.",
+                "Ezinne A.",
+                "Marchay V.",
+                "Tim M."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet of salmon",
+              "guests": [
+                "Christine B."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet of salmon, alcohol-free sauce",
+              "guests": [
+                "Yousif A. [ALCOHOL FREE]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Short pasta with duo of sausage",
+              "guests": [
+                "Emma S."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Short pasta with duo of sausage, no sausage",
+              "guests": [
+                "Rachel T."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Short pasta, no sausage, no cheese fondue (vegan)",
+              "guests": [
+                "Ryan C. [VEGAN] [NUT FREE]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Short pasta with mushrooms",
+              "guests": [
+                "Baljinder M."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Cheesecake of the day",
+              "guests": [
+                "Baljinder M.",
+                "Chris N.",
+                "Emma S.",
+                "Tim M.",
+                "Yousif A. [ALCOHOL FREE]"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Chocolate profiteroles",
+              "guests": [
+                "Aaron K.",
+                "Christine B.",
+                "Ezinne A.",
+                "Marchay V."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Italian tiramisu",
+              "guests": [
+                "Anyes G.",
+                "David K."
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
