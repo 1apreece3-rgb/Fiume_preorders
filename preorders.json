@@ -2827,6 +2827,177 @@
       ]
     },
     {
+      "id": "2026-12-05-1915-lucy-r",
+      "date": "2026-12-05",
+      "time": "19:15",
+      "guests": 11,
+      "name": "Lucy R.",
+      "alerts": [],
+      "notes": [
+        "Order taken from the Word form attached to Lucy's email of 3 Dec. Gemma acknowledged it.",
+        "Fillet steaks for Lucy and Roberto cooked medium rare, as no cooking was given (house default).",
+        "Lee ordered an nduja and honey mayo dip as a side."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Tash",
+                "Aby",
+                "Max",
+                "Lee"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Lucy",
+                "Lydia"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Renu"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Antonio",
+                "Roberto",
+                "Giuliano",
+                "James"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Filetto dolcelatte (medium rare)",
+              "guests": [
+                "Lucy",
+                "Roberto"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Max"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "Aby"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": [
+                "Lydia"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Tash"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pasta salsiccia e gorgonzola",
+              "guests": [
+                "Antonio",
+                "Giuliano",
+                "James"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Lucana",
+              "guests": [
+                "Lee"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza verdi",
+              "guests": [
+                "Renu"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Crepe filled with Nutella",
+              "guests": [
+                "Giuliano",
+                "Renu"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Aby",
+                "Lee"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Lucy",
+                "Max",
+                "Lydia"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Tiramisu",
+              "guests": [
+                "Antonio",
+                "Roberto",
+                "Tash",
+                "James"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Nduja and honey mayo dip",
+              "guests": [
+                "Lee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-2030-gemma-h",
       "date": "2026-12-05",
       "time": "20:30",
