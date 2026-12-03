@@ -2348,6 +2348,191 @@
       ]
     },
     {
+      "id": "2026-12-04-1600-sharan-b",
+      "date": "2026-12-04",
+      "time": "16:00",
+      "guests": 10,
+      "name": "Sharan B. (Xolun)",
+      "alerts": [
+        "Afnan: no beef stock cream sauce with the salmon"
+      ],
+      "notes": [
+        "Table booked 16:00 to 19:00.",
+        "Sharan confirmed numbers are back to 10; Gemma amended the booking to 10 on 3 Dec.",
+        "Gurbinder, Abi, Luke, Sharan and Jack wrote \"Xmas menu\" on the form.",
+        "Sukh wrote N/A for dessert; Steve wrote N/A for starter.",
+        "Sukh and Sandy want the Pasta del Maresciallo extra spicy.",
+        "Order taken from the Word form attached to Sharan's email of 3 Dec."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio",
+              "guests": [
+                "Jack"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Sukh"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Samir"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Italian crêpe with mushrooms",
+              "guests": [
+                "Gurbinder",
+                "Afnan",
+                "Sharan"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pork arancini balls",
+              "guests": [
+                "Abi",
+                "Luke",
+                "Sandy"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Chicken breast sous vide, peppercorn sauce, mash and green beans",
+              "guests": [
+                "Gurbinder",
+                "Abi",
+                "Luke",
+                "Sharan",
+                "Jack"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta del Maresciallo (extra spicy)",
+              "guests": [
+                "Sukh",
+                "Sandy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Carla",
+              "guests": [
+                "Steve"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Salmone in crosta",
+              "guests": [
+                "Samir"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Salmone in crosta, no beef stock cream sauce",
+              "guests": [
+                "Afnan [NO BEEF STOCK]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Samir"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Cheesecake",
+              "guests": [
+                "Sharan"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Chocolate profiteroles",
+              "guests": [
+                "Gurbinder",
+                "Abi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crêpe with Nutella",
+              "guests": [
+                "Afnan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Sandy"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Tiramisu",
+              "guests": [
+                "Steve",
+                "Luke",
+                "Jack"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Fries",
+              "guests": [
+                "Sukh"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Patate al forno",
+              "guests": [
+                "Afnan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Truffle fries",
+              "guests": [
+                "Sandy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-2000-chloe-b",
       "date": "2026-12-04",
       "time": "20:00",
