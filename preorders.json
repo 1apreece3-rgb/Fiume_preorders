@@ -2137,7 +2137,7 @@
         "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests.",
         "3 Dec: Lissie cannot come (sickness). Removed her pork arancini, short pasta with mushrooms and profiteroles; now 8 guests.",
         "3 Dec: Katy's fillet steak set to medium rare (house default, as no cooking was written).",
-        "3 Dec: One tiramisu changed to profiteroles (Katy or Alison, not specified). Now 1 tiramisu and 5 profiteroles."
+        "3 Dec: Katy changed her tiramisu to profiteroles. Now 1 tiramisu and 5 profiteroles."
       ],
       "photos": [
         "photos/2026-12-03-1830-sarah-h-1.jpg"
@@ -2247,14 +2247,14 @@
                 "Gemma",
                 "Marie",
                 "Katie T.",
-                "Katy or Alison"
+                "Katy"
               ]
             },
             {
               "qty": 1,
               "dish": "Tiramisu",
               "guests": [
-                "Katy or Alison"
+                "Alison"
               ]
             }
           ]
