@@ -2126,7 +2126,7 @@
         "Sit-down 4:30pm as written on the form (the email subject said 6:30pm). Gemma's reply also said Thursday afternoon.",
         "Suki has not decided on dessert yet: cheesecake or profiteroles, ask on the day.",
         "Marie does not want a starter; the group asked for a carpaccio for the table to share instead.",
-        "Katy's fillet steak: cooking not given, ask on the night.",
+        "Katy's fillet steak is cooked medium rare, as no cooking was written (house default).",
         "No allergies, dietary needs or sides written on the form.",
         "Sarah (the booker) has cancelled due to illness; Adam confirmed there is no charge for her meal.",
         "Lissie also cannot come (sickness), so 8 are now attending.",
@@ -2135,7 +2135,8 @@
       "changes": [
         "2 Dec: Order entered from the handwritten form. Time corrected to 16:30, 10 guests.",
         "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests.",
-        "3 Dec: Lissie cannot come (sickness). Removed her pork arancini, short pasta with mushrooms and profiteroles; now 8 guests."
+        "3 Dec: Lissie cannot come (sickness). Removed her pork arancini, short pasta with mushrooms and profiteroles; now 8 guests.",
+        "3 Dec: Katy's fillet steak set to medium rare (house default, as no cooking was written)."
       ],
       "photos": [
         "photos/2026-12-03-1830-sarah-h-1.jpg"
@@ -2191,7 +2192,7 @@
             },
             {
               "qty": 1,
-              "dish": "Fillet steak",
+              "dish": "Fillet steak (medium rare)",
               "guests": [
                 "Katy"
               ]
@@ -3340,17 +3341,16 @@
       ],
       "notes": [
         "Order entered from the scanned handwritten pre-order form (Jay's email of 1 Dec, subject \"Fw: Your scanned document\"). Gemma confirmed receipt on 1 Dec.",
+        "Charmaine's rib eye is cooked medium rare, as no cooking was written (house default).",
         "Jay and Jas are having the Christmas set menu (written as \"Christmas menu\" and \"Xmas menu\" on the form). Everyone else is ordering from the main menu.",
         "Only 6 starters: Kate, T, Icey and Shannon have no starter.",
         "Only 6 desserts: Charmaine, Sharon and Taj K. have no dessert.",
-        "Charmaine's rib eye: cooking not given, ask on the night.",
         "Icey wrote \"No cheese\" in the special request column. Not clear whether it is an allergy or a preference; check on the night, and leave cheese off her bolognese.",
-        "Sharon's starter is overwritten and hard to read; it looks like Polpette della nonna. Check with Jay.",
-        "Guest 9's name is hard to read; best reading is Dana-Jane.",
         "T is having pizza base garlic bread as well as patatine semplici. Sharon's side is a pizza all'aglio."
       ],
       "changes": [
-        "3 Dec: Order entered from the scanned handwritten form Adam sent; 10 guests."
+        "3 Dec: Order entered from the scanned handwritten form Adam sent; 10 guests.",
+        "3 Dec: Adam confirmed Sharon's starter is Polpette della nonna and guest 9 is Dana-Jane. Charmaine's rib eye set to medium rare (house default)."
       ],
       "photos": [
         "photos/2026-12-11-1715-jay-c-1.jpg"
@@ -3382,17 +3382,11 @@
               ]
             },
             {
-              "qty": 1,
+              "qty": 2,
               "dish": "Polpette della nonna",
               "guests": [
+                "Sharon",
                 "Taj K."
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Polpette della nonna [CHECK]",
-              "guests": [
-                "Sharon"
               ]
             }
           ]
@@ -3447,7 +3441,7 @@
             },
             {
               "qty": 1,
-              "dish": "Rib eye funghi (cooking not given)",
+              "dish": "Rib eye funghi (medium rare)",
               "guests": [
                 "Charmaine"
               ]
@@ -3675,14 +3669,15 @@
       "notes": [
         "Collection at 18:45. Shan asked for the balance to be confirmed; deposit already paid, balance to be paid on or before collection.",
         "Chicken scaloppina comes with mashed potato, vegetables and creamy sauce, as agreed in October. Shan asked for it extra saucy.",
-        "Rib eye steak with its usual potatoes; cooking not given, check with Shan.",
+        "Rib eye steak with its usual potatoes, cooked medium rare, as no cooking was given (house default).",
         "Includes 2 children's meals (mac and cheese, chicken goujons).",
         "Pack in paper bags that can be carried upright and placed in a car boot.",
         "Shan asked Adam to acknowledge the final order."
       ],
       "changes": [
         "2 Dec: Shan sent the final order. Now 19 meals: 3 lasagne, 1 penne arrabbiata with chicken, 1 branzino al vino bianco, 1 pasta con salsiccia piccante, 1 children's mac and cheese, 1 children's chicken goujons and 11 chicken scaloppina ai funghi (extra saucy), plus 3 large chips. Collection time moved to 18:45. One chicken scaloppina diner has a nut and seed allergy.",
-        "2 Dec: Shan swapped 1 chicken scaloppina for a rib eye steak with its usual potatoes; now 10 chicken scaloppina."
+        "2 Dec: Shan swapped 1 chicken scaloppina for a rib eye steak with its usual potatoes; now 10 chicken scaloppina.",
+        "3 Dec: Rib eye set to medium rare (house default, as no cooking was given)."
       ],
       "courses": [
         {
@@ -3730,7 +3725,7 @@
             },
             {
               "qty": 1,
-              "dish": "Rib eye steak (cooking not given)",
+              "dish": "Rib eye steak (medium rare)",
               "guests": []
             }
           ]
