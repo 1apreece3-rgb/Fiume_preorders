@@ -3335,12 +3335,186 @@
       "time": "17:15",
       "guests": 10,
       "name": "Jay C.",
-      "alerts": [],
-      "notes": [
-        "Pre-order form arrived on 1 Dec as a handwritten scanned PDF that could not be read here, so no dishes are listed yet. Please check the email from Jay (subject \"Fw: Your scanned document\") and enter the order by hand.",
-        "Gemma confirmed receipt of the pre-order on 1 Dec."
+      "alerts": [
+        "Icey: no cheese (check)"
       ],
-      "courses": []
+      "notes": [
+        "Order entered from the scanned handwritten pre-order form (Jay's email of 1 Dec, subject \"Fw: Your scanned document\"). Gemma confirmed receipt on 1 Dec.",
+        "Jay and Jas are having the Christmas set menu (written as \"Christmas menu\" and \"Xmas menu\" on the form). Everyone else is ordering from the main menu.",
+        "Only 6 starters: Kate, T, Icey and Shannon have no starter.",
+        "Only 6 desserts: Charmaine, Sharon and Taj K. have no dessert.",
+        "Charmaine's rib eye: cooking not given, ask on the night.",
+        "Icey wrote \"No cheese\" in the special request column. Not clear whether it is an allergy or a preference; check on the night, and leave cheese off her bolognese.",
+        "Sharon's starter is overwritten and hard to read; it looks like Polpette della nonna. Check with Jay.",
+        "Guest 9's name is hard to read; best reading is Dana-Jane.",
+        "T is having pizza base garlic bread as well as patatine semplici. Sharon's side is a pizza all'aglio."
+      ],
+      "changes": [
+        "3 Dec: Order entered from the scanned handwritten form Adam sent; 10 guests."
+      ],
+      "photos": [
+        "photos/2026-12-11-1715-jay-c-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Arancini con pulled pork",
+              "guests": [
+                "Dana-Jane"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Jay",
+                "Jas"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Charmaine"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Taj K."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna [CHECK]",
+              "guests": [
+                "Sharon"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Branzino al vino bianco",
+              "guests": [
+                "Taj K."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Fillet of salmon",
+              "guests": [
+                "Jay",
+                "Jas"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Kate",
+                "T"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Icey [NO CHEESE]",
+                "Sharon"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con agnello brasato",
+              "guests": [
+                "Shannon"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Lucana",
+              "guests": [
+                "Dana-Jane"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Rib eye funghi (cooking not given)",
+              "guests": [
+                "Charmaine"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "T",
+                "Icey [NO CHEESE]"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Cheesecake of the day",
+              "guests": [
+                "Jay",
+                "Jas"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Kate"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Shannon",
+                "Dana-Jane"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Patatine semplici",
+              "guests": [
+                "Kate",
+                "T",
+                "Icey [NO CHEESE]",
+                "Shannon",
+                "Taj K."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pizza all'aglio (garlic bread pizza)",
+              "guests": [
+                "T",
+                "Sharon"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2026-12-12-1645-mollie-h",
