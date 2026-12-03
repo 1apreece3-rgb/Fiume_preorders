@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -2119,7 +2119,7 @@
       "id": "2026-12-03-1830-sarah-h",
       "date": "2026-12-03",
       "time": "16:30",
-      "guests": 10,
+      "guests": 9,
       "name": "Sarah H. (SHINE Academies)",
       "alerts": [],
       "notes": [
@@ -2127,10 +2127,12 @@
         "Suki has not decided on dessert yet: cheesecake or profiteroles, ask on the day.",
         "Marie does not want a starter; the group asked for a carpaccio for the table to share instead.",
         "Katy's fillet steak: cooking not given, ask on the night.",
-        "No allergies, dietary needs or sides written on the form."
+        "No allergies, dietary needs or sides written on the form.",
+        "Sarah (the booker) has cancelled due to illness; Adam confirmed there is no charge for her meal. The other 9 are still attending."
       ],
       "changes": [
-        "2 Dec: Order entered from the handwritten form. Time corrected to 16:30, 10 guests."
+        "2 Dec: Order entered from the handwritten form. Time corrected to 16:30, 10 guests.",
+        "3 Dec: Sarah cancelled (unwell). Removed her breaded prawns, chicken breast sous vide and tiramisu; now 9 guests."
       ],
       "photos": [
         "photos/2026-12-03-1830-sarah-h-1.jpg"
@@ -2144,13 +2146,6 @@
               "dish": "Beef carpaccio",
               "guests": [
                 "Kate"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Breaded prawns",
-              "guests": [
-                "Sarah"
               ]
             },
             {
@@ -2184,11 +2179,10 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 4,
+              "qty": 3,
               "dish": "Chicken breast sous vide",
               "guests": [
                 "Gemma",
-                "Sarah",
                 "Liza",
                 "Marie"
               ]
@@ -2254,12 +2248,11 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Tiramisu",
               "guests": [
                 "Katy",
-                "Alison",
-                "Sarah"
+                "Alison"
               ]
             }
           ]
