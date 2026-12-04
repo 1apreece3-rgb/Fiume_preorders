@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -3272,6 +3272,19 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-08-1945-fung-t",
+      "date": "2026-12-08",
+      "time": "19:45",
+      "guests": 2,
+      "name": "Fung Ye T.",
+      "alerts": [],
+      "notes": [
+        "Christmas pre-order form was sent on 3 Dec as an Apple Pages file (.pages), which could not be opened here. Open the email from Fung Ye, add the dishes and check for any dietary needs.",
+        "Fung Ye asked Fiume to confirm the booking is in for 8 Dec at 19:45."
+      ],
+      "courses": []
     },
     {
       "id": "2026-12-09-1500-emma-r",
