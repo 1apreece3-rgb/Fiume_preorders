@@ -60,6 +60,16 @@
   }
   .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 
+  .tally { background: var(--card); border: 1px solid var(--accent); border-radius: var(--radius); padding: 12px 14px 6px; margin: 14px 0 4px; }
+  .tally-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-weight: 700; font-size: 15px; }
+  .tally-title span { color: var(--accent); font-size: 22px; font-family: "Cormorant Garamond", Georgia, serif; }
+  .tally-hint { color: var(--muted); font-size: 12.5px; margin: 2px 0 6px; }
+  .tally-day { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 12px 0 2px; border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+  .tally-row { display: flex; gap: 10px; padding: 5px 0; font-weight: 600; }
+  .tally-row .qty { flex: none; }
+  .tally-row small { display: block; color: var(--muted); font-weight: 400; font-size: 12.5px; }
+  .tally-empty { color: var(--muted); font-size: 14px; padding: 4px 0 8px; }
+
   .day {
     font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
     color: var(--accent); font-weight: 600; margin: 26px 4px 10px;
@@ -184,7 +194,7 @@
   @media print {
     @page { margin: 12mm; }
     body { background: #fff !important; color: #000; font-size: 12.5pt; }
-    body.printing header, body.printing .toolbar, body.printing footer, body.printing .day,
+    body.printing header, body.printing .toolbar, body.printing #tally, body.printing footer, body.printing .day,
     body.printing .send, body.printing .viewer { display: none !important; }
     body.printing .booking { display: none !important; }
     body.printing .booking.print-me { display: block !important; border: 0; border-radius: 0; margin: 0; }
@@ -219,14 +229,16 @@
     </header>
 
     <div class="toolbar">
-      <input class="search" id="search" type="search" placeholder="Search name or dish" aria-label="Search pre-orders">
+      <input class="search" id="search" type="search" placeholder="Search a dish to count it, or a name" aria-label="Search pre-orders">
       <div class="chips" id="chips">
         <button class="chip on" data-f="all" type="button">All upcoming</button>
+        <button class="chip" data-f="two" type="button">Today &amp; tomorrow</button>
         <button class="chip" data-f="week" type="button">Next 7 days</button>
         <button class="chip" data-f="diet" type="button">Allergies &amp; dietary</button>
       </div>
     </div>
 
+    <div id="tally"></div>
     <main id="list"><div class="empty-state">Loading pre-orders…</div></main>
 
     <footer id="foot">Fiume Italian Kitchen · Compton, Wolverhampton</footer>
@@ -436,11 +448,53 @@
       '</button><div class="body">' + body + '</div></article>';
   }
 
+  // Kitchen count: adds up every pre-ordered dish whose name contains the search, per day.
+  var tallyEl = document.getElementById('tally');
+  function renderTally(q, today, tomorrow) {
+    if (!q || q.length < 2) { tallyEl.innerHTML = ''; return; }
+    var days = {}, order = [], grand = 0;
+    data.bookings.filter(function (b) {
+      if (b.date < today) return false;
+      if (filter === 'two' && b.date > tomorrow) return false;
+      if (filter === 'week' && b.date > todayStr(7)) return false;
+      if (filter === 'diet' && !hasDiet(b)) return false;
+      return true;
+    }).sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); }).forEach(function (b) {
+      b.courses.forEach(function (c) {
+        c.items.forEach(function (i) {
+          if (i.dish.toLowerCase().indexOf(q) === -1) return;
+          if (!days[b.date]) { days[b.date] = { total: 0, dishes: {}, list: [] }; order.push(b.date); }
+          var d = days[b.date], key = c.course + '|' + i.dish;
+          if (!d.dishes[key]) { d.dishes[key] = { dish: i.dish, course: c.course, qty: 0, from: [] }; d.list.push(key); }
+          d.dishes[key].qty += i.qty;
+          d.dishes[key].from.push(b.name.replace(/ \(.*\)$/, '') + ' ' + b.time + ' (' + i.qty + ')');
+          d.total += i.qty; grand += i.qty;
+        });
+      });
+    });
+    var range = filter === 'two' ? 'today and tomorrow' : filter === 'week' ? 'the next 7 days' : 'all upcoming bookings';
+    var html = '<section class="tally" aria-live="polite"><div class="tally-title">Kitchen count: “' + esc(q) + '”<span>' + grand + '</span></div>' +
+      '<div class="tally-hint">Pre-ordered dishes containing “' + esc(q) + '” across ' + range + '. Tap Today &amp; tomorrow, Next 7 days or All upcoming to change the days.</div>';
+    if (!grand) html += '<div class="tally-empty">No pre-ordered dishes match.</div>';
+    order.forEach(function (ds) {
+      var d = days[ds];
+      var lab = ds === today ? 'Today' : ds === tomorrow ? 'Tomorrow' : new Date(ds + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+      html += '<div class="tally-day">' + esc(lab) + '<span>' + d.total + '</span></div>';
+      d.list.sort(function (a, b) { return d.dishes[b].qty - d.dishes[a].qty || d.dishes[a].dish.localeCompare(d.dishes[b].dish); }).forEach(function (k) {
+        var x = d.dishes[k];
+        html += '<div class="tally-row"><span class="qty">' + x.qty + '×</span><span>' + esc(x.dish) + ' <small>' + esc(courseWord(x.course)) + ' · ' + esc(x.from.join(', ')) + '</small></span></div>';
+      });
+    });
+    tallyEl.innerHTML = html + '</section>';
+  }
+
   function render() {
     var q = searchEl.value.trim().toLowerCase();
     var today = todayStr(0), tomorrow = todayStr(1), week = todayStr(7);
+    renderTally(q, today, tomorrow);
     var items = data.bookings.filter(function (b) {
       if (b.date < today) return false;
+      if (filter === 'two' && b.date > tomorrow) return false;
       if (filter === 'week' && b.date > week) return false;
       if (filter === 'diet' && !hasDiet(b)) return false;
       return matches(b, q);
