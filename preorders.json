@@ -2684,6 +2684,139 @@
       ]
     },
     {
+      "id": "2026-12-04-2130-ethan-s",
+      "date": "2026-12-04",
+      "time": "21:30",
+      "guests": 8,
+      "name": "Ethan S. (birthday)",
+      "alerts": [
+        "Izzy: gluten free (a preference, not an allergy)"
+      ],
+      "notes": [
+        "Birthday meal for Ethan.",
+        "Order taken from a photo of the group's phone note.",
+        "Ethan and Rob share one 20oz T-bone (confirmed by staff), cooked medium rare as no cooking was written.",
+        "Jess and Jim share one 20oz T-bone, cooked medium well as written.",
+        "Jess and Jim's line also says \"(salsiccia piccante pasta)\": entered as one Pasta con salsiccia piccante for them to share. Check with the table.",
+        "Starter written as \"antipasto frangu (for 2)\": entered as Antipasto per due for Jess and Jim to share. Check.",
+        "Izzy asked for gluten free (a preference). Her starter is the pulled pork arancine, which are breaded.",
+        "Helen has no starter.",
+        "One bread selection and olives for the table."
+      ],
+      "photos": [
+        "photos/2026-12-04-2130-ethan-s-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Antipasto per due (shared)",
+              "guests": [
+                "Jess + Jim"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Arancine con pulled pork",
+              "guests": [
+                "Izzy [GF]"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Ethan",
+                "Rob"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crostini toscani",
+              "guests": [
+                "Beki"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Darren"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "20oz T-bone (medium rare), to share",
+              "guests": [
+                "Ethan + Rob"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "20oz T-bone (medium well), to share",
+              "guests": [
+                "Jess + Jim"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta all'arrabbiata with chicken",
+              "guests": [
+                "Darren"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "Beki"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante (shared) [CHECK]",
+              "guests": [
+                "Jess + Jim"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta mare e monti (GF)",
+              "guests": [
+                "Izzy [GF]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo alla cacciatora",
+              "guests": [
+                "Helen"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Table"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-1400-jess-p",
       "date": "2026-12-05",
       "time": "14:00",
