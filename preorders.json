@@ -3409,10 +3409,71 @@
       "name": "Fung Ye T.",
       "alerts": [],
       "notes": [
-        "Christmas pre-order form was sent on 3 Dec as an Apple Pages file (.pages), which could not be opened here. Open the email from Fung Ye, add the dishes and check for any dietary needs.",
-        "Fung Ye asked Fiume to confirm the booking is in for 8 Dec at 19:45."
+        "Order sent in the body of Fung Ye's email of 4 Dec, as the .pages form could not be opened. No dietary needs mentioned.",
+        "Fung Ye asked Fiume to confirm the booking is in for 8 Dec at 19:45 and that the order has gone through."
       ],
-      "courses": []
+      "changes": [
+        "4 Dec: Fung Ye sent the order by email. Added starters, mains and desserts for Solome and Fung Ye."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Solome"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Fung Ye"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast",
+              "guests": [
+                "Solome"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet of salmon",
+              "guests": [
+                "Fung Ye"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Fung Ye"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Solome"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2026-12-09-1500-emma-r",
