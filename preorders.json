@@ -2687,18 +2687,20 @@
       "id": "2026-12-05-1400-jess-p",
       "date": "2026-12-05",
       "time": "14:00",
-      "guests": 10,
+      "guests": 9,
       "name": "Jess P. (Haematology team)",
       "alerts": [
         "Buky: lactose intolerant, no cheese",
-        "Jackie: gluten free",
-        "Leanne: gluten free"
+        "Jackie: gluten free"
       ],
       "notes": [
         "Lunch, à la carte menu.",
         "Table back by 17:00.",
         "Gemma checked the dietary needs and replied that everything is fine.",
         "No desserts on the pre-order."
+      ],
+      "changes": [
+        "4 Dec: Leanne cancelled (unwell). Removed her Mozzarella caprese and gluten-free Pasta alla pugliese; now 9 guests."
       ],
       "courses": [
         {
@@ -2727,13 +2729,12 @@
               ]
             },
             {
-              "qty": 4,
+              "qty": 3,
               "dish": "Mozzarella caprese",
               "guests": [
                 "Kerry",
                 "Liz",
-                "Jackie [GF]",
-                "Leanne [GF]"
+                "Jackie [GF]"
               ]
             },
             {
@@ -2769,13 +2770,6 @@
               "dish": "Pasta alla Norma (GF)",
               "guests": [
                 "Jackie [GF]"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Pasta alla pugliese (GF)",
-              "guests": [
-                "Leanne [GF]"
               ]
             },
             {
