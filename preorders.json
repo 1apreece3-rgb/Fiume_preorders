@@ -2358,6 +2358,7 @@
       "time": "16:00",
       "guests": 10,
       "name": "Sharan B. (Xolun)",
+      "menu": "Christmas set menu and à la carte",
       "alerts": [
         "Afnan: no beef stock cream sauce with the salmon"
       ],
@@ -2378,7 +2379,7 @@
           "items": [
             {
               "qty": 1,
-              "dish": "Beef carpaccio",
+              "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "Jack"
               ]
@@ -2399,7 +2400,7 @@
             },
             {
               "qty": 3,
-              "dish": "Italian crêpe with mushrooms",
+              "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Gurbinder",
                 "Afnan",
@@ -2408,7 +2409,7 @@
             },
             {
               "qty": 3,
-              "dish": "Pork arancini balls",
+              "dish": "Pulled pork arancini",
               "guests": [
                 "Abi",
                 "Luke",
@@ -2422,7 +2423,7 @@
           "items": [
             {
               "qty": 5,
-              "dish": "Chicken breast sous vide, peppercorn sauce, mash and green beans",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Gurbinder",
                 "Abi",
@@ -2433,7 +2434,7 @@
             },
             {
               "qty": 2,
-              "dish": "Pasta del Maresciallo (extra spicy)",
+              "dish": "Pasta del maresciallo (extra spicy)",
               "guests": [
                 "Sukh",
                 "Sandy"
@@ -2474,25 +2475,25 @@
             },
             {
               "qty": 2,
-              "dish": "Chocolate profiteroles",
+              "dish": "Honeycomb cheesecake",
               "guests": [
-                "Gurbinder",
-                "Abi"
+                "Sharan",
+                "Sandy"
               ]
             },
             {
               "qty": 1,
-              "dish": "Crêpe with Nutella",
+              "dish": "Nutella crêpe",
               "guests": [
                 "Afnan"
               ]
             },
             {
               "qty": 2,
-              "dish": "Honeycomb cheesecake",
+              "dish": "Profiteroles",
               "guests": [
-                "Sharan",
-                "Sandy"
+                "Gurbinder",
+                "Abi"
               ]
             },
             {
@@ -2540,6 +2541,7 @@
       "time": "20:00",
       "guests": 13,
       "name": "Chloe B.",
+      "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Fillet steaks for Gill and Alan well done.",
@@ -2553,8 +2555,31 @@
           "course": "Starters",
           "items": [
             {
+              "qty": 2,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Terry",
+                "Alan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Jack"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Lynne",
+                "Nathan"
+              ]
+            },
+            {
               "qty": 8,
-              "dish": "Arancini",
+              "dish": "Pulled pork arancini",
               "guests": [
                 "Katie",
                 "George",
@@ -2565,29 +2590,6 @@
                 "Ava",
                 "Gill"
               ]
-            },
-            {
-              "qty": 2,
-              "dish": "Beef carpaccio",
-              "guests": [
-                "Terry",
-                "Alan"
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Italian crêpe",
-              "guests": [
-                "Lynne",
-                "Nathan"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Prawns",
-              "guests": [
-                "Jack"
-              ]
             }
           ]
         },
@@ -2596,7 +2598,7 @@
           "items": [
             {
               "qty": 4,
-              "dish": "Chicken breast",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Jack",
                 "Lynne",
@@ -2621,8 +2623,15 @@
               ]
             },
             {
+              "qty": 1,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Chloe"
+              ]
+            },
+            {
               "qty": 3,
-              "dish": "Salmon",
+              "dish": "Salmon fillet",
               "guests": [
                 "Chris",
                 "Terry",
@@ -2634,13 +2643,6 @@
               "dish": "Sausage pasta",
               "guests": [
                 "Wayne"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Short pasta with mushrooms",
-              "guests": [
-                "Chloe"
               ]
             }
           ]
@@ -2689,6 +2691,7 @@
       "time": "21:30",
       "guests": 8,
       "name": "Ethan S. (birthday)",
+      "menu": "À la carte",
       "alerts": [
         "Izzy: gluten free (a preference, not an allergy)"
       ],
@@ -2718,13 +2721,6 @@
               ]
             },
             {
-              "qty": 1,
-              "dish": "Arancine con pulled pork",
-              "guests": [
-                "Izzy [GF]"
-              ]
-            },
-            {
               "qty": 2,
               "dish": "Calamari fritti",
               "guests": [
@@ -2744,6 +2740,13 @@
               "dish": "Polpette della nonna",
               "guests": [
                 "Darren"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Izzy [GF]"
               ]
             }
           ]
@@ -2767,16 +2770,16 @@
             },
             {
               "qty": 1,
-              "dish": "Pasta all'arrabbiata with chicken",
+              "dish": "Pasta alla pugliese",
               "guests": [
-                "Darren"
+                "Beki"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pasta alla pugliese",
+              "dish": "Pasta arrabbiata with chicken",
               "guests": [
-                "Beki"
+                "Darren"
               ]
             },
             {
@@ -2822,6 +2825,7 @@
       "time": "14:00",
       "guests": 9,
       "name": "Jess P. (Haematology team)",
+      "menu": "À la carte",
       "alerts": [
         "Buky: lactose intolerant, no cheese",
         "Jackie: gluten free"
@@ -2841,21 +2845,21 @@
           "items": [
             {
               "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Tina"
+              ]
+            },
+            {
+              "qty": 1,
               "dish": "Calamari fritti",
               "guests": [
                 "Buky [NO CHEESE / LACTOSE INTOLERANT]"
               ]
             },
             {
-              "qty": 1,
-              "dish": "Carpaccio di bresaola",
-              "guests": [
-                "Tina"
-              ]
-            },
-            {
               "qty": 2,
-              "dish": "Insalata noci barbabietola e caprino",
+              "dish": "Insalata noci, barbabietola e caprino",
               "guests": [
                 "Naomi",
                 "Jess P."
@@ -2885,7 +2889,7 @@
           "items": [
             {
               "qty": 2,
-              "dish": "Lasagne al forno",
+              "dish": "Lasagna al forno",
               "guests": [
                 "Jess S.",
                 "Kerry"
@@ -2935,7 +2939,7 @@
             },
             {
               "qty": 1,
-              "dish": "Scallopina ai funghi",
+              "dish": "Scaloppina ai funghi",
               "guests": [
                 "Jess P."
               ]
@@ -2947,7 +2951,7 @@
           "items": [
             {
               "qty": 3,
-              "dish": "Chips",
+              "dish": "Fries",
               "guests": [
                 "Jess S.",
                 "Kerry",
@@ -2964,6 +2968,7 @@
       "time": "19:15",
       "guests": 11,
       "name": "Lucy R.",
+      "menu": "À la carte",
       "alerts": [],
       "notes": [
         "Order taken from the Word form attached to Lucy's email of 3 Dec. Gemma acknowledged it.",
@@ -3080,18 +3085,18 @@
           "items": [
             {
               "qty": 2,
-              "dish": "Crepe filled with Nutella",
-              "guests": [
-                "Giuliano",
-                "Renu"
-              ]
-            },
-            {
-              "qty": 2,
               "dish": "Honeycomb cheesecake",
               "guests": [
                 "Aby",
                 "Lee"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Nutella crêpe",
+              "guests": [
+                "Giuliano",
+                "Renu"
               ]
             },
             {
@@ -3135,6 +3140,7 @@
       "time": "20:30",
       "guests": 21,
       "name": "Gemma H.",
+      "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Guest names requested. Numbers follow the guest order in the submitted sheet.",
@@ -3155,43 +3161,15 @@
           "course": "Starters",
           "items": [
             {
-              "qty": 6,
-              "dish": "Arancini",
-              "guests": [
-                "#4",
-                "#5",
-                "#6",
-                "#7",
-                "#12",
-                "#22"
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Bruschetta",
-              "guests": [
-                "#13",
-                "#19"
-              ]
-            },
-            {
               "qty": 1,
-              "dish": "Carpaccio",
+              "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "#18"
               ]
             },
             {
-              "qty": 2,
-              "dish": "Crêpe",
-              "guests": [
-                "#3",
-                "#10"
-              ]
-            },
-            {
               "qty": 11,
-              "dish": "Prawns",
+              "dish": "Breaded prawns",
               "guests": [
                 "#1",
                 "#2",
@@ -3205,6 +3183,34 @@
                 "#20",
                 "#21"
               ]
+            },
+            {
+              "qty": 2,
+              "dish": "Bruschetta",
+              "guests": [
+                "#13",
+                "#19"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "#3",
+                "#10"
+              ]
+            },
+            {
+              "qty": 6,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "#4",
+                "#5",
+                "#6",
+                "#7",
+                "#12",
+                "#22"
+              ]
             }
           ]
         },
@@ -3213,7 +3219,7 @@
           "items": [
             {
               "qty": 8,
-              "dish": "Chicken",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "#2",
                 "#4",
@@ -3227,21 +3233,9 @@
             },
             {
               "qty": 1,
-              "dish": "Fillet steak",
+              "dish": "Fillet steak (medium rare)",
               "guests": [
                 "#9"
-              ]
-            },
-            {
-              "qty": 6,
-              "dish": "Italian sausage pasta",
-              "guests": [
-                "#1",
-                "#6",
-                "#8",
-                "#10",
-                "#13",
-                "#14"
               ]
             },
             {
@@ -3254,13 +3248,25 @@
             },
             {
               "qty": 5,
-              "dish": "Salmon",
+              "dish": "Salmon fillet",
               "guests": [
                 "#5",
                 "#7",
                 "#11",
                 "#12",
                 "#21"
+              ]
+            },
+            {
+              "qty": 6,
+              "dish": "Sausage pasta",
+              "guests": [
+                "#1",
+                "#6",
+                "#8",
+                "#10",
+                "#13",
+                "#14"
               ]
             }
           ]
@@ -3318,6 +3324,7 @@
       "time": "TBC",
       "guests": 12,
       "name": "Adaline C.",
+      "menu": "À la carte",
       "provisional": true,
       "alerts": [],
       "notes": [
@@ -3385,16 +3392,16 @@
             },
             {
               "qty": 1,
-              "dish": "Steak platter (medium)",
+              "dish": "Steak platter (medium rare), new potatoes [CHECK]",
               "guests": [
-                "#2"
+                "#1"
               ]
             },
             {
               "qty": 1,
-              "dish": "Steak platter (medium rare), new potatoes [CHECK]",
+              "dish": "Steak platter (medium)",
               "guests": [
-                "#1"
+                "#2"
               ]
             }
           ]
@@ -3407,6 +3414,7 @@
       "time": "19:45",
       "guests": 2,
       "name": "Fung Ye T.",
+      "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Order sent in the body of Fung Ye's email of 4 Dec, as the .pages form could not be opened. No dietary needs mentioned.",
@@ -3440,14 +3448,14 @@
           "items": [
             {
               "qty": 1,
-              "dish": "Chicken breast",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Solome"
               ]
             },
             {
               "qty": 1,
-              "dish": "Fillet of salmon",
+              "dish": "Salmon fillet",
               "guests": [
                 "Fung Ye"
               ]
@@ -3481,6 +3489,7 @@
       "time": "15:00",
       "guests": 49,
       "name": "Emma R. (Wolves Women)",
+      "menu": "Set menu (custom)",
       "alerts": [
         "Charlotte G.: nut allergy",
         "Craig B.: no mushrooms in the chicken",
@@ -3489,7 +3498,7 @@
       "notes": [
         "Booked for 15:00 on the main floor. Table back by 18:30 at the latest.",
         "Numbers went up to 49, as Gemma agreed on 1 Dec. The spreadsheet lists 49 guests (21 staff and 28 players).",
-        "The spreadsheet lists both \"Arancini\" and the BBQ pulled pork arancini as starters. Check whether \"Arancini\" is the same pulled pork arancini.",
+        "The spreadsheet lists both \"Arancini\" and the BBQ pulled pork arancini as starters. They are the same dish (the only arancini on the menu), so they are counted together.",
         "Craig B. wants no mushrooms in his chicken.",
         "Ellen J. asked for zero sugar drinks.",
         "Kate W. has no dessert. Mel F. has no starter."
@@ -3499,28 +3508,8 @@
           "course": "Starters",
           "items": [
             {
-              "qty": 14,
-              "dish": "Arancini",
-              "guests": [
-                "Russ",
-                "Karl M.",
-                "Lee R.",
-                "Nathan M.",
-                "Tom M.",
-                "Macca",
-                "Charlotte G. [NUT ALLERGY]",
-                "Yana D.",
-                "Amelia H.",
-                "AJ",
-                "Tammi G.",
-                "Hollie O.",
-                "Ellen J.",
-                "Robbo"
-              ]
-            },
-            {
               "qty": 1,
-              "dish": "Beetroot, goats cheese and walnut salad",
+              "dish": "Insalata noci, barbabietola e caprino",
               "guests": [
                 "Kate W."
               ]
@@ -3539,7 +3528,7 @@
             },
             {
               "qty": 5,
-              "dish": "Mushroom and mozzarella crêpe (v)",
+              "dish": "Mushroom crêpe (crespella) (v)",
               "guests": [
                 "KJ",
                 "Alex B.",
@@ -3549,9 +3538,23 @@
               ]
             },
             {
-              "qty": 22,
+              "qty": 36,
               "dish": "Pulled pork arancini",
               "guests": [
+                "Russ",
+                "Karl M.",
+                "Lee R.",
+                "Nathan M.",
+                "Tom M.",
+                "Macca",
+                "Charlotte G. [NUT ALLERGY]",
+                "Yana D.",
+                "Amelia H.",
+                "AJ",
+                "Tammi G.",
+                "Hollie O.",
+                "Ellen J.",
+                "Robbo",
                 "Erica H.",
                 "Craig B. [NO MUSHROOMS]",
                 "Hadyn",
@@ -3657,7 +3660,7 @@
             },
             {
               "qty": 6,
-              "dish": "Sea bass fillet",
+              "dish": "Sea bass (branzino al vino bianco)",
               "guests": [
                 "Russ",
                 "Emma",
@@ -3685,7 +3688,7 @@
           "items": [
             {
               "qty": 19,
-              "dish": "Cheesecake of the day",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Russ",
                 "Hadyn",
@@ -3710,7 +3713,7 @@
             },
             {
               "qty": 14,
-              "dish": "Chocolate profiteroles",
+              "dish": "Profiteroles",
               "guests": [
                 "Craig B. [NO MUSHROOMS]",
                 "Royston W.",
@@ -3730,7 +3733,7 @@
             },
             {
               "qty": 15,
-              "dish": "Italian tiramisu",
+              "dish": "Tiramisu",
               "guests": [
                 "Erica H.",
                 "Emma",
@@ -3759,6 +3762,7 @@
       "time": "18:00",
       "guests": 13,
       "name": "Marie T.",
+      "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Karl removed from all courses.",
@@ -3787,7 +3791,7 @@
             },
             {
               "qty": 3,
-              "dish": "Italian crêpe",
+              "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Krishna",
                 "Alicia",
@@ -3812,7 +3816,7 @@
           "items": [
             {
               "qty": 3,
-              "dish": "Chicken breast",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "James",
                 "Mollie",
@@ -3821,7 +3825,7 @@
             },
             {
               "qty": 4,
-              "dish": "Fillet steak",
+              "dish": "Fillet steak (medium rare)",
               "guests": [
                 "Paul",
                 "Dean",
@@ -3830,27 +3834,27 @@
               ]
             },
             {
+              "qty": 4,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Caitlin",
+                "Marie",
+                "Josh",
+                "Krishna"
+              ]
+            },
+            {
               "qty": 1,
-              "dish": "Salmon",
+              "dish": "Salmon fillet",
               "guests": [
                 "Sapphire"
               ]
             },
             {
               "qty": 1,
-              "dish": "Short pasta with Italian sausage",
+              "dish": "Sausage pasta",
               "guests": [
                 "Rafael"
-              ]
-            },
-            {
-              "qty": 4,
-              "dish": "Short pasta with mushrooms",
-              "guests": [
-                "Caitlin",
-                "Marie",
-                "Josh",
-                "Krishna"
               ]
             }
           ]
@@ -3860,7 +3864,7 @@
           "items": [
             {
               "qty": 3,
-              "dish": "Cheesecake",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Paul",
                 "Kelly",
@@ -3899,6 +3903,7 @@
       "time": "17:15",
       "guests": 10,
       "name": "Jay C.",
+      "menu": "Christmas set menu and à la carte",
       "alerts": [
         "Icey: no cheese (check)"
       ],
@@ -3923,13 +3928,6 @@
           "course": "Starters",
           "items": [
             {
-              "qty": 1,
-              "dish": "Arancini con pulled pork",
-              "guests": [
-                "Dana-Jane"
-              ]
-            },
-            {
               "qty": 2,
               "dish": "Breaded prawns",
               "guests": [
@@ -3951,27 +3949,19 @@
                 "Sharon",
                 "Taj K."
               ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Dana-Jane"
+              ]
             }
           ]
         },
         {
           "course": "Mains",
           "items": [
-            {
-              "qty": 1,
-              "dish": "Branzino al vino bianco",
-              "guests": [
-                "Taj K."
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Fillet of salmon",
-              "guests": [
-                "Jay",
-                "Jas"
-              ]
-            },
             {
               "qty": 2,
               "dish": "Lasagna al forno",
@@ -4008,6 +3998,21 @@
               "guests": [
                 "Charmaine"
               ]
+            },
+            {
+              "qty": 2,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Jay",
+                "Jas"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Sea bass (branzino al vino bianco)",
+              "guests": [
+                "Taj K."
+              ]
             }
           ]
         },
@@ -4024,7 +4029,7 @@
             },
             {
               "qty": 2,
-              "dish": "Cheesecake of the day",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Jay",
                 "Jas"
@@ -4052,7 +4057,7 @@
           "items": [
             {
               "qty": 5,
-              "dish": "Patatine semplici",
+              "dish": "Fries",
               "guests": [
                 "Kate",
                 "T",
@@ -4063,7 +4068,7 @@
             },
             {
               "qty": 2,
-              "dish": "Pizza all'aglio (garlic bread pizza)",
+              "dish": "Pizza all'aglio (garlic bread)",
               "guests": [
                 "T",
                 "Sharon"
@@ -4079,6 +4084,7 @@
       "time": "16:45",
       "guests": 11,
       "name": "Mollie H. (Podular Systems)",
+      "menu": "À la carte",
       "alerts": [
         "Manth: vegan"
       ],
@@ -4105,6 +4111,13 @@
             },
             {
               "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Charlotte"
+              ]
+            },
+            {
+              "qty": 1,
               "dish": "Bruschetta",
               "guests": [
                 "Lea"
@@ -4115,13 +4128,6 @@
               "dish": "Bruschetta (vegan)",
               "guests": [
                 "Manth [VEGAN]"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Carpaccio",
-              "guests": [
-                "Charlotte"
               ]
             }
           ]
@@ -4151,14 +4157,6 @@
               ]
             },
             {
-              "qty": 2,
-              "dish": "Pesce spada alla pizzaiola (swordfish)",
-              "guests": [
-                "Dom",
-                "Charlotte"
-              ]
-            },
-            {
               "qty": 1,
               "dish": "Pizza capricciosa",
               "guests": [
@@ -4179,6 +4177,14 @@
               "dish": "Pizza sorpresa (calzone if possible)",
               "guests": [
                 "George"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Swordfish (pesce spada alla pizzaiola)",
+              "guests": [
+                "Dom",
+                "Charlotte"
               ]
             }
           ]
@@ -4224,6 +4230,7 @@
       "time": "18:45",
       "guests": 19,
       "name": "Shander H. (collection)",
+      "menu": "À la carte",
       "provisional": true,
       "guestsLabel": "portions",
       "alerts": [
@@ -4249,11 +4256,6 @@
           "items": [
             {
               "qty": 1,
-              "dish": "Branzino al vino bianco",
-              "guests": []
-            },
-            {
-              "qty": 1,
               "dish": "Chicken goujons (child)",
               "guests": []
             },
@@ -4269,7 +4271,7 @@
             },
             {
               "qty": 3,
-              "dish": "Lasagne",
+              "dish": "Lasagna al forno",
               "guests": []
             },
             {
@@ -4279,17 +4281,22 @@
             },
             {
               "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": []
+            },
+            {
+              "qty": 1,
               "dish": "Pasta con salsiccia piccante",
               "guests": []
             },
             {
               "qty": 1,
-              "dish": "Penne arrabbiata with chicken",
+              "dish": "Rib eye steak (medium rare)",
               "guests": []
             },
             {
               "qty": 1,
-              "dish": "Rib eye steak (medium rare)",
+              "dish": "Sea bass (branzino al vino bianco)",
               "guests": []
             }
           ]
@@ -4299,7 +4306,7 @@
           "items": [
             {
               "qty": 3,
-              "dish": "Chips (large portion)",
+              "dish": "Fries (large portion)",
               "guests": []
             }
           ]
@@ -4312,6 +4319,7 @@
       "time": "20:30",
       "guests": 10,
       "name": "Charlie T.",
+      "menu": "À la carte",
       "alerts": [],
       "notes": [
         "Charlie and Andy share one antipasto per due.",
@@ -4381,23 +4389,16 @@
             },
             {
               "qty": 1,
-              "dish": "Filetto ai funghi",
+              "dish": "Filetto ai funghi (medium rare)",
               "guests": [
                 "Ian"
               ]
             },
             {
               "qty": 1,
-              "dish": "Filetto ai funghi (no mash)",
+              "dish": "Filetto ai funghi (medium rare), no mash",
               "guests": [
                 "Jordan"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Pasta ai gamberi piccante",
-              "guests": [
-                "Tony"
               ]
             },
             {
@@ -4418,6 +4419,13 @@
             },
             {
               "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Tony"
+              ]
+            },
+            {
+              "qty": 1,
               "dish": "Pollo al dolcelatte",
               "guests": [
                 "Dave"
@@ -4430,37 +4438,37 @@
           "items": [
             {
               "qty": 1,
-              "dish": "Bruschetta al pomodoro",
+              "dish": "Bruschetta",
               "guests": [
                 "Tony"
               ]
             },
             {
               "qty": 1,
-              "dish": "Patatine alle erbe + truffle",
-              "guests": [
-                "Jordan"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Patatine formaggiose (fries with parmesan)",
-              "guests": [
-                "Andy"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Patatine semplici",
+              "dish": "Fries",
               "guests": [
                 "Rob"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pizza all'aglio",
+              "dish": "Patatine formaggiose",
+              "guests": [
+                "Andy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
               "guests": [
                 "Charlie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Truffle fries",
+              "guests": [
+                "Jordan"
               ]
             },
             {
@@ -4481,6 +4489,7 @@
       "time": "13:30",
       "guests": 15,
       "name": "Sangeeta S. (LGPS Central)",
+      "menu": "Christmas set menu",
       "alerts": [
         "Ryan C.: vegan and nut free",
         "Matt R.: gluten free and dairy free",
@@ -4503,7 +4512,7 @@
           "items": [
             {
               "qty": 1,
-              "dish": "Beef carpaccio",
+              "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "David K."
               ]
@@ -4535,7 +4544,7 @@
             },
             {
               "qty": 2,
-              "dish": "Italian crêpe with mushrooms",
+              "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Baljinder M.",
                 "Yousif A. [ALCOHOL FREE]"
@@ -4557,7 +4566,7 @@
           "items": [
             {
               "qty": 7,
-              "dish": "Chicken breast sous vide",
+              "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Aaron K.",
                 "Anyes G.",
@@ -4570,28 +4579,35 @@
             },
             {
               "qty": 1,
-              "dish": "Fillet of salmon",
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Baljinder M."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
               "guests": [
                 "Christine B."
               ]
             },
             {
               "qty": 1,
-              "dish": "Fillet of salmon, alcohol-free sauce",
+              "dish": "Salmon fillet, alcohol-free sauce",
               "guests": [
                 "Yousif A. [ALCOHOL FREE]"
               ]
             },
             {
               "qty": 1,
-              "dish": "Short pasta with duo of sausage",
+              "dish": "Sausage pasta",
               "guests": [
                 "Emma S."
               ]
             },
             {
               "qty": 1,
-              "dish": "Short pasta with duo of sausage, no sausage",
+              "dish": "Sausage pasta, no sausage",
               "guests": [
                 "Rachel T."
               ]
@@ -4602,13 +4618,6 @@
               "guests": [
                 "Ryan C. [VEGAN] [NUT FREE]"
               ]
-            },
-            {
-              "qty": 1,
-              "dish": "Short pasta with mushrooms",
-              "guests": [
-                "Baljinder M."
-              ]
             }
           ]
         },
@@ -4617,7 +4626,7 @@
           "items": [
             {
               "qty": 5,
-              "dish": "Cheesecake of the day",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Baljinder M.",
                 "Chris N.",
@@ -4628,7 +4637,7 @@
             },
             {
               "qty": 4,
-              "dish": "Chocolate profiteroles",
+              "dish": "Profiteroles",
               "guests": [
                 "Aaron K.",
                 "Christine B.",
@@ -4638,7 +4647,7 @@
             },
             {
               "qty": 2,
-              "dish": "Italian tiramisu",
+              "dish": "Tiramisu",
               "guests": [
                 "Anyes G.",
                 "David K."

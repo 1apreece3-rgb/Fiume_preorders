@@ -114,6 +114,9 @@
   .changes { margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: #e8eef6; color: #1f3a5c; font-size: 14px; }
   .changes-label { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
   .changes div + div { margin-top: 4px; }
+  .flag.menu-set { background: #e3f1e5; color: #1f6f43; }
+  .flag.menu-mix { background: #fbf0d9; color: #8a5a00; }
+  .flag.menu-alc { background: #efe8de; color: var(--ink); }
   .flag.upd { background: #e8eef6; color: #1f3a5c; }
   .send-btn {
     display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
@@ -282,11 +285,20 @@
     if (b.alerts && b.alerts.length) return true;
     return JSON.stringify(b.courses).indexOf('[') !== -1 && /\[[A-Z]/.test(JSON.stringify(b.courses));
   }
+  // Accent-free lower case, so "crepe" finds "crêpe".
+  function fold(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function menuFlag(b) {
+    if (!b.menu) return '';
+    var m = fold(b.menu), cls = 'menu-alc', label = b.menu;
+    if (m.indexOf('christmas') !== -1 && m.indexOf('carte') !== -1) { cls = 'menu-mix'; label = '🎄 Set menu + à la carte'; }
+    else if (m.indexOf('set menu') !== -1) { cls = 'menu-set'; label = (m.indexOf('christmas') !== -1 ? '🎄 ' : '') + b.menu; }
+    return '<span class="flag ' + cls + '">' + esc(label) + '</span>';
+  }
   function matches(b, q) {
     if (!q) return true;
-    var hay = [b.name, (b.alerts || []).join(' '), (b.notes || []).join(' '), (b.changes || []).join(' ')];
+    var hay = [b.name, b.menu || '', (b.alerts || []).join(' '), (b.notes || []).join(' '), (b.changes || []).join(' ')];
     b.courses.forEach(function (c) { c.items.forEach(function (i) { hay.push(i.dish, i.guests.join(' ')); }); });
-    return hay.join(' ').toLowerCase().indexOf(q) !== -1;
+    return fold(hay.join(' ')).indexOf(q) !== -1;
   }
 
   // ---------- Sending (today's bookings only, ticks saved on this device) ----------
@@ -408,6 +420,7 @@
     var flags = '';
     var isToday = b.date === todayStr(0);
     var sc = isToday ? sentCount(b) : null;
+    flags += menuFlag(b);
     if (b.provisional) flags += '<span class="flag warn">Provisional</span>';
     var st = isToday ? sendStatus(b) : '';
     if (st) flags += '<span class="flag sendflag">' + esc(st) + '</span>';
@@ -416,7 +429,7 @@
     if (b.photos && b.photos.length) flags += '<span class="flag muted">📄 Written order</span>';
     if (b.notes && b.notes.length) flags += '<span class="flag muted">' + b.notes.length + ' note' + (b.notes.length > 1 ? 's' : '') + '</span>';
 
-    var body = '<div class="print-head"><h2>' + esc(b.name) + '</h2><div>' + esc(dayLabel(b.date)) + ' · ' + esc(b.time) + ' · ' + b.guests + ' ' + esc(b.guestsLabel || 'guests') + (b.provisional ? ' · PROVISIONAL' : '') + '</div></div>';
+    var body = '<div class="print-head"><h2>' + esc(b.name) + '</h2><div>' + esc(dayLabel(b.date)) + ' · ' + esc(b.time) + ' · ' + b.guests + ' ' + esc(b.guestsLabel || 'guests') + (b.menu ? ' · ' + esc(b.menu) : '') + (b.provisional ? ' · PROVISIONAL' : '') + '</div></div>';
     if (isToday) body += '<button type="button" class="send-btn" data-send="' + esc(b.id) + '">🍽 Sending' + (st ? ' <small>(' + esc(st) + ')</small>' : '') + '</button>';
     if (b.alerts && b.alerts.length) body += '<div class="alerts">' + b.alerts.map(function (a) { return '<div>⚠ ' + esc(a) + '</div>'; }).join('') + '</div>';
     if (b.notes && b.notes.length) body += '<div class="notes">' + b.notes.map(function (n) { return '<div>' + esc(n) + '</div>'; }).join('') + '</div>';
@@ -433,8 +446,8 @@
       var short = isFood && total < b.guests && !b.guestsLabel;
       body += '<div class="course">' + esc(c.course) + '<span class="' + (short ? 'short' : '') + '">' + total + ' ordered' + (short ? ' of ' + b.guests : '') + '</span></div>';
       c.items.forEach(function (i) {
-        var hl = q && (i.dish.toLowerCase().indexOf(q) !== -1);
-        var ghl = q && (i.guests.join(' ').toLowerCase().indexOf(q) !== -1);
+        var hl = q && (fold(i.dish).indexOf(q) !== -1);
+        var ghl = q && (fold(i.guests.join(' ')).indexOf(q) !== -1);
         body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(i.dish) + '</span></div>' +
           (i.guests.length ? '<div class="guests' + (ghl ? ' hl' : '') + '">' + i.guests.map(guestHtml).join(', ') + '</div>' : '') + '</div>';
       });
@@ -462,7 +475,7 @@
     }).sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); }).forEach(function (b) {
       b.courses.forEach(function (c) {
         c.items.forEach(function (i) {
-          if (i.dish.toLowerCase().indexOf(q) === -1) return;
+          if (fold(i.dish).indexOf(q) === -1) return;
           if (!days[b.date]) { days[b.date] = { total: 0, dishes: {}, list: [] }; order.push(b.date); }
           var d = days[b.date], key = c.course + '|' + i.dish;
           if (!d.dishes[key]) { d.dishes[key] = { dish: i.dish, course: c.course, qty: 0, from: [] }; d.list.push(key); }
@@ -489,7 +502,7 @@
   }
 
   function render() {
-    var q = searchEl.value.trim().toLowerCase();
+    var q = fold(searchEl.value.trim());
     var today = todayStr(0), tomorrow = todayStr(1), week = todayStr(7);
     renderTally(q, today, tomorrow);
     var items = data.bookings.filter(function (b) {
