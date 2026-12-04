@@ -1,51 +1,206 @@
 {
-  "about": "Dish names to use in preorders.json. Always write a dish with its name from this file, then any changes after a comma, e.g. \"Mushroom pasta, no walnuts\". The aliases are other ways customers write the same dish.",
-  "christmas_set_menu": {
-    "Starters": ["Beef carpaccio (bresaola)", "Breaded prawns", "Bruschetta", "Mushroom crêpe (crespella)", "Pulled pork arancini"],
-    "Mains": ["Chicken breast (peppercorn)", "Fillet steak", "Mushroom pasta", "Salmon fillet", "Sausage pasta"],
-    "Desserts": ["Honeycomb cheesecake", "Profiteroles", "Tiramisu"],
-    "Sides and extras": ["Honey carrots and parsnips", "Pigs in blankets"]
+ "about": "Dish names to use in preorders.json. Always write a dish with its name from this file, then any changes after a comma, e.g. \"Mushroom pasta, no walnuts\". The aliases are other ways customers write the same dish. Every dish ordered off the Christmas set menu gets \"xmas\": true on its item; the page shows a Christmas tree before it. In a booking that mixes the Christmas set menu and a la carte, split a dish into two items when some guests had it off each menu (the Christmas one with \"xmas\": true, the other without).",
+ "christmas_set_menu": {
+  "Starters": [
+   "Beef carpaccio (bresaola)",
+   "Breaded prawns",
+   "Bruschetta",
+   "Mushroom crêpe (crespella)",
+   "Pulled pork arancini"
+  ],
+  "Mains": [
+   "Chicken breast (peppercorn)",
+   "Fillet steak",
+   "Mushroom pasta",
+   "Salmon fillet",
+   "Sausage pasta"
+  ],
+  "Desserts": [
+   "Honeycomb cheesecake",
+   "Profiteroles",
+   "Tiramisu"
+  ],
+  "Sides and extras": [
+   "Honey carrots and parsnips",
+   "Pigs in blankets"
+  ]
+ },
+ "aliases": {
+  "Starters": {
+   "Beef carpaccio (bresaola)": [
+    "Beef carpaccio",
+    "Carpaccio",
+    "Carpaccio di bresaola",
+    "Carpaccio of bresaola",
+    "Bresaola",
+    "Xmas beef carpaccio"
+   ],
+   "Breaded prawns": [
+    "Prawns",
+    "Tempura prawns",
+    "Prawns in tempura batter",
+    "Xmas breaded prawns"
+   ],
+   "Bruschetta": [
+    "Bruschetta al pomodoro",
+    "Xmas bruschetta"
+   ],
+   "Mushroom crêpe (crespella)": [
+    "Crêpe",
+    "Crepe",
+    "Italian crêpe",
+    "Italian crepe",
+    "Italian crêpe with mushrooms",
+    "Italian crepe with mushrooms",
+    "Mushroom crêpe",
+    "Mushroom crepe",
+    "Mushroom and mozzarella crêpe",
+    "Mushroom and mozzarella crepe",
+    "Crespella ai funghi",
+    "Crespella funghi"
+   ],
+   "Crespella ai funghi e salsiccia": [
+    "Crespella salsiccia"
+   ],
+   "Pulled pork arancini": [
+    "Arancini",
+    "Arancine",
+    "Pork arancini",
+    "Pork arancini balls",
+    "Pulled pork",
+    "Pulled pork arancini balls",
+    "Arancini con pulled pork",
+    "Arancine con pulled pork",
+    "BBQ pulled pork arancini",
+    "Xmas pork arancini"
+   ],
+   "Insalata noci, barbabietola e caprino": [
+    "Insalata noci barbabietola e caprino",
+    "Beetroot, goats cheese and walnut salad",
+    "Beetroot salad"
+   ],
+   "Pizza all'aglio (garlic bread)": [
+    "Pizza all'aglio",
+    "Pizza all'aglio (garlic bread pizza)",
+    "Garlic bread pizza"
+   ],
+   "Lobster ravioli": [
+    "Ravioli"
+   ]
   },
-  "aliases": {
-    "Starters": {
-      "Beef carpaccio (bresaola)": ["Beef carpaccio", "Carpaccio", "Carpaccio di bresaola", "Carpaccio of bresaola", "Bresaola", "Xmas beef carpaccio"],
-      "Breaded prawns": ["Prawns", "Tempura prawns", "Prawns in tempura batter", "Xmas breaded prawns"],
-      "Bruschetta": ["Bruschetta al pomodoro", "Xmas bruschetta"],
-      "Mushroom crêpe (crespella)": ["Crêpe", "Crepe", "Italian crêpe", "Italian crepe", "Italian crêpe with mushrooms", "Italian crepe with mushrooms", "Mushroom crêpe", "Mushroom crepe", "Mushroom and mozzarella crêpe", "Mushroom and mozzarella crepe", "Crespella ai funghi", "Crespella funghi"],
-      "Crespella ai funghi e salsiccia": ["Crespella salsiccia"],
-      "Pulled pork arancini": ["Arancini", "Arancine", "Pork arancini", "Pork arancini balls", "Pulled pork", "Pulled pork arancini balls", "Arancini con pulled pork", "Arancine con pulled pork", "BBQ pulled pork arancini", "Xmas pork arancini"],
-      "Insalata noci, barbabietola e caprino": ["Insalata noci barbabietola e caprino", "Beetroot, goats cheese and walnut salad", "Beetroot salad"],
-      "Pizza all'aglio (garlic bread)": ["Pizza all'aglio", "Pizza all'aglio (garlic bread pizza)", "Garlic bread pizza"],
-      "Lobster ravioli": ["Ravioli"]
-    },
-    "Mains": {
-      "Chicken breast (peppercorn)": ["Chicken", "Chicken breast", "Chicken breast sous vide", "Chicken breast sous vide, peppercorn sauce, mash and green beans", "Chicken peppercorn", "Xmas chicken peppercorn"],
-      "Fillet steak": ["Steak", "Xmas fillet steak"],
-      "Mushroom pasta": ["Short pasta with mushrooms", "Short pasta with mushrooms and walnuts", "Mushroom and walnut pasta", "Xmas mushroom pasta"],
-      "Salmon fillet": ["Salmon", "Fillet of salmon", "Xmas salmon"],
-      "Sausage pasta": ["Short pasta with sausage", "Short pasta with Italian sausage", "Short pasta with duo of sausage", "Italian sausage pasta", "Xmas sausage pasta"],
-      "Lasagna al forno": ["Lasagna", "Lasagne", "Lasagne al forno"],
-      "Scaloppina ai funghi": ["Scallopina ai funghi"],
-      "Pasta gamberi piccante": ["Pasta ai gamberi piccante"],
-      "Pasta del maresciallo": ["Pasta del Maresciallo"],
-      "Swordfish (pesce spada alla pizzaiola)": ["Swordfish", "Pesce spada alla pizzaiola", "Pesce spada alla pizzaiola (swordfish)"],
-      "Sea bass (branzino al vino bianco)": ["Seabass", "Sea bass", "Sea bass fillet", "Branzino al vino bianco"],
-      "Pasta arrabbiata with chicken": ["Pasta all'arrabbiata with chicken", "Penne arrabbiata with chicken"]
-    },
-    "Desserts": {
-      "Honeycomb cheesecake": ["Cheesecake", "Cheesecake of the day", "Chocolate and honeycomb cheesecake", "Xmas cheesecake"],
-      "Profiteroles": ["Chocolate profiteroles", "Xmas profiteroles"],
-      "Tiramisu": ["Italian tiramisu", "Xmas tiramisu"],
-      "Nutella crêpe": ["Crepe filled with Nutella", "Crêpe with Nutella", "Crepe with Nutella", "Nutella crepe"],
-      "Gelato": ["Gelato, one scoop", "Ice cream"]
-    },
-    "Sides and extras": {
-      "Bruschetta": ["Bruschetta al pomodoro"],
-      "Fries": ["Chips", "Traditional fries", "Patatine semplici"],
-      "Truffle fries": ["Patatine alle erbe + truffle"],
-      "Patatine formaggiose": ["Patatine formaggiose (fries with parmesan)"],
-      "Pizza all'aglio (garlic bread)": ["Pizza all'aglio", "Pizza all'aglio (garlic bread pizza)", "Garlic bread pizza"]
-    }
+  "Mains": {
+   "Chicken breast (peppercorn)": [
+    "Chicken",
+    "Chicken breast",
+    "Chicken breast sous vide",
+    "Chicken breast sous vide, peppercorn sauce, mash and green beans",
+    "Chicken peppercorn",
+    "Xmas chicken peppercorn"
+   ],
+   "Fillet steak": [
+    "Steak",
+    "Xmas fillet steak"
+   ],
+   "Mushroom pasta": [
+    "Short pasta with mushrooms",
+    "Short pasta with mushrooms and walnuts",
+    "Mushroom and walnut pasta",
+    "Xmas mushroom pasta"
+   ],
+   "Salmon fillet": [
+    "Salmon",
+    "Fillet of salmon",
+    "Xmas salmon"
+   ],
+   "Sausage pasta": [
+    "Short pasta with sausage",
+    "Short pasta with Italian sausage",
+    "Short pasta with duo of sausage",
+    "Italian sausage pasta",
+    "Xmas sausage pasta"
+   ],
+   "Lasagna al forno": [
+    "Lasagna",
+    "Lasagne",
+    "Lasagne al forno"
+   ],
+   "Scaloppina ai funghi": [
+    "Scallopina ai funghi"
+   ],
+   "Pasta gamberi piccante": [
+    "Pasta ai gamberi piccante"
+   ],
+   "Pasta del maresciallo": [
+    "Pasta del Maresciallo"
+   ],
+   "Swordfish (pesce spada alla pizzaiola)": [
+    "Swordfish",
+    "Pesce spada alla pizzaiola",
+    "Pesce spada alla pizzaiola (swordfish)"
+   ],
+   "Sea bass (branzino al vino bianco)": [
+    "Seabass",
+    "Sea bass",
+    "Sea bass fillet",
+    "Branzino al vino bianco"
+   ],
+   "Pasta arrabbiata with chicken": [
+    "Pasta all'arrabbiata with chicken",
+    "Penne arrabbiata with chicken"
+   ]
   },
-  "steaks": ["Fillet steak", "Rib eye funghi", "Filetto dolcelatte", "Filetto ai funghi"]
+  "Desserts": {
+   "Honeycomb cheesecake": [
+    "Cheesecake",
+    "Cheesecake of the day",
+    "Chocolate and honeycomb cheesecake",
+    "Xmas cheesecake"
+   ],
+   "Profiteroles": [
+    "Chocolate profiteroles",
+    "Xmas profiteroles"
+   ],
+   "Tiramisu": [
+    "Italian tiramisu",
+    "Xmas tiramisu"
+   ],
+   "Nutella crêpe": [
+    "Crepe filled with Nutella",
+    "Crêpe with Nutella",
+    "Crepe with Nutella",
+    "Nutella crepe"
+   ],
+   "Gelato": [
+    "Gelato, one scoop",
+    "Ice cream"
+   ]
+  },
+  "Sides and extras": {
+   "Bruschetta": [
+    "Bruschetta al pomodoro"
+   ],
+   "Fries": [
+    "Chips",
+    "Traditional fries",
+    "Patatine semplici"
+   ],
+   "Truffle fries": [
+    "Patatine alle erbe + truffle"
+   ],
+   "Patatine formaggiose": [
+    "Patatine formaggiose (fries with parmesan)"
+   ],
+   "Pizza all'aglio (garlic bread)": [
+    "Pizza all'aglio",
+    "Pizza all'aglio (garlic bread pizza)",
+    "Garlic bread pizza"
+   ]
+  }
+ },
+ "steaks": [
+  "Fillet steak",
+  "Rib eye funghi",
+  "Filetto dolcelatte",
+  "Filetto ai funghi"
+ ]
 }

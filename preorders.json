@@ -2382,7 +2382,8 @@
               "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "Jack"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
@@ -2399,20 +2400,34 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Gurbinder",
-                "Afnan",
                 "Sharan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Afnan"
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Pulled pork arancini",
               "guests": [
                 "Abi",
-                "Luke",
+                "Luke"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
                 "Sandy"
               ]
             }
@@ -2430,7 +2445,8 @@
                 "Luke",
                 "Sharan",
                 "Jack"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -2474,10 +2490,17 @@
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Honeycomb cheesecake",
               "guests": [
-                "Sharan",
+                "Sharan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
                 "Sandy"
               ]
             },
@@ -2494,15 +2517,23 @@
               "guests": [
                 "Gurbinder",
                 "Abi"
-              ]
+              ],
+              "xmas": true
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Tiramisu",
               "guests": [
-                "Steve",
                 "Luke",
                 "Jack"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Steve"
               ]
             }
           ]
@@ -2560,14 +2591,16 @@
               "guests": [
                 "Terry",
                 "Alan"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Breaded prawns",
               "guests": [
                 "Jack"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -2575,7 +2608,8 @@
               "guests": [
                 "Lynne",
                 "Nathan"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 8,
@@ -2589,7 +2623,8 @@
                 "Liam",
                 "Ava",
                 "Gill"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -2604,7 +2639,8 @@
                 "Lynne",
                 "Liam",
                 "Ava"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -2612,7 +2648,8 @@
               "guests": [
                 "Katie",
                 "George"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -2620,14 +2657,16 @@
               "guests": [
                 "Gill",
                 "Alan"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Mushroom pasta",
               "guests": [
                 "Chloe"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 3,
@@ -2636,14 +2675,16 @@
                 "Chris",
                 "Terry",
                 "Nathan"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Sausage pasta",
               "guests": [
                 "Wayne"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -2658,7 +2699,8 @@
                 "Wayne",
                 "Gill",
                 "Alan"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 6,
@@ -2670,7 +2712,8 @@
                 "Nathan",
                 "Liam",
                 "Ava"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 3,
@@ -2679,7 +2722,8 @@
                 "Katie",
                 "Chloe",
                 "Chris"
-              ]
+              ],
+              "xmas": true
             }
           ]
         }
@@ -3165,7 +3209,8 @@
               "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "#18"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 11,
@@ -3182,7 +3227,8 @@
                 "#17",
                 "#20",
                 "#21"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -3190,7 +3236,8 @@
               "guests": [
                 "#13",
                 "#19"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -3198,7 +3245,8 @@
               "guests": [
                 "#3",
                 "#10"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 6,
@@ -3210,7 +3258,8 @@
                 "#7",
                 "#12",
                 "#22"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3229,14 +3278,16 @@
                 "#19",
                 "#20",
                 "#22"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Fillet steak (medium rare)",
               "guests": [
                 "#9"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -3244,7 +3295,8 @@
               "guests": [
                 "#3",
                 "#16"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 5,
@@ -3255,7 +3307,8 @@
                 "#11",
                 "#12",
                 "#21"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 6,
@@ -3267,7 +3320,8 @@
                 "#10",
                 "#13",
                 "#14"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3288,7 +3342,8 @@
                 "#18",
                 "#20",
                 "#22"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 7,
@@ -3301,7 +3356,8 @@
                 "#13",
                 "#17",
                 "#21"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 5,
@@ -3312,7 +3368,8 @@
                 "#5",
                 "#16",
                 "#19"
-              ]
+              ],
+              "xmas": true
             }
           ]
         }
@@ -3432,14 +3489,16 @@
               "dish": "Breaded prawns",
               "guests": [
                 "Solome"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Bruschetta",
               "guests": [
                 "Fung Ye"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3451,14 +3510,16 @@
               "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Solome"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Salmon fillet",
               "guests": [
                 "Fung Ye"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3470,14 +3531,16 @@
               "dish": "Profiteroles",
               "guests": [
                 "Fung Ye"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Tiramisu",
               "guests": [
                 "Solome"
-              ]
+              ],
+              "xmas": true
             }
           ]
         }
@@ -3780,14 +3843,16 @@
                 "Kelly",
                 "Stacey",
                 "Rafael"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Bruschetta",
               "guests": [
                 "Josh"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 3,
@@ -3796,7 +3861,8 @@
                 "Krishna",
                 "Alicia",
                 "Sapphire"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 5,
@@ -3807,7 +3873,8 @@
                 "Caitlin",
                 "Marie",
                 "Mollie"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3821,7 +3888,8 @@
                 "James",
                 "Mollie",
                 "Kelly"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 4,
@@ -3831,7 +3899,8 @@
                 "Dean",
                 "Stacey",
                 "Alicia"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 4,
@@ -3841,21 +3910,24 @@
                 "Marie",
                 "Josh",
                 "Krishna"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Salmon fillet",
               "guests": [
                 "Sapphire"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Sausage pasta",
               "guests": [
                 "Rafael"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3869,7 +3941,8 @@
                 "Paul",
                 "Kelly",
                 "Stacey"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 3,
@@ -3878,7 +3951,8 @@
                 "Dean",
                 "Alicia",
                 "Rafael"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 7,
@@ -3891,7 +3965,8 @@
                 "Josh",
                 "Krishna",
                 "Sapphire"
-              ]
+              ],
+              "xmas": true
             }
           ]
         }
@@ -3933,7 +4008,8 @@
               "guests": [
                 "Jay",
                 "Jas"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
@@ -4005,7 +4081,8 @@
               "guests": [
                 "Jay",
                 "Jas"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
@@ -4033,7 +4110,8 @@
               "guests": [
                 "Jay",
                 "Jas"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
@@ -4515,7 +4593,8 @@
               "dish": "Beef carpaccio (bresaola)",
               "guests": [
                 "David K."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 5,
@@ -4526,21 +4605,24 @@
                 "Emma S.",
                 "Marchay V.",
                 "Tim M."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Bruschetta",
               "guests": [
                 "Rachel T."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Bruschetta, no mozzarella (vegan)",
               "guests": [
                 "Ryan C. [VEGAN] [NUT FREE]"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -4548,7 +4630,8 @@
               "guests": [
                 "Baljinder M.",
                 "Yousif A. [ALCOHOL FREE]"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 3,
@@ -4557,7 +4640,8 @@
                 "Chris N.",
                 "Christine B.",
                 "Ezinne A."
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -4575,49 +4659,56 @@
                 "Ezinne A.",
                 "Marchay V.",
                 "Tim M."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Mushroom pasta",
               "guests": [
                 "Baljinder M."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Salmon fillet",
               "guests": [
                 "Christine B."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Salmon fillet, alcohol-free sauce",
               "guests": [
                 "Yousif A. [ALCOHOL FREE]"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Sausage pasta",
               "guests": [
                 "Emma S."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Sausage pasta, no sausage",
               "guests": [
                 "Rachel T."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 1,
               "dish": "Short pasta, no sausage, no cheese fondue (vegan)",
               "guests": [
                 "Ryan C. [VEGAN] [NUT FREE]"
-              ]
+              ],
+              "xmas": true
             }
           ]
         },
@@ -4633,7 +4724,8 @@
                 "Emma S.",
                 "Tim M.",
                 "Yousif A. [ALCOHOL FREE]"
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 4,
@@ -4643,7 +4735,8 @@
                 "Christine B.",
                 "Ezinne A.",
                 "Marchay V."
-              ]
+              ],
+              "xmas": true
             },
             {
               "qty": 2,
@@ -4651,7 +4744,8 @@
               "guests": [
                 "Anyes G.",
                 "David K."
-              ]
+              ],
+              "xmas": true
             }
           ]
         }

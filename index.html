@@ -288,7 +288,9 @@
   // Accent-free lower case, so "crepe" finds "crêpe".
   function fold(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function isXmas(b) { return fold(b.menu || '').indexOf('christmas') !== -1; }
-  function nameOf(b) { return (isXmas(b) ? '🎄 ' : '') + b.name; }
+  function nameOf(b) { return b.name; }
+  // Christmas set menu dishes carry "xmas": true; show a tree before the dish name.
+  function dishLabel(i) { return (i.xmas ? '🎄 ' : '') + i.dish; }
   function menuFlag(b) {
     if (!b.menu) return '';
     var m = fold(b.menu), cls = 'menu-alc', label = b.menu;
@@ -324,12 +326,12 @@
   function tickList(b) {
     var out = [];
     b.courses.forEach(function (c) {
-      c.items.forEach(function (i) {
+      c.items.forEach(function (i, ii) {
         var seen = {};
         var gs = i.guests.length ? i.guests : Array.apply(null, Array(i.qty)).map(function (_, n) { return '#' + (n + 1); });
         gs.forEach(function (g) {
           seen[g] = (seen[g] || 0) + 1;
-          out.push({ course: c.course, dish: i.dish, guest: g, key: c.course + '|' + i.dish + '|' + g + '|' + seen[g] });
+          out.push({ course: c.course, dish: i.dish, item: i, guest: g, key: c.course + '|' + i.dish + '|' + g + '|' + seen[g] });
         });
       });
     });
@@ -379,9 +381,9 @@
       var cd = ct.filter(function (x) { return s[x.key]; }).length;
       html += '<div class="send-course' + (cd === ct.length && ct.length ? ' done' : '') + '">' + esc(c.course) + '<span>' + (cd === ct.length && ct.length ? '✓ ' + esc(courseWord(c.course)) + ' sent' : cd + ' of ' + ct.length + ' sent') + '</span></div>';
       c.items.forEach(function (i) {
-        var it = ct.filter(function (x) { return x.dish === i.dish; });
+        var it = ct.filter(function (x) { return x.item === i; });
         var idone = it.filter(function (x) { return s[x.key]; }).length;
-        html += '<div class="send-dish' + (idone === it.length && it.length ? ' done' : '') + '"><div class="send-dish-name">' + i.qty + '× ' + esc(i.dish) + '<span>' + idone + '/' + it.length + '</span></div><div class="send-names">' +
+        html += '<div class="send-dish' + (idone === it.length && it.length ? ' done' : '') + '"><div class="send-dish-name">' + i.qty + '× ' + esc(dishLabel(i)) + '<span>' + idone + '/' + it.length + '</span></div><div class="send-names">' +
           it.map(function (x) {
             return '<button type="button" class="gtick' + (s[x.key] ? ' sent' : '') + '" data-key="' + esc(x.key) + '" aria-pressed="' + (!!s[x.key]) + '">' + guestHtml(x.guest) + '</button>';
           }).join('') + '</div></div>';
@@ -450,7 +452,7 @@
       c.items.forEach(function (i) {
         var hl = q && (fold(i.dish).indexOf(q) !== -1);
         var ghl = q && (fold(i.guests.join(' ')).indexOf(q) !== -1);
-        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(i.dish) + '</span></div>' +
+        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(dishLabel(i)) + '</span></div>' +
           (i.guests.length ? '<div class="guests' + (ghl ? ' hl' : '') + '">' + i.guests.map(guestHtml).join(', ') + '</div>' : '') + '</div>';
       });
     });
@@ -479,10 +481,10 @@
         c.items.forEach(function (i) {
           if (fold(i.dish).indexOf(q) === -1) return;
           if (!days[b.date]) { days[b.date] = { total: 0, dishes: {}, list: [] }; order.push(b.date); }
-          var d = days[b.date], key = c.course + '|' + i.dish;
-          if (!d.dishes[key]) { d.dishes[key] = { dish: i.dish, course: c.course, qty: 0, from: [] }; d.list.push(key); }
+          var d = days[b.date], key = c.course + '|' + (i.xmas ? 'x|' : '|') + i.dish;
+          if (!d.dishes[key]) { d.dishes[key] = { dish: dishLabel(i), course: c.course, qty: 0, from: [] }; d.list.push(key); }
           d.dishes[key].qty += i.qty;
-          d.dishes[key].from.push((isXmas(b) ? '🎄 ' : '') + b.name.replace(/ \(.*\)$/, '') + ' ' + b.time + ' (' + i.qty + ')');
+          d.dishes[key].from.push(b.name.replace(/ \(.*\)$/, '') + ' ' + b.time + ' (' + i.qty + ')');
           d.total += i.qty; grand += i.qty;
         });
       });
