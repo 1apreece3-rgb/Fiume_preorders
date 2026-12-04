@@ -2369,6 +2369,9 @@
         "Sukh and Sandy want the Pasta del Maresciallo extra spicy.",
         "Order taken from the Word form attached to Sharan's email of 3 Dec."
       ],
+      "changes": [
+        "4 Dec: Plain cheesecake confirmed as honeycomb cheesecake (set menu)."
+      ],
       "courses": [
         {
           "course": "Starters",
@@ -2471,7 +2474,7 @@
             },
             {
               "qty": 1,
-              "dish": "Cheesecake",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Sharan"
               ]
@@ -2547,6 +2550,9 @@
       "notes": [
         "Fillet steaks for Gill and Alan well done.",
         "Katie and George on the set-menu medium-rare default."
+      ],
+      "changes": [
+        "4 Dec: Plain cheesecake confirmed as honeycomb cheesecake (set menu)."
       ],
       "courses": [
         {
@@ -2650,7 +2656,7 @@
           "items": [
             {
               "qty": 4,
-              "dish": "Cheesecake",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "Jack",
                 "Wayne",
@@ -3147,7 +3153,8 @@
         "26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.",
         "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet.",
         "30 Nov: Gemma H. will come in around midday on Tuesday 1 Dec to pay for the food and bring the final spreadsheet; Gemma agreed. No dishes changed yet.",
-        "1 Dec: Gemma H. sent the final spreadsheet with names and orders as a OneDrive link; everyone has paid and she is coming in around 3pm to pay for the food. The link could not be opened here, so no dishes changed yet."
+        "1 Dec: Gemma H. sent the final spreadsheet with names and orders as a OneDrive link; everyone has paid and she is coming in around 3pm to pay for the food. The link could not be opened here, so no dishes changed yet.",
+        "4 Dec: Plain cheesecake confirmed as honeycomb cheesecake (set menu)."
       ],
       "courses": [
         {
@@ -3269,7 +3276,7 @@
           "items": [
             {
               "qty": 10,
-              "dish": "Cheesecake",
+              "dish": "Honeycomb cheesecake",
               "guests": [
                 "#1",
                 "#6",
