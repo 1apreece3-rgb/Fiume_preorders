@@ -4293,6 +4293,108 @@
       ]
     },
     {
+      "id": "2026-12-11-tbc-gurdeep-m",
+      "date": "2026-12-11",
+      "time": "TBC",
+      "guests": 10,
+      "name": "Gurdeep M. (Taran's 40th birthday)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Order from Gurdeep's email of 5 Dec. The email gives Friday 11 December, table of 10, but no time. Check the time in the booking diary.",
+        "Taran's 40th birthday: please seat everyone together as confirmed and make it special.",
+        "Kash wants chillies added to her vegetarian pizza as she likes it spicy. Confirm which pizza (for example Pizza verdi).",
+        "Peeti's \"Pasta con fungi e olive\", Kabir's pepperoni pizza and Zora's plain cheese pasta are written as the email gives them; match to the menu.",
+        "Taran's garlic bread is written as a portion of garlic bread; served as Pizza all'aglio unless told otherwise.",
+        "No allergies or dietary needs mentioned. No starters or desserts on the pre-order."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Cheese pasta, plain",
+              "guests": [
+                "Zora"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": [
+                "Taran"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con funghi e olive",
+              "guests": [
+                "Peeti"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Ronak",
+                "Kartar",
+                "Karam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pepperoni pizza",
+              "guests": [
+                "Kabir"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Nic",
+                "Amo"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Vegetarian pizza, add chillies (spicy)",
+              "guests": [
+                "Kash"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 8,
+              "dish": "Fries",
+              "guests": [
+                "Amo",
+                "Peeti",
+                "Kash",
+                "Kabir",
+                "Zora",
+                "Ronak",
+                "Kartar",
+                "Karam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Taran"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-1645-mollie-h",
       "date": "2026-12-12",
       "time": "16:45",
