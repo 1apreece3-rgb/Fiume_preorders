@@ -618,6 +618,14 @@
     clearTimeout(showUpdated.timer);
     showUpdated.timer = setTimeout(function () { t.hidden = true; }, 6000);
   }
+  function courseRank(name) {
+    var n = fold(name);
+    if (n.indexOf('starter') !== -1 || n.indexOf('antipast') !== -1) return 1;
+    if (n.indexOf('main') !== -1) return 2;
+    if (n.indexOf('side') !== -1 || n.indexOf('extra') !== -1 || n.indexOf('contorn') !== -1) return 3;
+    if (n.indexOf('dessert') !== -1 || n.indexOf('dolci') !== -1) return 4;
+    return 5;
+  }
   function loadData(isRefresh) {
     return fetch('preorders.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -627,6 +635,13 @@
         var first = lastJson === null;
         lastJson = txt;
         data = d && Array.isArray(d.bookings) ? d : { bookings: [] };
+        // Kitchen order: starters, mains, then sides (served with mains), then desserts.
+        data.bookings.forEach(function (b) {
+          if (!Array.isArray(b.courses)) return;
+          b.courses = b.courses.map(function (c, i) { return { c: c, i: i }; }).sort(function (a, z) {
+            return courseRank(a.c.course) - courseRank(z.c.course) || a.i - z.i;
+          }).map(function (x) { return x.c; });
+        });
         if (d && d.updated) {
           var u = new Date(d.updated + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
           document.getElementById('foot').textContent = 'Last updated ' + u + ' · Fiume Italian Kitchen';
