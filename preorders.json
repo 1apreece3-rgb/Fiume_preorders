@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -3965,6 +3965,142 @@
                 "Josh",
                 "Krishna",
                 "Sapphire"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-1930-daphne-p",
+      "date": "2026-12-09",
+      "time": "19:30",
+      "guests": 9,
+      "name": "Daphne P.",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [],
+      "notes": [
+        "Order taken from the scanned handwritten pre-order form attached to Daphne's email of 5 Dec (subject \"Scanned Document\").",
+        "Daphne, Gill, Angie, Jackie, Sue, Bev, Rena and Kim chose dishes from the Christmas set menu. Dawn is ordering from the main menu.",
+        "Rena's fillet steak is cooked medium rare, as no cooking was written (house default).",
+        "Only 6 starters: Daphne, Kim and Dawn have no starter. Daphne and Kim are otherwise on the 3 course set menu; check whether they want a starter.",
+        "Dawn crossed out another dish and wrote Pizza margherita as her main.",
+        "No allergies or special requests written on the form."
+      ],
+      "photos": [
+        "photos/2026-12-09-1930-daphne-p-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Angie",
+                "Bev",
+                "Rena"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Jackie",
+                "Sue"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Gill"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Angie",
+                "Jackie",
+                "Bev"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Rena"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita",
+              "guests": [
+                "Dawn"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Daphne",
+                "Gill",
+                "Sue"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Kim"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Gill",
+                "Angie",
+                "Rena",
+                "Kim"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Dawn"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Tiramisu",
+              "guests": [
+                "Daphne",
+                "Jackie",
+                "Sue",
+                "Bev"
               ],
               "xmas": true
             }
