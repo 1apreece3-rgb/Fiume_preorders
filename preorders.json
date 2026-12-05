@@ -3378,16 +3378,18 @@
     {
       "id": "2026-12-05-tbc-adaline-c",
       "date": "2026-12-05",
-      "time": "TBC",
-      "guests": 12,
+      "time": "16:30",
+      "guests": 13,
       "name": "Adaline C.",
       "menu": "À la carte",
       "provisional": true,
       "alerts": [],
+      "changes": [
+        "5 Dec: Now 13 guests at 16:30. The two steak platters are each shared by 2 people, so the 11 mains feed all 13."
+      ],
       "notes": [
         "Email says \"Saturday 5th of August\"; taken as Saturday 5 December. Check the date.",
-        "Time not given in the email. Check the booking system.",
-        "Party of 12 but only 11 mains were sent, and no starters or desserts. Gemma has asked whether it is 11 orders.",
+        "13 guests at 16:30. 11 mains feed all 13: each of the two steak platters is shared by 2 people (#1 + #12 and #2 + #13). No starters or desserts on the pre-order.",
         "#1 asked for new potatoes with the steak platter. We do roast potatoes or fries; Gemma has asked which.",
         "#11's \"Pasta gamberi\" was written below the sign-off. Check whether it is Pasta gamberi piccante.",
         "Guests were not named, so they are numbered in the order of the email."
@@ -3451,14 +3453,14 @@
               "qty": 1,
               "dish": "Steak platter (medium rare), new potatoes [CHECK]",
               "guests": [
-                "#1"
+                "#1 + #12"
               ]
             },
             {
               "qty": 1,
               "dish": "Steak platter (medium)",
               "guests": [
-                "#2"
+                "#2 + #13"
               ]
             }
           ]
