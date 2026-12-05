@@ -3187,18 +3187,19 @@
       "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
-        "Guest names requested. Numbers follow the guest order in the submitted sheet.",
-        "Email confirms 5 December. The spreadsheet tab is labelled 7 December.",
-        "One more guest has pulled out, so 21 guests. Not yet known which one, so all 22 sheet orders are still listed. Two more may drop out because of a funeral (19 at worst). Gemma H. will now send the final list with names on Tuesday 1 Dec (one set of parents still sorting childcare).",
+        "Guest names and orders from the final list (Christmas night out 2026), received on 5 Dec.",
+        "Email confirms 5 December, and the final list is headed 5th December 2026.",
+        "One guest pulled out (old sheet guest #15: breaded prawns, chicken breast and honeycomb cheesecake), so 21 guests.",
         "Gemma H. would like to pop in and pay for the food in advance, so only drinks are paid on the night. She will come in around midday on Tuesday 1 Dec to pay and bring the final spreadsheet with names and orders.",
-        "The final list with names and orders was sent on 1 Dec as a OneDrive link (Christmas night out 2026.xlsx) that could not be opened here. Check it and update the names, numbers and dishes."
+        "The OneDrive spreadsheet sent on 1 Dec has now been checked: 21 guests with names and orders."
       ],
       "changes": [
         "26 Nov: One more guest pulled out; now 21 guests. Which guest is not yet known, so no dishes removed yet.",
         "28 Nov: Gemma H. asked to send the final details on Tuesday 1 Dec instead of Friday; Gemma agreed. No dishes changed yet.",
         "30 Nov: Gemma H. will come in around midday on Tuesday 1 Dec to pay for the food and bring the final spreadsheet; Gemma agreed. No dishes changed yet.",
         "1 Dec: Gemma H. sent the final spreadsheet with names and orders as a OneDrive link; everyone has paid and she is coming in around 3pm to pay for the food. The link could not be opened here, so no dishes changed yet.",
-        "4 Dec: Plain cheesecake confirmed as honeycomb cheesecake (set menu)."
+        "4 Dec: Plain cheesecake confirmed as honeycomb cheesecake (set menu).",
+        "5 Dec: Final list with names received; 21 guests. The guest who pulled out was #15 on the old sheet: removed 1 breaded prawns, 1 chicken breast (peppercorn) and 1 honeycomb cheesecake. Named all 21 guests."
       ],
       "courses": [
         {
@@ -3208,25 +3209,24 @@
               "qty": 1,
               "dish": "Beef carpaccio (bresaola)",
               "guests": [
-                "#18"
+                "Matt"
               ],
               "xmas": true
             },
             {
-              "qty": 11,
+              "qty": 10,
               "dish": "Breaded prawns",
               "guests": [
-                "#1",
-                "#2",
-                "#8",
-                "#9",
-                "#11",
-                "#14",
-                "#15",
-                "#16",
-                "#17",
-                "#20",
-                "#21"
+                "Aimee",
+                "Sunil",
+                "Hiren",
+                "Gemma",
+                "Kate",
+                "Steve",
+                "Mary-Jane",
+                "Rebecca",
+                "Jack",
+                "Kiran"
               ],
               "xmas": true
             },
@@ -3234,8 +3234,8 @@
               "qty": 2,
               "dish": "Bruschetta",
               "guests": [
-                "#13",
-                "#19"
+                "Laura",
+                "Bally"
               ],
               "xmas": true
             },
@@ -3243,8 +3243,8 @@
               "qty": 2,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
-                "#3",
-                "#10"
+                "Astrid",
+                "Wayne"
               ],
               "xmas": true
             },
@@ -3252,12 +3252,12 @@
               "qty": 6,
               "dish": "Pulled pork arancini",
               "guests": [
-                "#4",
-                "#5",
-                "#6",
-                "#7",
-                "#12",
-                "#22"
+                "Amarjit",
+                "Charlotte",
+                "Alex",
+                "Dimple",
+                "Phil",
+                "Ranj"
               ],
               "xmas": true
             }
@@ -3267,17 +3267,16 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 8,
+              "qty": 7,
               "dish": "Chicken breast (peppercorn)",
               "guests": [
-                "#2",
-                "#4",
-                "#15",
-                "#17",
-                "#18",
-                "#19",
-                "#20",
-                "#22"
+                "Sunil",
+                "Amarjit",
+                "Rebecca",
+                "Matt",
+                "Bally",
+                "Jack",
+                "Ranj"
               ],
               "xmas": true
             },
@@ -3285,7 +3284,7 @@
               "qty": 1,
               "dish": "Fillet steak (medium rare)",
               "guests": [
-                "#9"
+                "Gemma"
               ],
               "xmas": true
             },
@@ -3293,8 +3292,8 @@
               "qty": 2,
               "dish": "Mushroom pasta",
               "guests": [
-                "#3",
-                "#16"
+                "Astrid",
+                "Mary-Jane"
               ],
               "xmas": true
             },
@@ -3302,11 +3301,11 @@
               "qty": 5,
               "dish": "Salmon fillet",
               "guests": [
-                "#5",
-                "#7",
-                "#11",
-                "#12",
-                "#21"
+                "Charlotte",
+                "Dimple",
+                "Kate",
+                "Phil",
+                "Kiran"
               ],
               "xmas": true
             },
@@ -3314,12 +3313,12 @@
               "qty": 6,
               "dish": "Sausage pasta",
               "guests": [
-                "#1",
-                "#6",
-                "#8",
-                "#10",
-                "#13",
-                "#14"
+                "Aimee",
+                "Alex",
+                "Hiren",
+                "Wayne",
+                "Laura",
+                "Steve"
               ],
               "xmas": true
             }
@@ -3329,19 +3328,18 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 10,
+              "qty": 9,
               "dish": "Honeycomb cheesecake",
               "guests": [
-                "#1",
-                "#6",
-                "#7",
-                "#8",
-                "#9",
-                "#14",
-                "#15",
-                "#18",
-                "#20",
-                "#22"
+                "Aimee",
+                "Alex",
+                "Dimple",
+                "Hiren",
+                "Gemma",
+                "Steve",
+                "Matt",
+                "Jack",
+                "Ranj"
               ],
               "xmas": true
             },
@@ -3349,13 +3347,13 @@
               "qty": 7,
               "dish": "Profiteroles",
               "guests": [
-                "#4",
-                "#10",
-                "#11",
-                "#12",
-                "#13",
-                "#17",
-                "#21"
+                "Amarjit",
+                "Wayne",
+                "Kate",
+                "Phil",
+                "Laura",
+                "Rebecca",
+                "Kiran"
               ],
               "xmas": true
             },
@@ -3363,11 +3361,11 @@
               "qty": 5,
               "dish": "Tiramisu",
               "guests": [
-                "#2",
-                "#3",
-                "#5",
-                "#16",
-                "#19"
+                "Sunil",
+                "Astrid",
+                "Charlotte",
+                "Mary-Jane",
+                "Bally"
               ],
               "xmas": true
             }
