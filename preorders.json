@@ -4294,6 +4294,130 @@
       ]
     },
     {
+      "id": "2026-12-11-1945-brendan-o",
+      "date": "2026-12-11",
+      "time": "19:45",
+      "guests": 7,
+      "name": "Brendan O.",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Steaks cooked medium rare (house default, as no cooking was given).",
+        "Brendan asked for an email back confirming the pre-order was received; Gemma confirmed on 6 Dec."
+      ],
+      "photos": [
+        "photos/2026-12-11-1945-brendan-o-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Brendan",
+                "Neil"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Rob",
+                "Malkit",
+                "Nick"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Ranjit",
+                "Matt"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Malkit",
+                "Matt"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Ranjit",
+                "Nick"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Neil"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Brendan",
+                "Rob"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Brendan",
+                "Malkit",
+                "Ranjit"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Rob",
+                "Nick",
+                "Matt"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Neil"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-tbc-gurdeep-m",
       "date": "2026-12-11",
       "time": "TBC",
