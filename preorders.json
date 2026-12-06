@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -4309,10 +4309,11 @@
         "Taran's garlic bread is written as a portion of garlic bread; served as Pizza all'aglio unless told otherwise.",
         "No allergies or dietary needs mentioned. No starters on the pre-order.",
         "Gemma replied on 5 Dec that a minimum of two courses per person is needed (starters and mains, or mains and desserts).",
-        "All 10 guests will have a dessert but want to choose them on the day. Gurdeep asked on 5 Dec if that is okay; not yet confirmed by Fiume."
+        "All 10 guests will have a dessert but want to choose them on the day. Gemma agreed on 6 Dec, provided everyone does order a second course on the evening."
       ],
       "changes": [
-        "5 Dec: Gurdeep confirmed everyone will have a dessert (10 desserts), to be chosen on the day."
+        "5 Dec: Gurdeep confirmed everyone will have a dessert (10 desserts), to be chosen on the day.",
+        "6 Dec: Gemma agreed the desserts can be chosen on the evening, as long as everyone orders a second course."
       ],
       "courses": [
         {
@@ -4565,12 +4566,13 @@
         "Includes 2 children's meals (mac and cheese, chicken goujons).",
         "Pack in paper bags that can be carried upright and placed in a car boot.",
         "Shan asked Adam to acknowledge the final order.",
-        "Adam asked Shan on 3 Dec whether the chicken should go in one big tray or each portion packed individually; awaiting reply."
+        "Pack every meal individually (Shan's request of 6 Dec, agreed by Gemma)."
       ],
       "changes": [
         "2 Dec: Shan sent the final order. Now 19 meals: 3 lasagne, 1 penne arrabbiata with chicken, 1 branzino al vino bianco, 1 pasta con salsiccia piccante, 1 children's mac and cheese, 1 children's chicken goujons and 11 chicken scaloppina ai funghi (extra saucy), plus 3 large chips. Collection time moved to 18:45. One chicken scaloppina diner has a nut and seed allergy.",
         "2 Dec: Shan swapped 1 chicken scaloppina for a rib eye steak with its usual potatoes; now 10 chicken scaloppina.",
-        "3 Dec: Rib eye set to medium rare (house default, as no cooking was given)."
+        "3 Dec: Rib eye set to medium rare (house default, as no cooking was given).",
+        "6 Dec: Shan asked for each meal to be individually packaged rather than one big tray; Gemma agreed."
       ],
       "courses": [
         {
