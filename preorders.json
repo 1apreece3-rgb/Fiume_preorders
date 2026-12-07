@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -4102,6 +4102,149 @@
                 "Jackie",
                 "Sue",
                 "Bev"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-1900-abi-b",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "guests": 12,
+      "name": "Abi B. (L&C Refurb)",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Fillet steaks: no cooking given, so medium rare.",
+        "No sides ordered."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Becky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 6,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Abi",
+                "Clare",
+                "Adam W.",
+                "Rob",
+                "Janine",
+                "Ryan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Lee"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Stacie"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Evie",
+                "Dan",
+                "Jamie"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Clare",
+                "Ryan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 8,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Abi",
+                "Lee",
+                "Dan",
+                "Adam W.",
+                "Rob",
+                "Janine",
+                "Jamie",
+                "Stacie"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Becky",
+                "Evie"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 6,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Becky",
+                "Clare",
+                "Evie",
+                "Adam W.",
+                "Janine",
+                "Jamie"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Profiteroles",
+              "guests": [
+                "Lee",
+                "Dan",
+                "Rob",
+                "Ryan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Abi",
+                "Stacie"
               ],
               "xmas": true
             }
