@@ -4449,7 +4449,11 @@
         "Lilian D. is having the Christmas set menu; everyone else ticked the main menu.",
         "Steaks: no cooking given, so medium rare (Helen D. and Sharon R. filetto ai funghi, Marie L. filetto dolcelatte).",
         "Only 6 starters: Alex L., Sharon R. and Leah S. have no starter.",
-        "Alex W. and Marie L. ordered verdure miste as a side; Alex L., Sally B. and Sharon R. ordered pizza all'aglio as a side; Reza P. ordered bread selection and olives."
+        "Alex W., Marie L. and Sally B. ordered verdure miste as a side; Alex L. and Sharon R. ordered pizza all'aglio as a side; Reza P. ordered bread selection and olives."
+      ],
+      "changes": [
+        "7 Dec: Sally B. swapped her side of pizza all'aglio for verdure miste.",
+        "7 Dec: Alex L. added chorizo to his pasta carbonara with chilli."
       ],
       "courses": [
         {
@@ -4530,7 +4534,7 @@
             },
             {
               "qty": 1,
-              "dish": "Pasta carbonara, with chilli",
+              "dish": "Pasta carbonara, with chilli and chorizo",
               "guests": [
                 "Alex L."
               ]
@@ -4601,20 +4605,20 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Pizza all'aglio (garlic bread)",
               "guests": [
                 "Alex L.",
-                "Sally B.",
                 "Sharon R."
               ]
             },
             {
-              "qty": 2,
+              "qty": 3,
               "dish": "Verdure miste",
               "guests": [
                 "Alex W.",
-                "Marie L."
+                "Marie L.",
+                "Sally B."
               ]
             }
           ]
