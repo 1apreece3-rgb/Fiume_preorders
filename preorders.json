@@ -4437,6 +4437,191 @@
       ]
     },
     {
+      "id": "2026-12-11-1900-alex-l",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "guests": 9,
+      "name": "Alex L. (Charter Court)",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [],
+      "notes": [
+        "Order sent by Alex in the body of his email of 7 Dec (table of names and dishes).",
+        "Lilian D. is having the Christmas set menu; everyone else ticked the main menu.",
+        "Steaks: no cooking given, so medium rare (Helen D. and Sharon R. filetto ai funghi, Marie L. filetto dolcelatte).",
+        "Only 6 starters: Alex L., Sharon R. and Leah S. have no starter.",
+        "Alex W. and Marie L. ordered verdure miste as a side; Alex L., Sally B. and Sharon R. ordered pizza all'aglio as a side; Reza P. ordered bread selection and olives."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Helen D."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crespella ai funghi",
+              "guests": [
+                "Sally B."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crostini toscani",
+              "guests": [
+                "Marie L."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": [
+                "Alex W.",
+                "Reza P."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Lilian D."
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Lilian D."
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Filetto ai funghi (medium rare)",
+              "guests": [
+                "Helen D.",
+                "Sharon R."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Filetto dolcelatte (medium rare)",
+              "guests": [
+                "Marie L."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Reza P.",
+                "Leah S."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta carbonara, with chilli",
+              "guests": [
+                "Alex L."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Alex W.",
+                "Sally B."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Helen D."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Alex W.",
+                "Leah S."
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Reza P.",
+                "Sally B.",
+                "Sharon R."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Lilian D."
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Alex L.",
+                "Marie L."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Reza P."
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Alex L.",
+                "Sally B.",
+                "Sharon R."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Verdure miste",
+              "guests": [
+                "Alex W.",
+                "Marie L."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-1945-brendan-o",
       "date": "2026-12-11",
       "time": "19:45",
