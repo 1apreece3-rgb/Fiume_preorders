@@ -4110,6 +4110,132 @@
       ]
     },
     {
+      "id": "2026-12-10-1730-gurjeet-p",
+      "date": "2026-12-10",
+      "time": "17:30",
+      "guests": 8,
+      "name": "Gurjeet P.",
+      "menu": "À la carte",
+      "alerts": [
+        "Ellie: gluten free"
+      ],
+      "notes": [
+        "Pre-order sent as a photo of the pre-order form on 7 Dec.",
+        "Originally booked for 10; Gurjeet says 8 will attend.",
+        "Jen and Ellie have no starter. No sides or desserts ordered.",
+        "Gurjeet wants his pizza diavola extra spicy."
+      ],
+      "photos": [
+        "photos/2026-12-10-1730-gurjeet-p-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Sharon",
+                "Rohini"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Gurjeet"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": [
+                "Fran"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Katie",
+                "Ailsa"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Rohini"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con agnello brasato, with gluten free pasta",
+              "guests": [
+                "Ellie [GF]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Sharon"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Ailsa"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Carla",
+              "guests": [
+                "Jen"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza diavola",
+              "guests": [
+                "Katie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza diavola, extra spicy",
+              "guests": [
+                "Gurjeet"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza marinara",
+              "guests": [
+                "Fran"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": []
+        },
+        {
+          "course": "Sides and extras",
+          "items": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-1900-abi-b",
       "date": "2026-12-10",
       "time": "19:00",
@@ -5448,6 +5574,153 @@
                 "David K."
               ],
               "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-1800-charlotte-t",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "guests": 10,
+      "name": "Charlotte T.",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent as a Word form on 7 Dec.",
+        "Stacie and Charlotte's starters are bread selection and olives and pizza all'aglio. Steph, Holly and Yasmin have no starter.",
+        "Sides read from the form layout: patatine alle erbe for Steph, Holly and Matt; pizza all'aglio for Yasmin. Check against the form.",
+        "No desserts ordered."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Stacie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Chanelle"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Charlotte"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Chad",
+                "Hayley",
+                "Matt"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Kim"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Flambé di gamberoni",
+              "guests": [
+                "Charlotte"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Chad",
+                "Holly",
+                "Matt"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": [
+                "Steph"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": [
+                "Chanelle"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Kim"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Yasmin"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo al dolcelatte",
+              "guests": [
+                "Stacie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Hayley"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": []
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Patatine alle erbe",
+              "guests": [
+                "Steph",
+                "Holly",
+                "Matt"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Yasmin"
+              ]
             }
           ]
         }
