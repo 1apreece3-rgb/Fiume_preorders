@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -4231,13 +4231,16 @@
       "id": "2026-12-10-1900-abi-b",
       "date": "2026-12-10",
       "time": "19:00",
-      "guests": 12,
+      "guests": 14,
       "name": "Abi B. (L&C Refurb)",
       "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Fillet steaks: no cooking given, so medium rare.",
-        "No sides ordered."
+        "No sides ordered.",
+        "Adam (added 8 Dec) is a different guest from Adam W.",
+        "Gemma said the table will be quite tight for 14 but they can fit.",
+        "Abi asked on 8 Dec if the table time can be extended; not confirmed yet."
       ],
       "courses": [
         {
@@ -4252,7 +4255,7 @@
               "xmas": true
             },
             {
-              "qty": 6,
+              "qty": 7,
               "dish": "Breaded prawns",
               "guests": [
                 "Abi",
@@ -4260,7 +4263,8 @@
                 "Adam W.",
                 "Rob",
                 "Janine",
-                "Ryan"
+                "Ryan",
+                "Adam"
               ],
               "xmas": true
             },
@@ -4273,10 +4277,11 @@
               "xmas": true
             },
             {
-              "qty": 1,
+              "qty": 2,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
-                "Stacie"
+                "Stacie",
+                "Sophia"
               ],
               "xmas": true
             },
@@ -4296,16 +4301,17 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 2,
+              "qty": 3,
               "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Clare",
-                "Ryan"
+                "Ryan",
+                "Sophia"
               ],
               "xmas": true
             },
             {
-              "qty": 8,
+              "qty": 9,
               "dish": "Fillet steak (medium rare)",
               "guests": [
                 "Abi",
@@ -4315,7 +4321,8 @@
                 "Rob",
                 "Janine",
                 "Jamie",
-                "Stacie"
+                "Stacie",
+                "Adam"
               ],
               "xmas": true
             },
@@ -4334,7 +4341,7 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 6,
+              "qty": 7,
               "dish": "Honeycomb cheesecake",
               "guests": [
                 "Becky",
@@ -4342,18 +4349,20 @@
                 "Evie",
                 "Adam W.",
                 "Janine",
-                "Jamie"
+                "Jamie",
+                "Sophia"
               ],
               "xmas": true
             },
             {
-              "qty": 4,
+              "qty": 5,
               "dish": "Profiteroles",
               "guests": [
                 "Lee",
                 "Dan",
                 "Rob",
-                "Ryan"
+                "Ryan",
+                "Adam"
               ],
               "xmas": true
             },
@@ -4368,6 +4377,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "8 Dec: Adam and Sophia added. Adam: breaded prawns, fillet steak (medium rare) and profiteroles; Sophia: mushroom crêpe, chicken breast (peppercorn) and honeycomb cheesecake. Now 14 guests."
       ]
     },
     {
@@ -5396,13 +5408,13 @@
       "notes": [
         "Christmas set menu. Booked 13:30 to 15:30, so the table is needed back by 15:30.",
         "Numbers reduced to 15 because Mandip R. cannot attend; Gemma amended this on 3 Dec.",
-        "Matt R. has not chosen yet. He is happy with any gluten free and dairy free option; Sangeeta asked Fiume to email him with the options.",
         "Sonia G. has not sent her choices yet; Sangeeta is chasing them.",
         "Rachel T. asked for the Italian sausage pasta without the sausage.",
         "Ryan C. needs vegan and nut free: bruschetta without mozzarella, and the pasta without sausage and without cheese fondue.",
         "Yousif A. asked for an alcohol-free sauce on his salmon.",
-        "Only 13 starters and mains: Matt R. and Sonia G. have not chosen yet.",
-        "Only 11 desserts: Matt R., Sonia G., Rachel T. and Ryan C. have not chosen a dessert."
+        "Only 14 starters and mains: Sonia G. has not chosen yet.",
+        "Only 12 desserts: Sonia G., Rachel T. and Ryan C. have not chosen a dessert.",
+        "Matt R.'s gluten free and dairy free choices were from the options Gemma offered on 8 Dec; his Biscoff crêpe is the dairy and gluten free dessert option."
       ],
       "courses": [
         {
@@ -5425,6 +5437,14 @@
                 "Emma S.",
                 "Marchay V.",
                 "Tim M."
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Breaded prawns, gluten free and dairy free",
+              "guests": [
+                "Matt R. [GF] [DAIRY FREE]"
               ],
               "xmas": true
             },
@@ -5484,6 +5504,14 @@
             },
             {
               "qty": 1,
+              "dish": "Chicken breast (peppercorn), red wine sauce instead of peppercorn, gluten free and dairy free",
+              "guests": [
+                "Matt R. [GF] [DAIRY FREE]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
               "dish": "Mushroom pasta",
               "guests": [
                 "Baljinder M."
@@ -5536,6 +5564,14 @@
           "course": "Desserts",
           "items": [
             {
+              "qty": 1,
+              "dish": "Biscoff crêpe, gluten free and dairy free",
+              "guests": [
+                "Matt R. [GF] [DAIRY FREE]"
+              ],
+              "xmas": true
+            },
+            {
               "qty": 5,
               "dish": "Honeycomb cheesecake",
               "guests": [
@@ -5566,6 +5602,248 @@
                 "David K."
               ],
               "xmas": true
+            }
+          ]
+        }
+      ],
+      "changes": [
+        "8 Dec: Matt R. chose his order: breaded prawns, chicken breast with red wine sauce instead of peppercorn and a Biscoff crêpe, all gluten free and dairy free."
+      ]
+    },
+    {
+      "id": "2026-12-17-1300-raj-a",
+      "date": "2026-12-17",
+      "time": "13:00",
+      "guests": 15,
+      "name": "Raj A. (Cadent)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent as a Word form by Andrew R. on 8 Dec.",
+        "Numbers reduced from 20 to 15 as some of the team cannot attend; Andrew confirmed on 8 Dec and Gemma amended.",
+        "Will has not chosen yet; Andrew will send an update about him.",
+        "Only 14 starters and mains: Will has not chosen. Only 13 desserts: Kerris has no dessert and Will has not chosen.",
+        "Lauren's starter is pizza all'aglio. Gina is having a cortado instead of a dessert.",
+        "Dion asked for a Guinness."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Kevin"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari e pesciolini alla scabecciu",
+              "guests": [
+                "Tony"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "James"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": [
+                "Jo"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Gina"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Raj",
+                "Ajay"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Lauren"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Sarah",
+                "Kerris",
+                "Andrew"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Katie",
+                "Simon C.",
+                "Dion"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Cotoletta alla bolognese",
+              "guests": [
+                "Tony",
+                "Sarah",
+                "Simon C."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Andrew",
+                "Gina"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta all'arrabbiata",
+              "guests": [
+                "Jo",
+                "Ajay"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta del maresciallo",
+              "guests": [
+                "Lauren"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta mare e monti",
+              "guests": [
+                "Kevin"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Kerris"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Carla",
+              "guests": [
+                "James"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pizza margherita",
+              "guests": [
+                "Raj",
+                "Dion"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Katie"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Lauren",
+                "Kevin"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Cortado (coffee instead of dessert)",
+              "guests": [
+                "Gina"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Gelato affogato",
+              "guests": [
+                "Simon C.",
+                "James",
+                "Dion"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Sarah",
+                "Katie",
+                "Andrew",
+                "Ajay"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Raj",
+                "Tony",
+                "Jo"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Nduja and honey mayo dip",
+              "guests": [
+                "Dion"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Patatine alle erbe",
+              "guests": [
+                "Raj"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Patatine formaggiose",
+              "guests": [
+                "Tony"
+              ]
             }
           ]
         }
