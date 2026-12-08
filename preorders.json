@@ -5349,6 +5349,183 @@
       ]
     },
     {
+      "id": "2026-12-12-2000-clm-construction",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "guests": 10,
+      "name": "CLM Construction",
+      "menu": "À la carte",
+      "photos": [
+        "photos/2026-12-12-2000-clm-construction-1.jpg"
+      ],
+      "alerts": [
+        "Dal: vegetarian (check)"
+      ],
+      "notes": [
+        "Pre-order sent to staff as a photo of the printed order sheet on 8 Dec; booker's name not given.",
+        "Dal's starter is marked (V), but Dal's main is cosciotto di maiale (pork). Check whether Dal is vegetarian or the (V) only marks the crespella.",
+        "Trudy wants her filetto dolcelatte with no gorgonzola. The dolcelatte sauce is gorgonzola, so check what sauce she wants instead.",
+        "Steaks: no cooking given, so medium rare.",
+        "Sue's dessert reads \"Niscoff cheesecake\"; taken as Biscoff cheesecake.",
+        "No sides ordered. No dietary needs written in the allergies column."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola), no horseradish mayo",
+              "guests": [
+                "Chris"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Dal [V] (check)"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Sue",
+                "Robbie"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Greg",
+                "Bob",
+                "Doreen",
+                "Zane"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna, no cheese",
+              "guests": [
+                "Trudy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Amy"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Cosciotto di maiale",
+              "guests": [
+                "Chris",
+                "Dal [V] (check)"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Filetto dolcelatte (medium rare)",
+              "guests": [
+                "Greg",
+                "Sue"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Filetto dolcelatte (medium rare), no gorgonzola",
+              "guests": [
+                "Trudy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza sorpresa, no salad",
+              "guests": [
+                "Robbie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo al dolcelatte",
+              "guests": [
+                "Amy"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pollo alla cacciatora",
+              "guests": [
+                "Bob",
+                "Doreen"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Zane"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Sue",
+                "Dal [V] (check)"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Biscoff crêpe",
+              "guests": [
+                "Robbie"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Amy",
+                "Zane"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Trudy"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Tiramisu",
+              "guests": [
+                "Chris",
+                "Greg",
+                "Bob",
+                "Doreen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-2030-charlie-t",
       "date": "2026-12-12",
       "time": "20:30",
