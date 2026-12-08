@@ -3557,38 +3557,40 @@
       "notes": [
         "Order sent in the body of Eileen's email of 8 Dec.",
         "Booked for 11, now 10 as Jenny has cancelled.",
-        "Eileen gave the choices per couple, not per person. Items marked \"Eileen / Bill\" or \"Jackie / Mike\" are one dish for one of that pair; ask at the table who has which.",
+        "Eileen gave the choices per couple, not per person. Items marked \"Eileen / Bill\", \"Jackie / Mike\" or \"Sue / Rob\" are one dish for one of that pair; ask at the table who has which.",
         "Jenny and John had ordered one chicken breast and one sausage pasta between them. With Jenny gone it is not known which was John's, so ask John on the night.",
-        "Sue and Rob are still to confirm their choices. So only 8 starters, mains and desserts are pre-ordered.",
         "Steaks: no cooking given, so medium rare."
       ],
       "changes": [
         "8 Dec: Time confirmed as 19:30.",
-        "8 Dec: Jenny cancelled. Removed her breaded prawns and tiramisu, and one of the two mains (chicken breast or sausage pasta) she and John shared; now 10 guests."
+        "8 Dec: Jenny cancelled. Removed her breaded prawns and tiramisu, and one of the two mains (chicken breast or sausage pasta) she and John shared; now 10 guests.",
+        "8 Dec: Sue and Rob sent their order: breaded prawns and mushroom crêpe between them, sausage pasta each and tiramisu each. All 10 guests have now ordered."
       ],
       "courses": [
         {
           "course": "Starters",
           "items": [
             {
-              "qty": 4,
+              "qty": 5,
               "dish": "Breaded prawns",
               "guests": [
                 "Eileen / Bill",
                 "Laura",
                 "Jay",
-                "John"
+                "John",
+                "Sue / Rob"
               ],
               "xmas": true
             },
             {
-              "qty": 4,
+              "qty": 5,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Eileen / Bill",
                 "Jackie",
                 "Mike",
-                "Sarah"
+                "Sarah",
+                "Sue / Rob"
               ],
               "xmas": true
             }
@@ -3632,6 +3634,15 @@
                 "Jackie / Mike"
               ],
               "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Sue",
+                "Rob"
+              ],
+              "xmas": true
             }
           ]
         },
@@ -3659,11 +3670,13 @@
               "xmas": true
             },
             {
-              "qty": 2,
+              "qty": 4,
               "dish": "Tiramisu",
               "guests": [
                 "Eileen / Bill",
-                "John"
+                "John",
+                "Sue",
+                "Rob"
               ],
               "xmas": true
             }
