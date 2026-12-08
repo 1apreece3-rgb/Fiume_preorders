@@ -3547,32 +3547,36 @@
       ]
     },
     {
-      "id": "2026-12-08-tbc-eileen-j",
+      "id": "2026-12-08-1930-eileen-j",
       "date": "2026-12-08",
-      "time": "TBC",
+      "time": "19:30",
       "guests": 10,
       "name": "Eileen J. (Garden club)",
       "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
-        "Order sent in the body of Eileen's email of 8 Dec. The email gives no time; check the time in the booking diary.",
-        "Booked for 11, now 10: one person has cancelled. Their name is still to come, so all 11 names are listed until we know who.",
-        "Eileen gave the choices per couple, not per person. Items marked \"Eileen / Bill\", \"Jackie / Mike\" or \"Jenny / John\" are one dish for one of that pair; ask at the table who has which.",
-        "Sue and Rob have not chosen yet; anyone else will choose on the night. So only 9 starters, mains and desserts are pre-ordered.",
+        "Order sent in the body of Eileen's email of 8 Dec.",
+        "Booked for 11, now 10 as Jenny has cancelled.",
+        "Eileen gave the choices per couple, not per person. Items marked \"Eileen / Bill\" or \"Jackie / Mike\" are one dish for one of that pair; ask at the table who has which.",
+        "Jenny and John had ordered one chicken breast and one sausage pasta between them. With Jenny gone it is not known which was John's, so ask John on the night.",
+        "Sue and Rob are still to confirm their choices. So only 8 starters, mains and desserts are pre-ordered.",
         "Steaks: no cooking given, so medium rare."
+      ],
+      "changes": [
+        "8 Dec: Time confirmed as 19:30.",
+        "8 Dec: Jenny cancelled. Removed her breaded prawns and tiramisu, and one of the two mains (chicken breast or sausage pasta) she and John shared; now 10 guests."
       ],
       "courses": [
         {
           "course": "Starters",
           "items": [
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Breaded prawns",
               "guests": [
                 "Eileen / Bill",
                 "Laura",
                 "Jay",
-                "Jenny",
                 "John"
               ],
               "xmas": true
@@ -3594,12 +3598,19 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Jackie / Mike",
-                "Jenny / John",
                 "Sarah"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn) or Sausage pasta [CHECK]",
+              "guests": [
+                "John"
               ],
               "xmas": true
             },
@@ -3619,14 +3630,6 @@
               "guests": [
                 "Eileen / Bill",
                 "Jackie / Mike"
-              ],
-              "xmas": true
-            },
-            {
-              "qty": 1,
-              "dish": "Sausage pasta",
-              "guests": [
-                "Jenny / John"
               ],
               "xmas": true
             }
@@ -3656,11 +3659,10 @@
               "xmas": true
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Tiramisu",
               "guests": [
                 "Eileen / Bill",
-                "Jenny",
                 "John"
               ],
               "xmas": true
