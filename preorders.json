@@ -3547,6 +3547,129 @@
       ]
     },
     {
+      "id": "2026-12-08-tbc-eileen-j",
+      "date": "2026-12-08",
+      "time": "TBC",
+      "guests": 10,
+      "name": "Eileen J. (Garden club)",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Order sent in the body of Eileen's email of 8 Dec. The email gives no time; check the time in the booking diary.",
+        "Booked for 11, now 10: one person has cancelled. Their name is still to come, so all 11 names are listed until we know who.",
+        "Eileen gave the choices per couple, not per person. Items marked \"Eileen / Bill\", \"Jackie / Mike\" or \"Jenny / John\" are one dish for one of that pair; ask at the table who has which.",
+        "Sue and Rob have not chosen yet; anyone else will choose on the night. So only 9 starters, mains and desserts are pre-ordered.",
+        "Steaks: no cooking given, so medium rare."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Eileen / Bill",
+                "Laura",
+                "Jay",
+                "Jenny",
+                "John"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Eileen / Bill",
+                "Jackie",
+                "Mike",
+                "Sarah"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Jackie / Mike",
+                "Jenny / John",
+                "Sarah"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Eileen / Bill",
+                "Laura",
+                "Jay"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Eileen / Bill",
+                "Jackie / Mike"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Jenny / John"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Jackie / Mike"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 5,
+              "dish": "Profiteroles",
+              "guests": [
+                "Eileen / Bill",
+                "Laura",
+                "Jay",
+                "Jackie / Mike",
+                "Sarah"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Tiramisu",
+              "guests": [
+                "Eileen / Bill",
+                "Jenny",
+                "John"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-1500-emma-r",
       "date": "2026-12-09",
       "time": "15:00",
