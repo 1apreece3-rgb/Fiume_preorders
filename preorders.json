@@ -3550,7 +3550,7 @@
       "id": "2026-12-09-1500-emma-r",
       "date": "2026-12-09",
       "time": "15:00",
-      "guests": 49,
+      "guests": 48,
       "name": "Emma R. (Wolves Women)",
       "menu": "Set menu (custom)",
       "alerts": [
@@ -3601,7 +3601,7 @@
               ]
             },
             {
-              "qty": 36,
+              "qty": 35,
               "dish": "Pulled pork arancini",
               "guests": [
                 "Russ",
@@ -3622,7 +3622,6 @@
                 "Craig B. [NO MUSHROOMS]",
                 "Hadyn",
                 "Katie M.",
-                "Matt J.",
                 "Royston W.",
                 "Anna P.",
                 "Jon R.",
@@ -3708,11 +3707,10 @@
               ]
             },
             {
-              "qty": 8,
+              "qty": 7,
               "dish": "Risotto with tiger prawns, chorizo and n'duja",
               "guests": [
                 "Erica H.",
-                "Matt J.",
                 "Nathan S.",
                 "Alex B.",
                 "Emily O.",
@@ -3795,13 +3793,12 @@
               ]
             },
             {
-              "qty": 15,
+              "qty": 14,
               "dish": "Tiramisu",
               "guests": [
                 "Erica H.",
                 "Emma",
                 "Karl M.",
-                "Matt J.",
                 "Joanna [PESCATARIAN]",
                 "Jerry T.",
                 "Tom M.",
@@ -3817,6 +3814,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "8 Dec: Matt J. removed from the order. Took off his Pulled pork arancini, Risotto with tiger prawns, chorizo and n'duja and Tiramisu; now 48 guests."
       ]
     },
     {
