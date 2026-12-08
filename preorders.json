@@ -4522,6 +4522,187 @@
       ]
     },
     {
+      "id": "2026-12-10-1900-sharon-d",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "guests": 18,
+      "name": "Sharon D.",
+      "menu": "À la carte",
+      "photos": [
+        "photos/2026-12-10-1900-sharon-d-1.jpg"
+      ],
+      "alerts": [
+        "Myla: nut allergy"
+      ],
+      "notes": [
+        "Pre-order sent to Carla by WhatsApp on 8 Dec (photo of the message attached).",
+        "Booked for 18, but the order lists 17 names (8 children and 9 adults). Check who the 18th guest is and what they are having.",
+        "Vic and Josh are sharing one steak platter, with peppercorn sauce: Sharon asked to cancel the second sharing steak.",
+        "Steaks: no cooking given, so medium rare.",
+        "Only Vic has a starter (garlic bread with cheese). The children have mains only, no desserts.",
+        "Kam's dessert is just \"Crepe\"; check which crêpe (for example Nutella or Biscoff).",
+        "\"Mum\" wants an extra spicy penne arrabbiata with mixed vegetables."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread), with cheese",
+              "guests": [
+                "Vic"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Filetto ai funghi (medium rare)",
+              "guests": [
+                "Kam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Kids cheeky chicken",
+              "guests": [
+                "Jaiya"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Kids mac and cheese",
+              "guests": [
+                "Mason",
+                "Sofia"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Kids pasta bolognese",
+              "guests": [
+                "Myla [NUT ALLERGY]",
+                "Noni",
+                "Mia",
+                "Naina"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Kids pasta bolognese, rigatoni",
+              "guests": [
+                "Bella"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Lak",
+                "Penj"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta all'arrabbiata, extra spicy, with mixed vegetables",
+              "guests": [
+                "Mum"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": [
+                "Vix"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": [
+                "Pam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta mare e monti",
+              "guests": [
+                "Sharon"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Steak platter (medium rare), peppercorn sauce",
+              "guests": [
+                "Vic + Josh"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Sharon"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crêpe [CHECK]",
+              "guests": [
+                "Kam"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Vic",
+                "Vix",
+                "Penj",
+                "Mum"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Lak"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Pam",
+                "Josh"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Fries",
+              "guests": [
+                "Lak",
+                "Penj"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-1715-jay-c",
       "date": "2026-12-11",
       "time": "17:15",
