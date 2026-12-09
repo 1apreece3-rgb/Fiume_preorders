@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -6119,10 +6119,12 @@
       "notes": [
         "Pre-order sent as a Word form by Andrew R. on 8 Dec.",
         "Numbers reduced from 20 to 15 as some of the team cannot attend; Andrew confirmed on 8 Dec and Gemma amended.",
-        "Will has not chosen yet; Andrew will send an update about him.",
-        "Only 14 starters and mains: Will has not chosen. Only 13 desserts: Kerris has no dessert and Will has not chosen.",
+        "Only 14 starters: Will has no starter. Only 14 desserts: Kerris has no dessert.",
         "Lauren's starter is pizza all'aglio. Gina is having a cortado instead of a dessert.",
         "Dion asked for a Guinness."
+      ],
+      "changes": [
+        "9 Dec: Andrew sent the updated form with Will's order. Added Will's main (pasta arrabbiata with chicken) and dessert (Nutella crêpe); he has no starter."
       ],
       "courses": [
         {
@@ -6228,6 +6230,13 @@
             },
             {
               "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": [
+                "Will"
+              ]
+            },
+            {
+              "qty": 1,
               "dish": "Pasta del maresciallo",
               "guests": [
                 "Lauren"
@@ -6306,6 +6315,13 @@
                 "Katie",
                 "Andrew",
                 "Ajay"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Nutella crêpe",
+              "guests": [
+                "Will"
               ]
             },
             {
