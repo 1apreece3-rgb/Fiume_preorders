@@ -4704,6 +4704,121 @@
       ]
     },
     {
+      "id": "2026-12-10-2000-sonika-k",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "guests": 7,
+      "name": "Sonika K.",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [],
+      "notes": [
+        "Ayesha's food choices still to follow.",
+        "Colleen is on the Christmas set menu; everyone else ordered à la carte.",
+        "Sonika asked on 9 Dec if Hannah can order tiramisu alongside her à la carte main; not confirmed yet.",
+        "Hannah has no starter. Only Hannah and Colleen ordered desserts.",
+        "No sides ordered. No dietary needs given."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Sonika",
+                "Noor"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": [
+                "Sheralyn",
+                "Saadia"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Colleen"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Colleen"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare), peppercorn sauce",
+              "guests": [
+                "Noor"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Sonika"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Hannah"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza prosciutto e rucola",
+              "guests": [
+                "Sheralyn"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza verdi",
+              "guests": [
+                "Saadia"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Colleen"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Hannah"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-1715-jay-c",
       "date": "2026-12-11",
       "time": "17:15",
