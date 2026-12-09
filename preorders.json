@@ -5546,6 +5546,147 @@
       ]
     },
     {
+      "id": "2026-12-12-1845-hickman",
+      "date": "2026-12-12",
+      "time": "18:45",
+      "guests": 10,
+      "name": "Hickman",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [],
+      "notes": [
+        "Order sent to Adam as a message on 9 Dec for the table of 10 under Hickman; booker's first name not given.",
+        "Amanda and Martin only gave a main (filetto ai funghi). No starter or dessert ordered for them; check on the night.",
+        "Steaks: no cooking given, so medium rare.",
+        "No sides ordered. No dietary needs given."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Charlotte",
+                "James",
+                "Liza",
+                "John"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Laurie",
+                "Sue"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Craig"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Tracy"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Laurie",
+                "Sue",
+                "Tracy"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Filetto ai funghi (medium rare)",
+              "guests": [
+                "Amanda",
+                "Martin"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Craig"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
+              "guests": [
+                "John"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Charlotte",
+                "James",
+                "Liza"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Laurie",
+                "Craig",
+                "Charlotte",
+                "Liza",
+                "John"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Profiteroles",
+              "guests": [
+                "James",
+                "Tracy"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Sue"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-2000-clm-construction",
       "date": "2026-12-12",
       "time": "20:00",
