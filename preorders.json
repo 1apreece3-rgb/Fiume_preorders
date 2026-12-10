@@ -5436,7 +5436,8 @@
       ],
       "notes": [
         "Pre-order sent as a PDF form on 10 Dec.",
-        "Only Natalie ordered a starter. Tom has fries as a side. Everyone else has a main and dessert."
+        "Only Natalie ordered a starter. Tom has fries as a side. Everyone else has a main and dessert.",
+        "🎂 It's Molly's birthday: her Nutella crêpe is the birthday dessert."
       ],
       "courses": [
         {
@@ -5544,7 +5545,7 @@
             },
             {
               "qty": 1,
-              "dish": "Nutella crêpe",
+              "dish": "Nutella crêpe, 🎂 birthday (Molly)",
               "guests": [
                 "Molly"
               ]
