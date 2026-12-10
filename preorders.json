@@ -6656,19 +6656,23 @@
       "id": "2026-12-17-1300-raj-a",
       "date": "2026-12-17",
       "time": "13:00",
-      "guests": 15,
+      "guests": 16,
       "name": "Raj A. (Cadent)",
       "menu": "À la carte",
-      "alerts": [],
+      "alerts": [
+        "Rebecca: gluten free"
+      ],
       "notes": [
         "Pre-order sent as a Word form by Andrew R. on 8 Dec.",
         "Numbers reduced from 20 to 15 as some of the team cannot attend; Andrew confirmed on 8 Dec and Gemma amended.",
-        "Only 14 starters: Will has no starter. Only 14 desserts: Kerris has no dessert.",
+        "Only 14 starters: Will and Rebecca have no starter. Only 15 desserts: Kerris has no dessert.",
         "Lauren's starter is pizza all'aglio. Gina is having a cortado instead of a dessert.",
-        "Dion asked for a Guinness."
+        "Dion asked for a Guinness.",
+        "Rebecca needs gluten free (the form says \"gluten free if applicable\"). She is having a Nutella hot chocolate instead of a dessert."
       ],
       "changes": [
-        "9 Dec: Andrew sent the updated form with Will's order. Added Will's main (pasta arrabbiata with chicken) and dessert (Nutella crêpe); he has no starter."
+        "9 Dec: Andrew sent the updated form with Will's order. Added Will's main (pasta arrabbiata with chicken) and dessert (Nutella crêpe); he has no starter.",
+        "10 Dec: Andrew added Rebecca as a 16th guest: scaloppina ai funghi (gluten free) and a Nutella hot chocolate instead of dessert, no starter. Now 16 guests."
       ],
       "courses": [
         {
@@ -6821,6 +6825,13 @@
               "guests": [
                 "Katie"
               ]
+            },
+            {
+              "qty": 1,
+              "dish": "Scaloppina ai funghi, gluten free",
+              "guests": [
+                "Rebecca [GF]"
+              ]
             }
           ]
         },
@@ -6866,6 +6877,13 @@
               "dish": "Nutella crêpe",
               "guests": [
                 "Will"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Nutella hot chocolate (drink instead of dessert)",
+              "guests": [
+                "Rebecca [GF]"
               ]
             },
             {
