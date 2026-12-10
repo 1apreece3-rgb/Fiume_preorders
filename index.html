@@ -82,6 +82,12 @@
     margin-bottom: 12px; overflow: hidden;
   }
   .booking.provisional { border-style: dashed; }
+  /* Special events (e.g. a wedding): set "highlight" on the booking */
+  .booking.special { border: 2px solid #7a2e63; background: #fbf1f8; box-shadow: 0 4px 18px rgba(122,46,99,.15); }
+  .special-banner { background: #7a2e63; color: #fff; font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; padding: 7px 16px; }
+  .booking.special .time { background: #7a2e63; color: #fff; }
+  .booking.special .time small { color: #f3d9eb; }
+  .booking.special .who h2 { color: #5a1f49; }
   .head {
     width: 100%; display: flex; gap: 14px; align-items: center; text-align: left;
     background: none; border: 0; padding: 14px 16px; font: inherit; color: inherit; cursor: pointer;
@@ -482,7 +488,8 @@
       });
     });
 
-    return '<article class="booking' + (isOpen ? ' open' : '') + (b.provisional ? ' provisional' : '') + '" data-id="' + esc(b.id) + '">' +
+    return '<article class="booking' + (isOpen ? ' open' : '') + (b.provisional ? ' provisional' : '') + (b.highlight ? ' special' : '') + '" data-id="' + esc(b.id) + '">' +
+      (b.highlight ? '<div class="special-banner">' + esc(b.highlight) + '</div>' : '') +
       '<button class="head" type="button" aria-expanded="' + isOpen + '">' +
         '<div class="time">' + esc(b.time) + '<small>' + b.guests + ' ' + esc(b.guestsLabel || 'guests') + '</small></div>' +
         '<div class="who"><h2>' + esc(nameOf(b)) + '</h2>' + (flags ? '<div class="flags">' + flags + '</div>' : '') + '</div>' +

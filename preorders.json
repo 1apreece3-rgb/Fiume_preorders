@@ -4813,24 +4813,24 @@
       "date": "2026-12-11",
       "time": "13:00",
       "guests": 22,
-      "guestsLabel": "guests (17 adults, 5 children)",
-      "name": "Sonali M. (wedding reception)",
+      "guestsLabel": "guests",
+      "name": "Sonali & Nishant (wedding)",
       "menu": "Set menu (custom)",
       "alerts": [
-        "Whole party: vegetarian menu only",
-        "Alida: gluten intolerant, gluten free starter, main and dessert"
+        "Whole party: vegetarian only",
+        "Alida: gluten free (starter, main and dessert)"
       ],
       "notes": [
-        "Dish choices from the typed wedding menu sheet Sonali sent (photo attached): 17 adults and 5 children.",
-        "Pizza is the wedding menu pizza (tomato, garlic butter, mozzarella, rosemary, mushrooms, potatoes, chilli, truffle).",
-        "Alida needs a gluten free dessert; the sheet does not say which. Confirm a gluten free option for her.",
-        "Only 17 starters and 17 desserts: the 5 children are on the children's menu.",
-        "Wedding reception in the Lounge. Guests arrive about 13:00 for the cake cutting and photos. Three-course lunch from 13:30: starters on the table by 13:30 so the photographer (there until about 13:45) can photograph the food. Room vacated by 16:30 (£30 for each extra half hour).",
-        "Vegetarian three-course wedding menu at £35.95: starters beetroot salad, four cheese arancini, mushroom and truffle bruschetta; mains pizza (tomato, garlic butter, mozzarella, rosemary, mushrooms, potatoes, chilli, truffle), mushroom carbonara, pea and courgette risotto with three cheese sauce; desserts tiramisu, honeycomb cheesecake, profiteroles.",
-        "Children's menu for 5 children; their dishes are not on the sheet, so take their orders on the day.",
-        "Wedding cake for everyone: the couple bring their own cake, served after dessert (cake service £2 per guest).",
-        "Drinks: 3 bottles of alcohol-free Prosecco; mocktail jugs at £20 each, starting with 1 jug of Florida Sunrise and 1 jug of Malantini, more as required. Drinks tab covered by the hosts, open bar excluding premium spirits.",
-        "Couple are bringing table decorations this evening (10 Dec). Tablecloths and napkins throughout the Lounge. Own music through Spotify. No speeches."
+        "13:00 Guests arrive: cake cutting and photos.",
+        "13:30 Starters on the table. The photographer photographs the food and leaves about 13:45.",
+        "Then mains, desserts, then their wedding cake served to everyone (cake service £2 a head).",
+        "16:30 Room vacated (£30 per extra half hour).",
+        "Lounge: tablecloths and napkins throughout. Their own decorations and Spotify music. No speeches.",
+        "Drinks on the hosts' tab: open bar, no premium spirits. 3 bottles of alcohol-free Prosecco. Mocktail jugs at £20: start with 1 Florida Sunrise and 1 Malantini, more as needed.",
+        "5 children: children's menu, take their orders on the day.",
+        "Alida's gluten free dessert isn't chosen yet: pick one for her.",
+        "Pizza is the wedding pizza: tomato, garlic butter, mozzarella, rosemary, mushrooms, potatoes, chilli, truffle.",
+        "Vegetarian three-course wedding menu, £35.95 a head."
       ],
       "photos": [
         "photos/2026-12-11-1300-sonali-m-1.jpg"
@@ -4976,7 +4976,8 @@
             }
           ]
         }
-      ]
+      ],
+      "highlight": "💍 Wedding · Lounge · 17 adults + 5 kids"
     },
     {
       "id": "2026-12-11-1715-jay-c",
