@@ -4707,20 +4707,20 @@
       "id": "2026-12-10-2000-sonika-k",
       "date": "2026-12-10",
       "time": "20:00",
-      "guests": 6,
+      "guests": 5,
       "name": "Sonika K.",
       "menu": "Christmas set menu and à la carte",
       "alerts": [],
       "notes": [
-        "Ayesha is no longer coming, so 6 guests are eating. Gemma's reply of 10 Dec says the numbers will be amended to 7; check the diary shows 6.",
+        "Ayesha and Hannah are no longer coming, so 5 guests are eating. Gemma's reply of 10 Dec said 7; check the diary shows 5.",
         "Colleen is on the Christmas set menu; everyone else ordered à la carte.",
-        "Gemma confirmed on 10 Dec that Hannah can have the tiramisu with her à la carte main.",
-        "Hannah has no starter. Only Hannah and Colleen ordered desserts.",
+        "Only Colleen has a dessert.",
         "No sides ordered. No dietary needs given."
       ],
       "changes": [
         "10 Dec: Gemma confirmed Hannah can have the tiramisu for dessert alongside her à la carte main.",
-        "10 Dec: Ayesha cancelled. She had not ordered yet, so no dishes removed; now 6 guests."
+        "10 Dec: Ayesha cancelled. She had not ordered yet, so no dishes removed; now 6 guests.",
+        "10 Dec: Hannah cancelled. Removed her pasta gamberi piccante and tiramisu; now 5 guests."
       ],
       "courses": [
         {
@@ -4779,13 +4779,6 @@
             },
             {
               "qty": 1,
-              "dish": "Pasta gamberi piccante",
-              "guests": [
-                "Hannah"
-              ]
-            },
-            {
-              "qty": 1,
               "dish": "Pizza prosciutto e rucola",
               "guests": [
                 "Sheralyn"
@@ -4810,13 +4803,6 @@
                 "Colleen"
               ],
               "xmas": true
-            },
-            {
-              "qty": 1,
-              "dish": "Tiramisu",
-              "guests": [
-                "Hannah"
-              ]
             }
           ]
         }
