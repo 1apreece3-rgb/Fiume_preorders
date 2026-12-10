@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -3007,6 +3007,98 @@
       ]
     },
     {
+      "id": "2026-12-05-tbc-adaline-c",
+      "date": "2026-12-05",
+      "time": "16:30",
+      "guests": 13,
+      "name": "Adaline C.",
+      "menu": "À la carte",
+      "provisional": true,
+      "alerts": [],
+      "changes": [
+        "5 Dec: Now 13 guests at 16:30. The two steak platters are each shared by 2 people, so the 11 mains feed all 13."
+      ],
+      "notes": [
+        "Email says \"Saturday 5th of August\"; taken as Saturday 5 December. Check the date.",
+        "13 guests at 16:30. 11 mains feed all 13: each of the two steak platters is shared by 2 people (#1 + #12 and #2 + #13). No starters or desserts on the pre-order.",
+        "#1 asked for new potatoes with the steak platter. We do roast potatoes or fries; Gemma has asked which.",
+        "#11's \"Pasta gamberi\" was written below the sign-off. Check whether it is Pasta gamberi piccante.",
+        "Guests were not named, so they are numbered in the order of the email."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Cotoletta alla bolognese",
+              "guests": [
+                "#7"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak 8oz (medium rare)",
+              "guests": [
+                "#8"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "#5"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi [CHECK]",
+              "guests": [
+                "#11"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "#9",
+                "#10"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "#4",
+                "#6"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Spaghetti bolognese",
+              "guests": [
+                "#3"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Steak platter (medium rare), new potatoes [CHECK]",
+              "guests": [
+                "#1 + #12"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Steak platter (medium)",
+              "guests": [
+                "#2 + #13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-1915-lucy-r",
       "date": "2026-12-05",
       "time": "19:15",
@@ -3374,179 +3466,6 @@
       ]
     },
     {
-      "id": "2026-12-05-tbc-adaline-c",
-      "date": "2026-12-05",
-      "time": "16:30",
-      "guests": 13,
-      "name": "Adaline C.",
-      "menu": "À la carte",
-      "provisional": true,
-      "alerts": [],
-      "changes": [
-        "5 Dec: Now 13 guests at 16:30. The two steak platters are each shared by 2 people, so the 11 mains feed all 13."
-      ],
-      "notes": [
-        "Email says \"Saturday 5th of August\"; taken as Saturday 5 December. Check the date.",
-        "13 guests at 16:30. 11 mains feed all 13: each of the two steak platters is shared by 2 people (#1 + #12 and #2 + #13). No starters or desserts on the pre-order.",
-        "#1 asked for new potatoes with the steak platter. We do roast potatoes or fries; Gemma has asked which.",
-        "#11's \"Pasta gamberi\" was written below the sign-off. Check whether it is Pasta gamberi piccante.",
-        "Guests were not named, so they are numbered in the order of the email."
-      ],
-      "courses": [
-        {
-          "course": "Mains",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Cotoletta alla bolognese",
-              "guests": [
-                "#7"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Fillet steak 8oz (medium rare)",
-              "guests": [
-                "#8"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Pasta alla pugliese",
-              "guests": [
-                "#5"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Pasta gamberi [CHECK]",
-              "guests": [
-                "#11"
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Pasta gamberi piccante",
-              "guests": [
-                "#9",
-                "#10"
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Pasta pollo Alfredo",
-              "guests": [
-                "#4",
-                "#6"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Spaghetti bolognese",
-              "guests": [
-                "#3"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Steak platter (medium rare), new potatoes [CHECK]",
-              "guests": [
-                "#1 + #12"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Steak platter (medium)",
-              "guests": [
-                "#2 + #13"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-1945-fung-t",
-      "date": "2026-12-08",
-      "time": "19:45",
-      "guests": 2,
-      "name": "Fung Ye T.",
-      "menu": "Christmas set menu",
-      "alerts": [],
-      "notes": [
-        "Order sent in the body of Fung Ye's email of 4 Dec, as the .pages form could not be opened. No dietary needs mentioned.",
-        "Gemma confirmed to Fung Ye on 4 Dec that the order was received and the booking is in for 8 Dec at 19:45."
-      ],
-      "changes": [
-        "4 Dec: Fung Ye sent the order by email. Added starters, mains and desserts for Solome and Fung Ye."
-      ],
-      "courses": [
-        {
-          "course": "Starters",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Breaded prawns",
-              "guests": [
-                "Solome"
-              ],
-              "xmas": true
-            },
-            {
-              "qty": 1,
-              "dish": "Bruschetta",
-              "guests": [
-                "Fung Ye"
-              ],
-              "xmas": true
-            }
-          ]
-        },
-        {
-          "course": "Mains",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Chicken breast (peppercorn)",
-              "guests": [
-                "Solome"
-              ],
-              "xmas": true
-            },
-            {
-              "qty": 1,
-              "dish": "Salmon fillet",
-              "guests": [
-                "Fung Ye"
-              ],
-              "xmas": true
-            }
-          ]
-        },
-        {
-          "course": "Desserts",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Profiteroles",
-              "guests": [
-                "Fung Ye"
-              ],
-              "xmas": true
-            },
-            {
-              "qty": 1,
-              "dish": "Tiramisu",
-              "guests": [
-                "Solome"
-              ],
-              "xmas": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-08-1930-eileen-j",
       "date": "2026-12-08",
       "time": "19:30",
@@ -3677,6 +3596,87 @@
                 "John",
                 "Sue",
                 "Rob"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-1945-fung-t",
+      "date": "2026-12-08",
+      "time": "19:45",
+      "guests": 2,
+      "name": "Fung Ye T.",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Order sent in the body of Fung Ye's email of 4 Dec, as the .pages form could not be opened. No dietary needs mentioned.",
+        "Gemma confirmed to Fung Ye on 4 Dec that the order was received and the booking is in for 8 Dec at 19:45."
+      ],
+      "changes": [
+        "4 Dec: Fung Ye sent the order by email. Added starters, mains and desserts for Solome and Fung Ye."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Solome"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Fung Ye"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Solome"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Fung Ye"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Fung Ye"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Solome"
               ],
               "xmas": true
             }
@@ -5192,6 +5192,115 @@
       ]
     },
     {
+      "id": "2026-12-11-1930-gurdeep-m",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "guests": 10,
+      "name": "Gurdeep M. (Taran's 40th birthday)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Order from Gurdeep's email of 5 Dec. The table is booked in the diary under Nick M., 19:30 on Friday 11 December for 10.",
+        "Taran's 40th birthday: please seat everyone together as confirmed and make it special.",
+        "Kash wants chillies added to her vegetarian pizza as she likes it spicy. Confirm which pizza (for example Pizza verdi).",
+        "Peeti's \"Pasta con fungi e olive\", Kabir's pepperoni pizza and Zora's plain cheese pasta are written as the email gives them; match to the menu.",
+        "Taran's garlic bread is written as a portion of garlic bread; served as Pizza all'aglio unless told otherwise.",
+        "No allergies or dietary needs mentioned. No starters on the pre-order.",
+        "Gemma replied on 5 Dec that a minimum of two courses per person is needed (starters and mains, or mains and desserts).",
+        "All 10 guests will have a dessert but want to choose them on the day. Gemma agreed on 6 Dec, provided everyone does order a second course on the evening."
+      ],
+      "changes": [
+        "5 Dec: Gurdeep confirmed everyone will have a dessert (10 desserts), to be chosen on the day.",
+        "6 Dec: Gemma agreed the desserts can be chosen on the evening, as long as everyone orders a second course.",
+        "8 Dec: Time confirmed as 19:30. The table is booked under Nick M."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Cheese pasta, plain",
+              "guests": [
+                "Zora"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta arrabbiata with chicken",
+              "guests": [
+                "Taran"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con funghi e olive",
+              "guests": [
+                "Peeti"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Ronak",
+                "Kartar",
+                "Karam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pepperoni pizza",
+              "guests": [
+                "Kabir"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Nic",
+                "Amo"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Vegetarian pizza, add chillies (spicy)",
+              "guests": [
+                "Kash"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 8,
+              "dish": "Fries",
+              "guests": [
+                "Amo",
+                "Peeti",
+                "Kash",
+                "Kabir",
+                "Zora",
+                "Ronak",
+                "Kartar",
+                "Karam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Taran"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-1945-brendan-o",
       "date": "2026-12-11",
       "time": "19:45",
@@ -5316,82 +5425,89 @@
       ]
     },
     {
-      "id": "2026-12-11-1930-gurdeep-m",
-      "date": "2026-12-11",
-      "time": "19:30",
-      "guests": 10,
-      "name": "Gurdeep M. (Taran's 40th birthday)",
+      "id": "2026-12-12-1500-megan",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "guests": 8,
+      "name": "Megan",
       "menu": "À la carte",
-      "alerts": [],
-      "notes": [
-        "Order from Gurdeep's email of 5 Dec. The table is booked in the diary under Nick M., 19:30 on Friday 11 December for 10.",
-        "Taran's 40th birthday: please seat everyone together as confirmed and make it special.",
-        "Kash wants chillies added to her vegetarian pizza as she likes it spicy. Confirm which pizza (for example Pizza verdi).",
-        "Peeti's \"Pasta con fungi e olive\", Kabir's pepperoni pizza and Zora's plain cheese pasta are written as the email gives them; match to the menu.",
-        "Taran's garlic bread is written as a portion of garlic bread; served as Pizza all'aglio unless told otherwise.",
-        "No allergies or dietary needs mentioned. No starters on the pre-order.",
-        "Gemma replied on 5 Dec that a minimum of two courses per person is needed (starters and mains, or mains and desserts).",
-        "All 10 guests will have a dessert but want to choose them on the day. Gemma agreed on 6 Dec, provided everyone does order a second course on the evening."
+      "alerts": [
+        "Natalie: asked for her mushroom and olive pasta without olives"
       ],
-      "changes": [
-        "5 Dec: Gurdeep confirmed everyone will have a dessert (10 desserts), to be chosen on the day.",
-        "6 Dec: Gemma agreed the desserts can be chosen on the evening, as long as everyone orders a second course.",
-        "8 Dec: Time confirmed as 19:30. The table is booked under Nick M."
+      "notes": [
+        "Pre-order sent as a PDF form on 10 Dec.",
+        "Only Natalie ordered a starter. Tom has fries as a side. Everyone else has a main and dessert."
       ],
       "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Natalie"
+              ]
+            }
+          ]
+        },
         {
           "course": "Mains",
           "items": [
             {
               "qty": 1,
-              "dish": "Cheese pasta, plain",
+              "dish": "Cotoletta alla bolognese",
               "guests": [
-                "Zora"
+                "Matt"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pasta arrabbiata with chicken",
+              "dish": "Lasagna al forno",
               "guests": [
-                "Taran"
+                "Tom"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pasta con funghi e olive",
+              "dish": "Pasta alla bolognese",
               "guests": [
-                "Peeti"
-              ]
-            },
-            {
-              "qty": 3,
-              "dish": "Pasta pollo Alfredo",
-              "guests": [
-                "Ronak",
-                "Kartar",
-                "Karam"
+                "Molly"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pepperoni pizza",
+              "dish": "Pasta con agnello brasato",
               "guests": [
-                "Kabir"
-              ]
-            },
-            {
-              "qty": 2,
-              "dish": "Scaloppina ai funghi",
-              "guests": [
-                "Nic",
-                "Amo"
+                "Luke"
               ]
             },
             {
               "qty": 1,
-              "dish": "Vegetarian pizza, add chillies (spicy)",
+              "dish": "Pasta con funghi e olive, no olives",
               "guests": [
-                "Kash"
+                "Natalie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": [
+                "Thomas L"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Megan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta salsiccia e gorgonzola",
+              "guests": [
+                "Abbie"
               ]
             }
           ]
@@ -5400,24 +5516,52 @@
           "course": "Sides and extras",
           "items": [
             {
-              "qty": 8,
+              "qty": 1,
               "dish": "Fries",
               "guests": [
-                "Amo",
-                "Peeti",
-                "Kash",
-                "Kabir",
-                "Zora",
-                "Ronak",
-                "Kartar",
-                "Karam"
+                "Tom"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Megan",
+                "Luke"
               ]
             },
             {
               "qty": 1,
-              "dish": "Pizza all'aglio (garlic bread)",
+              "dish": "Honeycomb cheesecake",
               "guests": [
-                "Taran"
+                "Abbie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Nutella crêpe",
+              "guests": [
+                "Molly"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Thomas L"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Matt",
+                "Tom"
               ]
             }
           ]
