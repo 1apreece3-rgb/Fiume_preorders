@@ -6297,6 +6297,142 @@
       ]
     },
     {
+      "id": "2026-12-15-1730-ursula-h",
+      "date": "2026-12-15",
+      "time": "17:30",
+      "guests": 9,
+      "name": "Ursula H. (Wolves)",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent as a Word form by Ursula on 10 Dec.",
+        "All dishes are from the Christmas set menu.",
+        "No steak cooking given, so the five fillet steaks are medium rare.",
+        "No sides, allergies or special requests on the form."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Josh"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Bolaji",
+                "Huan",
+                "Jerry",
+                "Ursula"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Bruschetta",
+              "guests": [
+                "Matt",
+                "Sam"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Sophie",
+                "Sunil"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Sunil"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 5,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Huan",
+                "Matt",
+                "Sam",
+                "Sophie",
+                "Ursula"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Jerry"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Bolaji",
+                "Josh"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Bolaji",
+                "Josh",
+                "Matt"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Profiteroles",
+              "guests": [
+                "Huan",
+                "Sam"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Tiramisu",
+              "guests": [
+                "Jerry",
+                "Sophie",
+                "Sunil",
+                "Ursula"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1330-sangeeta-s",
       "date": "2026-12-16",
       "time": "13:30",
@@ -6311,12 +6447,11 @@
       "notes": [
         "Christmas set menu. Booked 13:30 to 15:30, so the table is needed back by 15:30.",
         "Numbers reduced to 15 because Mandip R. cannot attend; Gemma amended this on 3 Dec.",
-        "Sonia G. has not sent her choices yet; Sangeeta is chasing them.",
         "Rachel T. asked for the Italian sausage pasta without the sausage.",
         "Ryan C. needs vegan and nut free: bruschetta without mozzarella, and the pasta without sausage and without cheese fondue.",
         "Yousif A. asked for an alcohol-free sauce on his salmon.",
-        "Only 14 starters and mains: Sonia G. has not chosen yet.",
-        "Only 12 desserts: Sonia G., Rachel T. and Ryan C. have not chosen a dessert.",
+        "Only 13 desserts: Rachel T. and Ryan C. have not chosen a dessert. Sangeeta said on 10 Dec that all choices are now in, so check with her whether they want one.",
+        "Sonia G. wrote \"Italian pasta\" for her main; taken as the Italian sausage pasta. Please confirm with Sangeeta.",
         "Matt R.'s gluten free and dairy free choices were from the options Gemma offered on 8 Dec; his Biscoff crêpe is the dairy and gluten free dessert option."
       ],
       "courses": [
@@ -6332,13 +6467,14 @@
               "xmas": true
             },
             {
-              "qty": 5,
+              "qty": 6,
               "dish": "Breaded prawns",
               "guests": [
                 "Aaron K.",
                 "Anyes G.",
                 "Emma S.",
                 "Marchay V.",
+                "Sonia G.",
                 "Tim M."
               ],
               "xmas": true
@@ -6438,10 +6574,11 @@
               "xmas": true
             },
             {
-              "qty": 1,
+              "qty": 2,
               "dish": "Sausage pasta",
               "guests": [
-                "Emma S."
+                "Emma S.",
+                "Sonia G."
               ],
               "xmas": true
             },
@@ -6487,13 +6624,14 @@
               "xmas": true
             },
             {
-              "qty": 4,
+              "qty": 5,
               "dish": "Profiteroles",
               "guests": [
                 "Aaron K.",
                 "Christine B.",
                 "Ezinne A.",
-                "Marchay V."
+                "Marchay V.",
+                "Sonia G."
               ],
               "xmas": true
             },
@@ -6510,7 +6648,8 @@
         }
       ],
       "changes": [
-        "8 Dec: Matt R. chose his order: breaded prawns, chicken breast with red wine sauce instead of peppercorn and a Biscoff crêpe, all gluten free and dairy free."
+        "8 Dec: Matt R. chose his order: breaded prawns, chicken breast with red wine sauce instead of peppercorn and a Biscoff crêpe, all gluten free and dairy free.",
+        "10 Dec: Sonia G. sent her choices: breaded prawns, Italian sausage pasta and profiteroles. Now 15 starters, 15 mains and 13 desserts."
       ]
     },
     {
