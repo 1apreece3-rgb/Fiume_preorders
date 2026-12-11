@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -6467,7 +6467,8 @@
         "Pre-order sent as a Word form by Ursula on 10 Dec.",
         "All dishes are from the Christmas set menu.",
         "No steak cooking given, so the five fillet steaks are medium rare.",
-        "No sides, allergies or special requests on the form."
+        "No sides, allergies or special requests on the form.",
+        "Seated downstairs."
       ],
       "courses": [
         {
