@@ -5172,15 +5172,16 @@
       "menu": "Christmas set menu and à la carte",
       "alerts": [],
       "notes": [
-        "Order sent by Alex in the body of his email of 7 Dec (table of names and dishes).",
+        "Order sent by Alex in the body of her email of 7 Dec (table of names and dishes).",
         "Lilian D. is having the Christmas set menu; everyone else ticked the main menu.",
         "Steaks: no cooking given, so medium rare (Helen D. and Sharon R. filetto ai funghi, Marie L. filetto dolcelatte).",
-        "Only 6 starters: Alex L., Sharon R. and Leah S. have no starter.",
+        "Only 7 starters: Sharon R. and Leah S. have no starter.",
         "Alex W., Marie L. and Sally B. ordered verdure miste as a side; Alex L. and Sharon R. ordered pizza all'aglio as a side; Reza P. ordered bread selection and olives."
       ],
       "changes": [
         "7 Dec: Sally B. swapped her side of pizza all'aglio for verdure miste.",
-        "7 Dec: Alex L. added chorizo to his pasta carbonara with chilli."
+        "7 Dec: Alex L. added chorizo to her pasta carbonara with chilli.",
+        "11 Dec: Alex L. added a Mozzarella caprese starter."
       ],
       "courses": [
         {
@@ -5191,13 +5192,6 @@
               "dish": "Calamari fritti",
               "guests": [
                 "Helen D."
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Mushroom crêpe (crespella)",
-              "guests": [
-                "Sally B."
               ]
             },
             {
@@ -5213,6 +5207,20 @@
               "guests": [
                 "Alex W.",
                 "Reza P."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Alex L."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Sally B."
               ]
             },
             {
