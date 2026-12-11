@@ -6468,8 +6468,7 @@
         "All dishes are from the Christmas set menu.",
         "No steak cooking given, so the five fillet steaks are medium rare.",
         "No sides, allergies or special requests on the form.",
-        "Seated downstairs.",
-        "Ursula asked on 11 Dec to sit upstairs instead (away from collection traffic). Not yet agreed, staff to decide and reply."
+        "Seated upstairs (moved from downstairs at Ursula's request, away from collection traffic)."
       ],
       "courses": [
         {
@@ -6591,6 +6590,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "11 Dec: Table moved upstairs at Ursula's request; Gemma confirmed."
       ]
     },
     {
@@ -7224,6 +7226,232 @@
               "guests": [
                 "Yasmin"
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-1900-nick-h",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "guests": 8,
+      "name": "Nick H.",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent by Nick in the body of his email of 11 Dec.",
+        "All dishes are from the Christmas set menu.",
+        "Gemma amended the booking to 8 guests on 11 Dec.",
+        "Trevor has had an operation and may not be able to come; Nick will confirm in the next few days.",
+        "The guest who might have needed wheelchair access can no longer come.",
+        "\"Pork balls\" taken as the pulled pork arancini."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Trevor"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Bruschetta",
+              "guests": [
+                "Fred",
+                "Nick",
+                "Tim"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Gary",
+                "Geoff"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Anthony",
+                "Rob"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Fred",
+                "Geoff",
+                "Trevor"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Gary",
+                "Rob",
+                "Tim"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Anthony",
+                "Nick"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Fred",
+                "Gary",
+                "Tim",
+                "Trevor"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Profiteroles",
+              "guests": [
+                "Anthony",
+                "Geoff",
+                "Nick",
+                "Rob"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-1700-alex-k",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "guests": 22,
+      "name": "Alex K.",
+      "menu": "Christmas set menu",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent by Alex in the body of his email of 11 Dec. Dish counts only; no guest names given.",
+        "Booking was for 26; Alex says there were a few drop outs, so the order is for 22. Check the diary numbers match.",
+        "All dishes are from the Christmas set menu.",
+        "Five fillet steaks medium rare; one asked for medium well if possible.",
+        "\"Spicy pasta\" taken as the sausage pasta, and \"vegetarian pasta\" as the mushroom pasta. Please confirm with Alex."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 14,
+              "dish": "Breaded prawns",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Bruschetta",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Pulled pork arancini",
+              "guests": [],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 10,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 5,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium well)",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom pasta",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 5,
+              "dish": "Sausage pasta [CHECK]",
+              "guests": [],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 8,
+              "dish": "Honeycomb cheesecake",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 8,
+              "dish": "Profiteroles",
+              "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 6,
+              "dish": "Tiramisu",
+              "guests": [],
+              "xmas": true
             }
           ]
         }
