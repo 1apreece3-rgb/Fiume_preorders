@@ -6120,18 +6120,15 @@
       "id": "2026-12-12-2000-clm-construction",
       "date": "2026-12-12",
       "time": "20:00",
-      "guests": 10,
+      "guests": 8,
       "name": "CLM Construction",
       "menu": "À la carte",
       "photos": [
         "photos/2026-12-12-2000-clm-construction-1.jpg"
       ],
-      "alerts": [
-        "Dal: vegetarian (check)"
-      ],
+      "alerts": [],
       "notes": [
         "Pre-order sent to staff as a photo of the printed order sheet on 8 Dec; booker's name not given.",
-        "Dal's starter is marked (V), but Dal's main is cosciotto di maiale (pork). Check whether Dal is vegetarian or the (V) only marks the crespella.",
         "Trudy wants her filetto dolcelatte with no gorgonzola. The dolcelatte sauce is gorgonzola, so check what sauce she wants instead.",
         "Steaks: no cooking given, so medium rare.",
         "Sue's dessert reads \"Niscoff cheesecake\"; taken as Biscoff cheesecake.",
@@ -6146,13 +6143,6 @@
               "dish": "Beef carpaccio (bresaola), no horseradish mayo",
               "guests": [
                 "Chris"
-              ]
-            },
-            {
-              "qty": 1,
-              "dish": "Mushroom crêpe (crespella)",
-              "guests": [
-                "Dal [V] (check)"
               ]
             },
             {
@@ -6179,13 +6169,6 @@
               "guests": [
                 "Trudy"
               ]
-            },
-            {
-              "qty": 1,
-              "dish": "Pulled pork arancini",
-              "guests": [
-                "Amy"
-              ]
             }
           ]
         },
@@ -6193,11 +6176,10 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Cosciotto di maiale",
               "guests": [
-                "Chris",
-                "Dal [V] (check)"
+                "Chris"
               ]
             },
             {
@@ -6223,13 +6205,6 @@
               ]
             },
             {
-              "qty": 1,
-              "dish": "Pollo al dolcelatte",
-              "guests": [
-                "Amy"
-              ]
-            },
-            {
               "qty": 2,
               "dish": "Pollo alla cacciatora",
               "guests": [
@@ -6250,11 +6225,10 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Biscoff cheesecake",
               "guests": [
-                "Sue",
-                "Dal [V] (check)"
+                "Sue"
               ]
             },
             {
@@ -6265,10 +6239,9 @@
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Honeycomb cheesecake",
               "guests": [
-                "Amy",
                 "Zane"
               ]
             },
@@ -6291,6 +6264,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "12 Dec: Dal and Amy cancelled. Removed their starters, mains and desserts; now 8 guests. The table will tell us on the night if that changes."
       ]
     },
     {
