@@ -6273,7 +6273,7 @@
       "id": "2026-12-12-2030-charlie-t",
       "date": "2026-12-12",
       "time": "20:30",
-      "guests": 10,
+      "guests": 9,
       "name": "Charlie T.",
       "menu": "À la carte",
       "alerts": [],
@@ -6314,10 +6314,9 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Pollo fritto",
               "guests": [
-                "Rob",
                 "Aaron",
                 "Mark"
               ]
@@ -6358,10 +6357,9 @@
               ]
             },
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Pasta alla bolognese",
               "guests": [
-                "Rob",
                 "Aaron"
               ]
             },
@@ -6401,13 +6399,6 @@
             },
             {
               "qty": 1,
-              "dish": "Fries",
-              "guests": [
-                "Rob"
-              ]
-            },
-            {
-              "qty": 1,
               "dish": "Patatine formaggiose",
               "guests": [
                 "Andy"
@@ -6437,6 +6428,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "12 Dec: Rob cancelled. Removed his pollo fritto, pasta alla bolognese and fries; now 9 guests."
       ]
     },
     {
