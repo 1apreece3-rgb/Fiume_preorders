@@ -6980,24 +6980,19 @@
         "Only 15 starters: Will and Rebecca have no starter. Only 15 desserts: Kerris and Anna have no dessert.",
         "Lauren's starter is pizza all'aglio. Gina is having a cortado instead of a dessert.",
         "Dion asked for a Guinness.",
+        "Anna is not with Cadent: she pays for herself on a separate bill. Raj says the restaurant agreed this by phone.",
         "Rebecca needs gluten free (the form says \"gluten free if applicable\"). She is having a Nutella hot chocolate instead of a dessert."
       ],
       "changes": [
         "9 Dec: Andrew sent the updated form with Will's order. Added Will's main (pasta arrabbiata with chicken) and dessert (Nutella crêpe); he has no starter.",
         "10 Dec: Andrew added Rebecca as a 16th guest: scaloppina ai funghi (gluten free) and a Nutella hot chocolate instead of dessert, no starter. Now 16 guests.",
-        "11 Dec: Andrew added Anna as a 17th guest: mushroom crêpe and pizza diavola, no dessert. Now 17 guests."
+        "11 Dec: Andrew added Anna as a 17th guest: mushroom crêpe and pizza diavola, no dessert. Now 17 guests.",
+        "14 Dec: Raj sent the final form (V5). Kevin changed his starter from beef carpaccio to calamari fritti and added a garlic bread (pizza all'aglio) as a side. Anna to have a separate bill."
       ],
       "courses": [
         {
           "course": "Starters",
           "items": [
-            {
-              "qty": 1,
-              "dish": "Beef carpaccio (bresaola)",
-              "guests": [
-                "Kevin"
-              ]
-            },
             {
               "qty": 1,
               "dish": "Calamari e pesciolini alla scabecciu",
@@ -7006,10 +7001,11 @@
               ]
             },
             {
-              "qty": 1,
+              "qty": 2,
               "dish": "Calamari fritti",
               "guests": [
-                "James"
+                "James",
+                "Kevin"
               ]
             },
             {
@@ -7240,6 +7236,13 @@
               "dish": "Patatine formaggiose",
               "guests": [
                 "Tony"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Kevin"
               ]
             }
           ]
