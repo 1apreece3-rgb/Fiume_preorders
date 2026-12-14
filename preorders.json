@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -6431,6 +6431,177 @@
       ],
       "changes": [
         "12 Dec: Rob cancelled. Removed his pollo fritto, pasta alla bolognese and fries; now 9 guests."
+      ]
+    },
+    {
+      "id": "2026-12-15-1330-luke-s",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "guests": 32,
+      "name": "Luke S. (Wolves U21s)",
+      "menu": "Set menu (custom)",
+      "alerts": [
+        "Alfie W.: peanut allergy"
+      ],
+      "notes": [
+        "Wolves U21s Academy Christmas meal. Whole upstairs.",
+        "Two courses, main and dessert, with a soft drink each, £37.50 a head.",
+        "First booked for 28; the order lists 32 guests.",
+        "Luke asked for an invoice to process."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Jacko"
+              ]
+            },
+            {
+              "qty": 6,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Dylan C.",
+                "Nathan F.",
+                "Myles D.",
+                "Jon F.",
+                "Adam F.",
+                "Brendan H."
+              ]
+            },
+            {
+              "qty": 6,
+              "dish": "Pasta carbonara",
+              "guests": [
+                "Reiss B.",
+                "Richard W.",
+                "Max R.",
+                "Luke O.",
+                "Enso G.",
+                "Luke R."
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Minkyu J.",
+                "Saheed O."
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pizza Lucana",
+              "guests": [
+                "Finn A.",
+                "Jess F.",
+                "Adam W."
+              ]
+            },
+            {
+              "qty": 8,
+              "dish": "Pizza Margherita (v)",
+              "guests": [
+                "Emilio B.",
+                "Adam H.",
+                "Lewys B.",
+                "Makenzie B.",
+                "Dani A.",
+                "Tom E.",
+                "Jerome A.",
+                "Wesley O."
+              ]
+            },
+            {
+              "qty": 5,
+              "dish": "Pizza sorpresa",
+              "guests": [
+                "Josh G.",
+                "Alfie W. [PEANUT ALLERGY]",
+                "Xubin",
+                "Thomas S.",
+                "Luke S."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Risotto with tiger prawns, chorizo and n'duja",
+              "guests": [
+                "Jon P."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 6,
+              "dish": "Biscoff crêpe",
+              "guests": [
+                "Nathan F.",
+                "Tom E.",
+                "Saheed O.",
+                "Jon P.",
+                "Adam F.",
+                "Luke S."
+              ]
+            },
+            {
+              "qty": 7,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Reiss B.",
+                "Finn A.",
+                "Myles D.",
+                "Max R.",
+                "Wesley O.",
+                "Thomas S.",
+                "Brendan H."
+              ]
+            },
+            {
+              "qty": 11,
+              "dish": "Nutella crêpe",
+              "guests": [
+                "Emilio B.",
+                "Josh G.",
+                "Minkyu J.",
+                "Dylan C.",
+                "Adam H.",
+                "Lewys B.",
+                "Makenzie B.",
+                "Dani A.",
+                "Luke O.",
+                "Jacko",
+                "Jess F."
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Profiteroles",
+              "guests": [
+                "Richard W.",
+                "Jon F.",
+                "Alfie W. [PEANUT ALLERGY]",
+                "Jerome A."
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Tiramisu",
+              "guests": [
+                "Xubin",
+                "Enso G.",
+                "Luke R.",
+                "Adam W."
+              ]
+            }
+          ]
+        }
       ]
     },
     {
