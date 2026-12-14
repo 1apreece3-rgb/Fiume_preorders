@@ -7250,6 +7250,210 @@
       ]
     },
     {
+      "id": "2026-12-17-1630-sharan-g",
+      "date": "2026-12-17",
+      "time": "16:30",
+      "guests": 12,
+      "name": "Sharan G.",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [
+        "Vicky: gluten free",
+        "Lee: vegan",
+        "Isi: no garlic (check)"
+      ],
+      "notes": [
+        "Pre-order from the spreadsheet attached to Sharan's email of 14 Dec.",
+        "Sarah, Kathryn, Vicky, Isi and Lee are à la carte; the others are on the Christmas set menu.",
+        "Only 11 starters: Lee has no starter. Only 10 desserts: Lee and Abby have no dessert.",
+        "Vicky is gluten free: she wants the pulled pork arancini only if they can be made gluten free, otherwise any gluten free starter. No biscuit with her affogato.",
+        "Isi asked for no garlic on her starter and main. Check whether \"no garlic and aubergine\" on the patate al forno also means no aubergine."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Ange",
+                "Becky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Bruschetta",
+              "guests": [
+                "Sharan",
+                "Geraldine"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Kathryn"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Patate al forno, no garlic and aubergine [CHECK]",
+              "guests": [
+                "Isi"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Emily",
+                "Abby",
+                "Mel"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Sarah"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini, gluten free if possible [CHECK]",
+              "guests": [
+                "Vicky [GF]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Ange",
+                "Emily",
+                "Sharan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Abby",
+                "Mel"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita",
+              "guests": [
+                "Sarah"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza quattro formaggi",
+              "guests": [
+                "Kathryn"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Geraldine",
+                "Becky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Scaloppina ai funghi, gluten free",
+              "guests": [
+                "Vicky [GF]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Sea bass (branzino al vino bianco), no garlic",
+              "guests": [
+                "Isi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Vegan pizza",
+              "guests": [
+                "Lee [VEGAN]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Kathryn"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Gelato affogato",
+              "guests": [
+                "Isi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Gelato affogato, no biscuit",
+              "guests": [
+                "Vicky [GF]"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Ange",
+                "Sharan",
+                "Becky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Sarah"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Tiramisu",
+              "guests": [
+                "Emily",
+                "Geraldine",
+                "Mel"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-1800-charlotte-t",
       "date": "2026-12-18",
       "time": "18:00",
@@ -7517,16 +7721,19 @@
       "id": "2026-12-19-1700-alex-k",
       "date": "2026-12-19",
       "time": "17:00",
-      "guests": 22,
+      "guests": 21,
       "name": "Alex K.",
       "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
         "Pre-order sent by Alex in the body of his email of 11 Dec. Dish counts only; no guest names given.",
-        "Booking was for 26; Alex says there were a few drop outs, so the order is for 22. Check the diary numbers match.",
+        "Booking was for 26; Alex says there were a few drop outs, so the order was for 22; one more dropped out on 14 Dec, now 21. Check the diary numbers match.",
         "All dishes are from the Christmas set menu.",
         "Five fillet steaks medium rare; one asked for medium well if possible.",
         "\"Spicy pasta\" taken as the sausage pasta, and \"vegetarian pasta\" as the mushroom pasta. Please confirm with Alex."
+      ],
+      "changes": [
+        "14 Dec: One person dropped out. Removed one breaded prawns, one chicken breast and one tiramisu; now 21 guests."
       ],
       "courses": [
         {
@@ -7539,7 +7746,7 @@
               "xmas": true
             },
             {
-              "qty": 14,
+              "qty": 13,
               "dish": "Breaded prawns",
               "guests": [],
               "xmas": true
@@ -7562,7 +7769,7 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 10,
+              "qty": 9,
               "dish": "Chicken breast (peppercorn)",
               "guests": [],
               "xmas": true
@@ -7609,7 +7816,7 @@
               "xmas": true
             },
             {
-              "qty": 6,
+              "qty": 5,
               "dish": "Tiramisu",
               "guests": [],
               "xmas": true
