@@ -8145,7 +8145,7 @@
       "time": "19:30",
       "guests": 7,
       "name": "Ron T.",
-      "menu": "Set menu (custom)",
+      "menu": "New Year's Eve set menu",
       "alerts": [
         "Marg: no potato (check)"
       ],
@@ -8172,14 +8172,16 @@
                 "Bob",
                 "Lesley",
                 "Ron"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 1,
               "dish": "Liver pâté",
               "guests": [
                 "Annie"
-              ]
+              ],
+              "nye": true
             }
           ]
         },
@@ -8191,7 +8193,8 @@
               "dish": "Arancini (four-cheese and truffle), starter portion as main",
               "guests": [
                 "Lesley"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 3,
@@ -8200,28 +8203,32 @@
                 "Annie",
                 "Mary",
                 "Bob"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 1,
               "dish": "Prime fillet of beef (medium rare)",
               "guests": [
                 "Ron"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 1,
               "dish": "Stuffed chicken breast",
               "guests": [
                 "Ed"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 1,
               "dish": "Stuffed chicken breast, no potato",
               "guests": [
                 "Marg"
-              ]
+              ],
+              "nye": true
             }
           ]
         },
@@ -8234,7 +8241,8 @@
               "guests": [
                 "Ed",
                 "Ron"
-              ]
+              ],
+              "nye": true
             },
             {
               "qty": 5,
@@ -8245,7 +8253,8 @@
                 "Mary",
                 "Bob",
                 "Lesley"
-              ]
+              ],
+              "nye": true
             }
           ]
         }

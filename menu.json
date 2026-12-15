@@ -1,5 +1,5 @@
 {
- "about": "Dish names to use in preorders.json. Always write a dish with its name from this file, then any changes after a comma, e.g. \"Mushroom pasta, no walnuts\". The aliases are other ways customers write the same dish. Every dish ordered off the Christmas set menu gets \"xmas\": true on its item; the page shows a Christmas tree before it. In a booking that mixes the Christmas set menu and a la carte, split a dish into two items when some guests had it off each menu (the Christmas one with \"xmas\": true, the other without).",
+ "about": "Dish names to use in preorders.json. Always write a dish with its name from this file, then any changes after a comma, e.g. \"Mushroom pasta, no walnuts\". The aliases are other ways customers write the same dish. Every dish ordered off the Christmas set menu gets \"xmas\": true on its item; the page shows a Christmas tree before it. In a booking that mixes the Christmas set menu and a la carte, split a dish into two items when some guests had it off each menu (the Christmas one with \"xmas\": true, the other without). A booking off the New Year's Eve set menu (evening of 31 December) gets \"menu\": \"New Year's Eve set menu\", uses the dish names in new_years_eve_set_menu, and every dish ordered off it gets \"nye\": true instead of \"xmas\"; the page shows a party popper before it. Its arancini are four-cheese and truffle, not pulled pork. Lunch on 31 December is a la carte.",
  "christmas_set_menu": {
   "Starters": [
    "Beef carpaccio (bresaola)",
@@ -23,6 +23,27 @@
   "Sides and extras": [
    "Honey carrots and parsnips",
    "Pigs in blankets"
+  ]
+ },
+ "new_years_eve_set_menu": {
+  "Starters": [
+   "Arancini (four-cheese and truffle)",
+   "Breaded fried prawns",
+   "Fiume sharing platter",
+   "Liver pâté"
+  ],
+  "Mains": [
+   "Grilled salmon fillet",
+   "Prime fillet of beef (medium rare)",
+   "Sausage and nduja pasta",
+   "Slow-cooked pork shank",
+   "Stuffed chicken breast",
+   "Tagliatelle with Marsala and mushroom"
+  ],
+  "Desserts": [
+   "Profiteroles",
+   "Strawberry cheesecake",
+   "Tiramisu"
   ]
  },
  "aliases": {

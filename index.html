@@ -326,12 +326,13 @@
   function isXmas(b) { return fold(b.menu || '').indexOf('christmas') !== -1; }
   function nameOf(b) { return b.name; }
   // Christmas set menu dishes carry "xmas": true; show a tree before the dish name.
-  function dishLabel(i) { return (i.xmas ? '🎄 ' : '') + i.dish; }
+  // New Year's Eve set menu dishes carry "nye": true; show a party popper instead.
+  function dishLabel(i) { return (i.xmas ? '🎄 ' : i.nye ? '🎉 ' : '') + i.dish; }
   function menuFlag(b) {
     if (!b.menu) return '';
     var m = fold(b.menu), cls = 'menu-alc', label = b.menu;
     if (m.indexOf('christmas') !== -1 && m.indexOf('carte') !== -1) { cls = 'menu-mix'; label = '🎄 Set menu + à la carte'; }
-    else if (m.indexOf('set menu') !== -1) { cls = 'menu-set'; label = (m.indexOf('christmas') !== -1 ? '🎄 ' : '') + b.menu; }
+    else if (m.indexOf('set menu') !== -1) { cls = 'menu-set'; label = (m.indexOf('christmas') !== -1 ? '🎄 ' : m.indexOf('new year') !== -1 ? '🎉 ' : '') + b.menu; }
     return '<span class="flag ' + cls + '">' + esc(label) + '</span>';
   }
   function matches(b, q) {
@@ -518,7 +519,7 @@
         c.items.forEach(function (i) {
           if (fold(i.dish).indexOf(q) === -1) return;
           if (!days[b.date]) { days[b.date] = { total: 0, dishes: {}, list: [] }; order.push(b.date); }
-          var d = days[b.date], key = c.course + '|' + (i.xmas ? 'x|' : '|') + i.dish;
+          var d = days[b.date], key = c.course + '|' + (i.xmas ? 'x|' : i.nye ? 'n|' : '|') + i.dish;
           if (!d.dishes[key]) { d.dishes[key] = { dish: dishLabel(i), course: c.course, qty: 0, from: [] }; d.list.push(key); }
           d.dishes[key].qty += i.qty;
           d.dishes[key].from.push(b.name.replace(/ \(.*\)$/, '') + ' ' + b.time + ' (' + i.qty + ')');
