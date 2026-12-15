@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -7721,19 +7721,20 @@
       "id": "2026-12-19-1700-alex-k",
       "date": "2026-12-19",
       "time": "17:00",
-      "guests": 21,
+      "guests": 22,
       "name": "Alex K.",
       "menu": "Christmas set menu",
       "alerts": [],
       "notes": [
-        "Pre-order sent by Alex in the body of his email of 11 Dec. Dish counts only; no guest names given.",
-        "Booking was for 26; Alex says there were a few drop outs, so the order was for 22; one more dropped out on 14 Dec, now 21. Check the diary numbers match.",
+        "Pre-order sent by Alex in the body of his email of 11 Dec. Dish counts only; no guest names given except Simone.",
+        "Booking was for 26; Alex says there were a few drop outs, so the order was for 22; one more dropped out on 14 Dec and Simone was added on 15 Dec, now 22. Check the diary numbers match.",
         "All dishes are from the Christmas set menu.",
         "Five fillet steaks medium rare; one asked for medium well if possible.",
         "\"Spicy pasta\" taken as the sausage pasta, and \"vegetarian pasta\" as the mushroom pasta. Please confirm with Alex."
       ],
       "changes": [
-        "14 Dec: One person dropped out. Removed one breaded prawns, one chicken breast and one tiramisu; now 21 guests."
+        "14 Dec: One person dropped out. Removed one breaded prawns, one chicken breast and one tiramisu; now 21 guests.",
+        "15 Dec: Alex added Simone: bruschetta, chicken breast with the peppercorn sauce on the side, and profiteroles. Now 22 guests."
       ],
       "courses": [
         {
@@ -7752,7 +7753,7 @@
               "xmas": true
             },
             {
-              "qty": 3,
+              "qty": 4,
               "dish": "Bruschetta",
               "guests": [],
               "xmas": true
@@ -7772,6 +7773,14 @@
               "qty": 9,
               "dish": "Chicken breast (peppercorn)",
               "guests": [],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn), sauce on the side",
+              "guests": [
+                "Simone"
+              ],
               "xmas": true
             },
             {
@@ -7810,7 +7819,7 @@
               "xmas": true
             },
             {
-              "qty": 8,
+              "qty": 9,
               "dish": "Profiteroles",
               "guests": [],
               "xmas": true
@@ -7819,6 +7828,311 @@
               "qty": 5,
               "dish": "Tiramisu",
               "guests": [],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-1330-jo-p",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "guests": 38,
+      "name": "Jo P. (Bulleys)",
+      "menu": "Christmas set menu",
+      "alerts": [
+        "Brenda: severe allergy, no onion, garlic, chives, leeks or shallots",
+        "Lou W.: gluten free",
+        "Lina: gluten free",
+        "Lou W. or Lina: one of them is coeliac, Jo has not said which (check)",
+        "Emma: lactose intolerant (check)",
+        "Andy: vegetarian"
+      ],
+      "notes": [
+        "Booked 13:30 to 16:30, so the table is needed back by 16:30.",
+        "38 orders in so far. Paul B. and Oli B. are still to confirm, so it could be 40. Jo will send their choices.",
+        "Lina ordered the normal cheesecake and says gluten is fine in it because she will share. Check with Jo that she is not the coeliac.",
+        "Emma is lactose intolerant but chose the cheesecake. Check with Jo.",
+        "\"Pasta\" on the form taken as the sausage pasta, as mushroom pasta is written separately. Please confirm with Jo.",
+        "Brenda's crêpe, chicken and peppercorn sauce must have no onion, garlic, chives, leeks or shallots.",
+        "Rich B. and Richard B. are two different guests, and so are Rich C. and Richard C.",
+        "Jo would like to pre-order wine for the tables; details still to come.",
+        "No table plan. Jo suggests Nafeesah gives staff a list of who is on each table once everyone sits down. Guests will have place cards with their meal choice."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 8,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Ecaterina",
+                "Emma [LACTOSE INTOLERANT]",
+                "Jonathan",
+                "Richard C.",
+                "Sadie",
+                "Sharon",
+                "Steve P.",
+                "Gill"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Breaded prawns, gluten free (no breadcrumbs)",
+              "guests": [
+                "Lina [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 6,
+              "dish": "Bruschetta",
+              "guests": [
+                "Jack",
+                "Lewis",
+                "Max",
+                "Nafeesah",
+                "Rich B.",
+                "Tracey"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta, mozzarella only, no tomatoes",
+              "guests": [
+                "Izzie"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 9,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Alessio",
+                "Andy [V]",
+                "Ange",
+                "Dave",
+                "Gurmit",
+                "Kathryn",
+                "Lisa B.",
+                "Rod",
+                "Steven"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella), gluten free",
+              "guests": [
+                "Lou W. [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella), no onion, garlic, chives, leeks or shallots",
+              "guests": [
+                "Brenda [NO ONION / NO GARLIC / NO CHIVES / NO LEEKS / NO SHALLOTS]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 11,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Harry",
+                "Jake",
+                "Jason",
+                "Jo",
+                "Kian",
+                "Lisa F.H.",
+                "Noel",
+                "Richard B.",
+                "Rich C.",
+                "Will T.",
+                "Adriana"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 15,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Jonathan",
+                "Sadie",
+                "Jack",
+                "Max",
+                "Kathryn",
+                "Rod",
+                "Steven",
+                "Harry",
+                "Jake",
+                "Jo",
+                "Lisa F.H.",
+                "Noel",
+                "Richard B.",
+                "Steve P.",
+                "Adriana"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn), no onion, garlic, chives, leeks or shallots",
+              "guests": [
+                "Brenda [NO ONION / NO GARLIC / NO CHIVES / NO LEEKS / NO SHALLOTS]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn), no sauce",
+              "guests": [
+                "Izzie"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Andy [V]",
+                "Rich C.",
+                "Will T."
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 9,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Ecaterina",
+                "Nafeesah",
+                "Rich B.",
+                "Tracey",
+                "Alessio",
+                "Ange",
+                "Gurmit",
+                "Lisa B.",
+                "Gill"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Salmon fillet, gluten free",
+              "guests": [
+                "Lina [GF]",
+                "Lou W. [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet, sauce on the side",
+              "guests": [
+                "Emma [LACTOSE INTOLERANT]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 6,
+              "dish": "Sausage pasta [CHECK]",
+              "guests": [
+                "Richard C.",
+                "Sharon",
+                "Lewis",
+                "Dave",
+                "Jason",
+                "Kian"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 11,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Sadie",
+                "Nafeesah",
+                "Rich B.",
+                "Gurmit",
+                "Lisa B.",
+                "Rod",
+                "Steven",
+                "Jake",
+                "Lisa F.H.",
+                "Rich C.",
+                "Will T."
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake [CHECK]",
+              "guests": [
+                "Emma [LACTOSE INTOLERANT]",
+                "Lina [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Nutella crêpe, gluten free",
+              "guests": [
+                "Lou W. [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 6,
+              "dish": "Profiteroles",
+              "guests": [
+                "Izzie",
+                "Lewis",
+                "Ange",
+                "Harry",
+                "Gill",
+                "Adriana"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 18,
+              "dish": "Tiramisu",
+              "guests": [
+                "Ecaterina",
+                "Jonathan",
+                "Richard C.",
+                "Sharon",
+                "Jack",
+                "Max",
+                "Tracey",
+                "Alessio",
+                "Andy [V]",
+                "Brenda [NO ONION / NO GARLIC / NO CHIVES / NO LEEKS / NO SHALLOTS]",
+                "Dave",
+                "Kathryn",
+                "Jason",
+                "Jo",
+                "Kian",
+                "Noel",
+                "Richard B.",
+                "Steve P."
+              ],
               "xmas": true
             }
           ]
