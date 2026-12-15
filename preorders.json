@@ -7835,6 +7835,105 @@
       ]
     },
     {
+      "id": "2026-12-20-1500-andy-h",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "guests": 38,
+      "name": "Andy H. (Aalco)",
+      "menu": "Set menu (custom)",
+      "alerts": [
+        "Ben P.: dairy allergy",
+        "Laura H.: possible dairy allergy, asked for the same tomato sauce as Ben P. (check)"
+      ],
+      "notes": [
+        "Pre-order sent as a spreadsheet by Andy on 15 Dec. Mains only: check whether the group wants starters or desserts.",
+        "No steak cooking given, so all steaks are medium rare.",
+        "Ben P.'s steak is on a bed of pasta with a mild tomato arrabbiata sauce and crispy pancetta, with no dairy.",
+        "Laura H. wants her steak with pasta and a tomato based sauce like Ben P.'s. Check whether she has an allergy too."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 15,
+              "dish": "Andy's steak (medium rare)",
+              "guests": [
+                "Andy H.",
+                "Matty G.",
+                "Leo W.",
+                "Charlie P.",
+                "Joshua S. +1",
+                "Ollie G.",
+                "Phil C.",
+                "Dan T.",
+                "Ryan B.",
+                "Alec M. +1",
+                "Joshua W.",
+                "Lisa",
+                "Gary G.",
+                "Mark H.",
+                "Ellie L."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Andy's steak (medium rare), on pasta with mild tomato arrabbiata sauce and crispy pancetta, no dairy",
+              "guests": [
+                "Ben P. [DAIRY FREE]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Andy's steak (medium rare), with pasta in tomato sauce [CHECK]",
+              "guests": [
+                "Laura H."
+              ]
+            },
+            {
+              "qty": 5,
+              "dish": "Scaloppina di pollo",
+              "guests": [
+                "Ethan D.",
+                "Millie C.",
+                "Lindsay E.",
+                "Catalin F.",
+                "Annette G."
+              ]
+            },
+            {
+              "qty": 15,
+              "dish": "Surf n turf",
+              "guests": [
+                "Anna H.",
+                "Skye",
+                "Rebecca T.",
+                "Adam",
+                "Luke G.",
+                "Tierney M.",
+                "Leo W. +1",
+                "Joshua S.",
+                "Lily N.",
+                "Luke",
+                "Mark P.",
+                "Mark P. +1",
+                "Craig E.",
+                "Alec M.",
+                "Alex B."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Surf n turf, no prawns",
+              "guests": [
+                "Jennie G."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
