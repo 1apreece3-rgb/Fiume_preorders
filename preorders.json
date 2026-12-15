@@ -8138,6 +8138,118 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-31-1930-ron-t",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "guests": 7,
+      "name": "Ron T.",
+      "menu": "Set menu (custom)",
+      "alerts": [
+        "Marg: no potato (check)"
+      ],
+      "notes": [
+        "New Year's Eve set menu, £62.50 a head. Ron's fillet of beef has a £7.50 supplement.",
+        "Marg's chicken comes with mash, so leave it off. \"No\" is underlined three times on the sheet: check whether it is an allergy.",
+        "Lesley is having the arancini starter as her main, served with the mains.",
+        "The £40 a head deposit had not been paid on 3 Dec. Check it has been paid."
+      ],
+      "photos": [
+        "photos/2026-12-31-1930-ron-t-1.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 6,
+              "dish": "Breaded fried prawns",
+              "guests": [
+                "Marg",
+                "Ed",
+                "Mary",
+                "Bob",
+                "Lesley",
+                "Ron"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Liver pâté",
+              "guests": [
+                "Annie"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Arancini (four-cheese and truffle), starter portion as main",
+              "guests": [
+                "Lesley"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Grilled salmon fillet",
+              "guests": [
+                "Annie",
+                "Mary",
+                "Bob"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Prime fillet of beef (medium rare)",
+              "guests": [
+                "Ron"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Stuffed chicken breast",
+              "guests": [
+                "Ed"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Stuffed chicken breast, no potato",
+              "guests": [
+                "Marg"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Profiteroles",
+              "guests": [
+                "Ed",
+                "Ron"
+              ]
+            },
+            {
+              "qty": 5,
+              "dish": "Tiramisu",
+              "guests": [
+                "Marg",
+                "Annie",
+                "Mary",
+                "Bob",
+                "Lesley"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
