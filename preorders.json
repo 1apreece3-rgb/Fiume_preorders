@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -7446,6 +7446,150 @@
                 "Emily",
                 "Geraldine",
                 "Mel"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-1730-sudi",
+      "date": "2026-12-17",
+      "time": "17:30",
+      "guests": 10,
+      "name": "Sudi",
+      "menu": "Christmas set menu",
+      "alerts": [
+        "Jo: onion family intolerance. No onions, leeks, shallots or chives (check garlic)",
+        "Sam: no mozzarella"
+      ],
+      "notes": [
+        "Pre-order from Sudi's form (9 guests), plus Manuela's order by WhatsApp on 16 Dec.",
+        "Jo's form asks for no onions, leeks, shallots or chives. Manuela's email of 15 Dec 2025 said Jo is intolerant to everything in the onion family, so check garlic with her and check the pasta sauce.",
+        "Sam's form says \"Noi Mozzarella\", read as no mozzarella (bruschetta)."
+      ],
+      "changes": [
+        "16 Dec: Manuela added as a 10th guest: mushroom crêpe, chicken breast and tiramisu. Now 10 guests."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola), no onion family",
+              "guests": [
+                "Jo [NO ONION FAMILY]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Alice",
+                "Nicky",
+                "Salma"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Bruschetta",
+              "guests": [
+                "Sudi",
+                "Becky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta, no mozzarella",
+              "guests": [
+                "Sam"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Kirri",
+                "Lyn",
+                "Manuela"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 7,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Sudi",
+                "Alice",
+                "Becky",
+                "Nicky",
+                "Lyn",
+                "Sam",
+                "Manuela"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Kirri"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Salma"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom pasta, no onion family",
+              "guests": [
+                "Jo [NO ONION FAMILY]"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Sudi",
+                "Jo [NO ONION FAMILY]",
+                "Salma"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 7,
+              "dish": "Tiramisu",
+              "guests": [
+                "Kirri",
+                "Alice",
+                "Becky",
+                "Nicky",
+                "Lyn",
+                "Sam",
+                "Manuela"
               ],
               "xmas": true
             }
