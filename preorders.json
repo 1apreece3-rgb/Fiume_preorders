@@ -6965,6 +6965,155 @@
       ]
     },
     {
+      "id": "2026-12-16-1830-tia-a",
+      "date": "2026-12-16",
+      "time": "18:30",
+      "guests": 6,
+      "name": "Tia A.",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [
+        "Tia: nut free, allergy not confirmed (check)",
+        "Tanya: gluten free",
+        "Kiran: gluten free"
+      ],
+      "notes": [
+        "Tanya still needs to choose a starter. She asked for calamari, which cannot be made gluten free.",
+        "Kiran still needs to choose a dessert. Tiramisu cannot be made gluten free; Adam offered a gluten free dessert crêpe or a selection of ice creams.",
+        "Adam's email of 16 Dec asking about both bounced, so Tia has not seen it. Phone her or ask on arrival.",
+        "Was booked for 9; Tia says three can no longer come, so now 6.",
+        "Tia's email subject says \"tonight 15.12.26\" but it was sent on 16 Dec, so taken as 16 Dec. Check against the bookings diary.",
+        "Only 4 desserts so far: Tanya and Celandine have not ordered one.",
+        "Tia highlighted the Christmas menu dishes but the highlighting does not show, so the menus were worked out from the dish names.",
+        "Tia is nut free: check the cheesecake of the day is safe for her."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Suvita"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Bruschetta",
+              "guests": [
+                "Tia [NUT FREE]",
+                "Neena"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Celandine"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Gluten free starter (to confirm, not calamari) [CHECK]",
+              "guests": [
+                "Tanya [GF]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella), gluten free",
+              "guests": [
+                "Kiran [GF]"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Suvita"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare), peppercorn sauce, gluten free",
+              "guests": [
+                "Kiran [GF]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Tia [NUT FREE]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Salmone in crosta",
+              "guests": [
+                "Celandine"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Neena"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Sea bass (branzino al vino bianco), gluten free",
+              "guests": [
+                "Tanya [GF]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Gluten free dessert: crêpe or ice cream (to confirm) [CHECK]",
+              "guests": [
+                "Kiran [GF]"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Tia [NUT FREE]",
+                "Neena"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Suvita"
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-1300-raj-a",
       "date": "2026-12-17",
       "time": "13:00",
