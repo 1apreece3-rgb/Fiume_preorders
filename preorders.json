@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -8122,6 +8122,134 @@
               "dish": "Tiramisu",
               "guests": [],
               "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tbc-raef-h",
+      "date": "2026-12-19",
+      "time": "TBC",
+      "guests": 13,
+      "name": "Raef H.",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Raef's email of 17 Dec does not give the arrival time. Check the bookings diary.",
+        "11 meals ordered and two more guests will order on the day, so taken as 13. Check the number against the diary.",
+        "Hani and Susie have a caprese each, then one pizza Sandra and one pasta salsiccia e gorgonzola between them. Ask who is having which.",
+        "Pizza Sandra is written as it came, with added tomato. Check with Raef which pizza he means.",
+        "Georgia's main says only \"Pasta all Gorgonzola\". Check whether she wants the pasta salsiccia e gorgonzola or one without sausage.",
+        "Children 2 and 3 asked for a cheese pizza and child 1 for a margherita. Check whether they mean the same pizza."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Calamari fritti",
+              "guests": [
+                "George",
+                "Nabil",
+                "Zack"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Georgia",
+                "Hani",
+                "Lucy",
+                "Susie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Max"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Cheese pizza [CHECK]",
+              "guests": [
+                "Child 2",
+                "Child 3"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "George",
+                "Nabil"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta al gorgonzola [CHECK]",
+              "guests": [
+                "Georgia"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla Norma",
+              "guests": [
+                "Lucy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta salsiccia e gorgonzola",
+              "guests": [
+                "Hani or Susie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza capricciosa",
+              "guests": [
+                "Max"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pizza margherita",
+              "guests": [
+                "Child 1",
+                "Zack"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Sandra, added tomato [CHECK]",
+              "guests": [
+                "Hani or Susie"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Fries",
+              "guests": [
+                "Child 1",
+                "Child 2",
+                "Child 3"
+              ]
             }
           ]
         }
