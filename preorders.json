@@ -8011,6 +8011,142 @@
       ]
     },
     {
+      "id": "2026-12-18-2030-francesca",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "guests": 12,
+      "name": "Francesca",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Pre-order sent by Francesca on 18 Dec.",
+        "Luca and Willow will order something small on the night.",
+        "No desserts pre-ordered."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Gary",
+                "Jordan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Amelia"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Beth",
+                "Grace",
+                "Kelly"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Kids garlic bread, no cheese",
+              "guests": [
+                "Dylan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Olives",
+              "guests": [
+                "Reuben"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Indi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Frankie"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Kids cheese and tomato pizza",
+              "guests": [
+                "Reuben"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Kids chicken goujons and chips",
+              "guests": [
+                "Dylan"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Amelia",
+                "Beth"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta all'arrabbiata",
+              "guests": [
+                "Kelly"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "Grace"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta del maresciallo",
+              "guests": [
+                "Jordan"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta mare e monti",
+              "guests": [
+                "Gary",
+                "Indi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza diavola, with rocket",
+              "guests": [
+                "Frankie"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-1330-raef-h",
       "date": "2026-12-19",
       "time": "13:30",
