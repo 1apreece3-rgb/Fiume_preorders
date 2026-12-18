@@ -8004,6 +8004,180 @@
       ]
     },
     {
+      "id": "2026-12-18-1830-neesha-s",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "guests": 11,
+      "name": "Neesha S.",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [
+        "Cameron: gluten free"
+      ],
+      "notes": [
+        "Pre-order emailed by Rajwant at 6:18pm on the day.",
+        "Neesha (set menu) and Kami will choose dessert on the night.",
+        "Kami ordered the mushroom crêpe off the main menu.",
+        "Kindi, Cameron and Simran ordered no dessert; Cameron has no starter.",
+        "Jayan and Dylan are children; kids' pizzas come with fries."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Bal"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Neesha",
+                "Raj"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Kami"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Desh",
+                "Kindi",
+                "Simran"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Ricky"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Neesha"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Kids margherita pizza, with fries",
+              "guests": [
+                "Jayan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Kids pizza sardi, with fries",
+              "guests": [
+                "Dylan"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Kindi"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "Simran"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese, gluten free",
+              "guests": [
+                "Cameron [GF]"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con funghi e olive",
+              "guests": [
+                "Kami"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Salmone in crosta",
+              "guests": [
+                "Desh"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Bal",
+                "Raj",
+                "Ricky"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Bal"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Raj"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Ricky"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Desh"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-2030-francesca",
       "date": "2026-12-18",
       "time": "20:30",
