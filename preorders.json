@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -8137,10 +8137,12 @@
       "alerts": [],
       "notes": [
         "11 meals ordered and two more guests will order on the day, so taken as 13. Check the number against the diary.",
-        "Hani and Susie have a caprese each, then one pizza Sandra and one pasta salsiccia e gorgonzola between them. Ask who is having which.",
-        "Pizza Sandra is written as it came, with added tomato. Check with Raef which pizza he means.",
+        "Hani has the Pizza Sarda with added tomato; Susie has the pasta salsiccia e gorgonzola.",
         "Georgia's main says only \"Pasta all Gorgonzola\". Check whether she wants the pasta salsiccia e gorgonzola or one without sausage.",
         "Children 2 and 3 asked for a cheese pizza and child 1 for a margherita. Check whether they mean the same pizza."
+      ],
+      "changes": [
+        "17 Dec: Raef confirmed Hani's pizza is a Pizza Sarda (Pizza Sandra was a typo), with added tomato. Susie has the Pasta salsiccia e gorgonzola."
       ],
       "courses": [
         {
@@ -8211,7 +8213,7 @@
               "qty": 1,
               "dish": "Pasta salsiccia e gorgonzola",
               "guests": [
-                "Hani or Susie"
+                "Susie"
               ]
             },
             {
@@ -8231,9 +8233,9 @@
             },
             {
               "qty": 1,
-              "dish": "Pizza Sandra, added tomato [CHECK]",
+              "dish": "Pizza Sarda, added tomato",
               "guests": [
-                "Hani or Susie"
+                "Hani"
               ]
             }
           ]
