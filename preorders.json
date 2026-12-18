@@ -7871,15 +7871,18 @@
       "id": "2026-12-18-1800-charlotte-t",
       "date": "2026-12-18",
       "time": "18:00",
-      "guests": 10,
+      "guests": 8,
       "name": "Charlotte T.",
       "menu": "À la carte",
       "alerts": [],
       "notes": [
         "Pre-order sent as a Word form on 7 Dec.",
-        "Stacie and Charlotte's starters are bread selection and olives and pizza all'aglio. Steph, Holly and Yasmin have no starter.",
-        "Sides read from the form layout: patatine alle erbe for Steph, Holly and Matt; pizza all'aglio for Yasmin. Check against the form.",
+        "Stacie and Charlotte's starters are bread selection and olives and pizza all'aglio. Steph and Yasmin have no starter.",
+        "Sides read from the form layout: patatine alle erbe for Steph and Matt; pizza all'aglio for Yasmin. Check against the form.",
         "No desserts ordered."
+      ],
+      "changes": [
+        "18 Dec: Holly and Hayley cancelled. Removed Hayley's polpette and scaloppina ai funghi, and Holly's lasagna and patatine alle erbe; now 8 guests."
       ],
       "courses": [
         {
@@ -7907,11 +7910,10 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Polpette della nonna",
               "guests": [
                 "Chad",
-                "Hayley",
                 "Matt"
               ]
             },
@@ -7935,11 +7937,10 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Lasagna al forno",
               "guests": [
                 "Chad",
-                "Holly",
                 "Matt"
               ]
             },
@@ -7977,13 +7978,6 @@
               "guests": [
                 "Stacie"
               ]
-            },
-            {
-              "qty": 1,
-              "dish": "Scaloppina ai funghi",
-              "guests": [
-                "Hayley"
-              ]
             }
           ]
         },
@@ -7991,11 +7985,10 @@
           "course": "Sides and extras",
           "items": [
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Patatine alle erbe",
               "guests": [
                 "Steph",
-                "Holly",
                 "Matt"
               ]
             },
