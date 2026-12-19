@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -9017,6 +9017,131 @@
                 "Noel",
                 "Richard B.",
                 "Steve P."
+              ],
+              "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-1915-dilroop-b",
+      "date": "2026-12-23",
+      "time": "19:15",
+      "guests": 8,
+      "name": "Dilroop B.",
+      "menu": "Christmas set menu",
+      "alerts": [
+        "Simran: vegetarian"
+      ],
+      "notes": [
+        "Pre-order sent by Dilroop on 19 Dec on the Word pre-order form. All dishes are from the Christmas set menu."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Breaded prawns",
+              "guests": [
+                "Anaya",
+                "Anika",
+                "Megan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Simran [V]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Dilroop",
+                "Priya",
+                "Preanna",
+                "Charis"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Dilroop",
+                "Preanna",
+                "Anaya",
+                "Anika",
+                "Megan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare)",
+              "guests": [
+                "Priya"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom pasta",
+              "guests": [
+                "Simran [V]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Charis"
+              ],
+              "xmas": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Charis",
+                "Megan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 4,
+              "dish": "Profiteroles",
+              "guests": [
+                "Dilroop",
+                "Simran [V]",
+                "Priya",
+                "Preanna"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Anaya",
+                "Anika"
               ],
               "xmas": true
             }
