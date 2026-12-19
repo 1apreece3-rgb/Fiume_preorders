@@ -8764,6 +8764,154 @@
       "highlightColor": "green"
     },
     {
+      "id": "2026-12-21-1830-neve-h",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "guests": 10,
+      "name": "Neve H. (Luke's birthday)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Luke's birthday: please give him an Aperol spritz when he is seated.",
+        "Luke and Dan have each asked for a T-bone steak platter. If the platter is not available: Luke would like Pasta pollo Alfredo and Dan would like Lasagna al forno. Please let Neve know.",
+        "No cooking written for the steaks, so all cooked medium rare.",
+        "Sophie has no starter and is the only one having a dessert."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Antipasto per due (shared)",
+              "guests": [
+                "Luke + Neve"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Maggie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Andy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Crostini toscani",
+              "guests": [
+                "Michelle"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Ibi"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Dan",
+                "Josh",
+                "Leah"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Filetto dolcelatte (medium rare)",
+              "guests": [
+                "Andy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Maggie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla genovese",
+              "guests": [
+                "Ibi"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Pasta con agnello brasato",
+              "guests": [
+                "Josh",
+                "Michelle",
+                "Neve"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta salsiccia e gorgonzola",
+              "guests": [
+                "Sophie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo cacciatora",
+              "guests": [
+                "Leah"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "T-bone steak platter (medium rare)",
+              "guests": [
+                "Dan",
+                "Luke"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Sophie"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Dan",
+                "Michelle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
