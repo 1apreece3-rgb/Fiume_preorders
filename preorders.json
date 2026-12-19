@@ -8455,11 +8455,13 @@
         "Booking was for 26; Alex says there were a few drop outs, so the order was for 22; one more dropped out on 14 Dec and Simone was added on 15 Dec, now 22. Gemma amended the booking to 22 on 15 Dec.",
         "All dishes are from the Christmas set menu.",
         "Five fillet steaks medium rare; one asked for medium well if possible.",
-        "\"Spicy pasta\" taken as the sausage pasta, and \"vegetarian pasta\" as the mushroom pasta. Please confirm with Alex."
+        "\"Spicy pasta\" taken as the sausage pasta, and \"vegetarian pasta\" as the mushroom pasta. Please confirm with Alex.",
+        "Takeaway: 3 guests didn't arrive, so 2 breaded prawns, 1 bruschetta, 2 chicken breasts, 1 fillet steak, 2 honeycomb cheesecakes and 1 tiramisu are to be boxed as takeaway."
       ],
       "changes": [
         "14 Dec: One person dropped out. Removed one breaded prawns, one chicken breast and one tiramisu; now 21 guests.",
-        "15 Dec: Alex added Simone: bruschetta, chicken breast with the peppercorn sauce on the side, and profiteroles. Now 22 guests."
+        "15 Dec: Alex added Simone: bruschetta, chicken breast with the peppercorn sauce on the side, and profiteroles. Now 22 guests.",
+        "19 Dec: 3 guests didn't arrive. Marked 2 breaded prawns, 1 bruschetta, 2 chicken breasts, 1 fillet steak (medium rare), 2 honeycomb cheesecakes and 1 tiramisu as takeaway."
       ],
       "courses": [
         {
@@ -8472,16 +8474,30 @@
               "xmas": true
             },
             {
-              "qty": 13,
+              "qty": 11,
               "dish": "Breaded prawns",
               "guests": [],
               "xmas": true
             },
             {
-              "qty": 4,
+              "qty": 2,
+              "dish": "Breaded prawns, takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
+            },
+            {
+              "qty": 3,
               "dish": "Bruschetta",
               "guests": [],
               "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta, takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
             },
             {
               "qty": 4,
@@ -8495,10 +8511,17 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 9,
+              "qty": 7,
               "dish": "Chicken breast (peppercorn)",
               "guests": [],
               "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Chicken breast (peppercorn), takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
             },
             {
               "qty": 1,
@@ -8509,10 +8532,17 @@
               "xmas": true
             },
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Fillet steak (medium rare)",
               "guests": [],
               "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare), takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
             },
             {
               "qty": 1,
@@ -8538,10 +8568,17 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 8,
+              "qty": 6,
               "dish": "Honeycomb cheesecake",
               "guests": [],
               "xmas": true
+            },
+            {
+              "qty": 2,
+              "dish": "Honeycomb cheesecake, takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
             },
             {
               "qty": 9,
@@ -8550,10 +8587,17 @@
               "xmas": true
             },
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Tiramisu",
               "guests": [],
               "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu, takeaway",
+              "guests": [],
+              "xmas": true,
+              "takeaway": true
             }
           ]
         }

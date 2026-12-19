@@ -195,6 +195,7 @@
   .guests { margin: 3px 0 0 40px; color: var(--muted); font-size: 13.5px; }
   .guests .tag { color: var(--alert); font-weight: 600; }
   .kids-note { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; background: #fbe6cf; color: #8a4a12; font-size: 11px; font-weight: 600; white-space: nowrap; vertical-align: 1px; }
+  .kids-note.takeaway-note { background: #dcefe1; color: #1f5a33; }
   .guests.hl, .dish.hl { background: #fff3b0; }
 
   .empty-state, .error {
@@ -495,7 +496,7 @@
       c.items.forEach(function (i) {
         var hl = q && (fold(i.dish).indexOf(q) !== -1);
         var ghl = q && (fold(i.guests.join(' ')).indexOf(q) !== -1);
-        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(dishLabel(i)) + (i.kidsMoved ? ' <span class="kids-note">Kids · out with starters</span>' : '') + '</span></div>' +
+        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(dishLabel(i)) + (i.kidsMoved ? ' <span class="kids-note">Kids · out with starters</span>' : '') + (i.takeaway ? ' <span class="kids-note takeaway-note">🥡 Takeaway</span>' : '') + '</span></div>' +
           (i.guests.length ? '<div class="guests' + (ghl ? ' hl' : '') + '">' + i.guests.map(guestHtml).join(', ') + '</div>' : '') + '</div>';
       });
     });
