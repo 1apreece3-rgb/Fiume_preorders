@@ -194,6 +194,7 @@
   .qty { color: var(--accent); min-width: 30px; }
   .guests { margin: 3px 0 0 40px; color: var(--muted); font-size: 13.5px; }
   .guests .tag { color: var(--alert); font-weight: 600; }
+  .kids-note { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; background: #fbe6cf; color: #8a4a12; font-size: 11px; font-weight: 600; white-space: nowrap; vertical-align: 1px; }
   .guests.hl, .dish.hl { background: #fff3b0; }
 
   .empty-state, .error {
@@ -494,7 +495,7 @@
       c.items.forEach(function (i) {
         var hl = q && (fold(i.dish).indexOf(q) !== -1);
         var ghl = q && (fold(i.guests.join(' ')).indexOf(q) !== -1);
-        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(dishLabel(i)) + '</span></div>' +
+        body += '<div class="item"><div class="dish' + (hl ? ' hl' : '') + '"><span class="qty">' + i.qty + '×</span><span>' + esc(dishLabel(i)) + (i.kidsMoved ? ' <span class="kids-note">Kids · out with starters</span>' : '') + '</span></div>' +
           (i.guests.length ? '<div class="guests' + (ghl ? ' hl' : '') + '">' + i.guests.map(guestHtml).join(', ') + '</div>' : '') + '</div>';
       });
     });
@@ -644,6 +645,61 @@
     if (n.indexOf('dessert') !== -1 || n.indexOf('dolci') !== -1) return 4;
     return 5;
   }
+  // ---------- Kids' food goes out with the starters ----------
+  // Kids' mains (and their sides) move to Starters, one child at a time, unless:
+  //  - that child has ordered a starter of their own (then their food stays with the mains), or
+  //  - the item has "withMains": true (the order said to bring it with the mains).
+  // "withStarters": true forces an item out with the starters.
+  function bareName(g) { return fold(String(g).replace(/\[[^\]]*\]/g, '')).trim(); }
+  function isKidsDish(dish) { return /\bkids?\b|\bkid'?s\b|child|bambin/.test(fold(dish)); }
+  function isChildName(g) { return /^(child|kid)\b/.test(bareName(g)); }
+  function moveKidsToStarters(b) {
+    if (!Array.isArray(b.courses)) return;
+    var startC = null, children = {}, hadStarter = {}, nameless = false;
+    b.courses.forEach(function (c) {
+      if (courseRank(c.course) === 1) { startC = startC || c; }
+      c.items.forEach(function (i) {
+        if (!Array.isArray(i.guests)) i.guests = [];
+        if (courseRank(c.course) === 1) {
+          i.guests.forEach(function (g) { hadStarter[bareName(g)] = true; });
+          if (!i.guests.length && isKidsDish(i.dish)) nameless = true;
+        }
+        if (courseRank(c.course) === 2 && isKidsDish(i.dish)) i.guests.forEach(function (g) { children[bareName(g)] = true; });
+        i.guests.forEach(function (g) { if (isChildName(g)) children[bareName(g)] = true; });
+      });
+    });
+    var moved = [];
+    b.courses.forEach(function (c) {
+      var r = courseRank(c.course);
+      if (r !== 2 && r !== 3) return;
+      var keep = [];
+      c.items.forEach(function (i) {
+        if (i.withMains) { keep.push(i); return; }
+        var kidsItem = isKidsDish(i.dish) || i.withStarters;
+        if (!i.guests.length) {
+          // No names: move a kids' main unless a nameless kids' starter shows they're eating a starter.
+          if (r === 2 && (i.withStarters || (kidsItem && !nameless))) moved.push(Object.assign({}, i, { kidsMoved: true }));
+          else keep.push(i);
+          return;
+        }
+        var go = [], stay = [];
+        i.guests.forEach(function (g) {
+          var n = bareName(g);
+          var child = i.withStarters || children[n] || (kidsItem && r === 2);
+          if (child && !hadStarter[n]) go.push(g); else stay.push(g);
+        });
+        if (!go.length) { keep.push(i); return; }
+        var per = i.qty === i.guests.length;
+        moved.push(Object.assign({}, i, { qty: per ? go.length : (stay.length ? go.length : i.qty), guests: go, kidsMoved: true }));
+        if (stay.length) keep.push(Object.assign({}, i, { qty: per ? stay.length : Math.max(i.qty - go.length, stay.length), guests: stay }));
+      });
+      c.items = keep;
+    });
+    if (!moved.length) return;
+    if (!startC) { startC = { course: 'Starters', items: [] }; b.courses.unshift(startC); }
+    startC.items = startC.items.concat(moved);
+    b.courses = b.courses.filter(function (c) { return c.items.length; });
+  }
   function loadData(isRefresh) {
     return fetch('preorders.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -656,6 +712,7 @@
         // Kitchen order: starters, mains, then sides (served with mains), then desserts.
         data.bookings.forEach(function (b) {
           if (!Array.isArray(b.courses)) return;
+          moveKidsToStarters(b);
           b.courses = b.courses.map(function (c, i) { return { c: c, i: i }; }).sort(function (a, z) {
             return courseRank(a.c.course) - courseRank(z.c.course) || a.i - z.i;
           }).map(function (x) { return x.c; });
