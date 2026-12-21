@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -9336,6 +9336,38 @@
                 "Anika"
               ],
               "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tbc-gerard-k",
+      "date": "2026-12-24",
+      "time": "TBC",
+      "guests": 4,
+      "name": "Gerard K.",
+      "alerts": [
+        "Gerard's son: allergic to soya, sesame, peanuts, peas, beans, lentils and chickpeas"
+      ],
+      "notes": [
+        "Arrival time was not in the email: check the diary.",
+        "Kitchen to check the tiramisu ingredients before the day. Jas thinks the cocoa powder contains soya; they are happy to have it without. She asked on 21 Dec for a reply on whether we can cater for him.",
+        "Only the tiramisu is pre-ordered. The number was not given, so 4 is assumed: confirm. Check the rest of the son's meal against his allergies too."
+      ],
+      "courses": [
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Tiramisu, no cocoa powder if it contains soya",
+              "guests": [
+                "#1",
+                "#2",
+                "#3",
+                "Gerard's son [MULTIPLE ALLERGIES]"
+              ]
             }
           ]
         }
