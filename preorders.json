@@ -8915,7 +8915,7 @@
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
-      "guests": 38,
+      "guests": 40,
       "name": "Jo P. (Bulleys)",
       "menu": "Christmas set menu",
       "alerts": [
@@ -8928,19 +8928,26 @@
       ],
       "notes": [
         "Booked 13:30 to 16:30, so the table is needed back by 16:30.",
-        "38 orders in so far. Paul B. and Oli B. are still to confirm, so it could be 40. Jo will send their choices.",
         "Lina ordered the normal cheesecake and says gluten is fine in it because she will share. Check with Jo that she is not the coeliac.",
         "Emma is lactose intolerant but chose the cheesecake. Check with Jo.",
         "\"Pasta\" on the form taken as the sausage pasta, as mushroom pasta is written separately. Please confirm with Jo.",
         "Brenda's crêpe, chicken and peppercorn sauce must have no onion, garlic, chives, leeks or shallots.",
         "Rich B. and Richard B. are two different guests, and so are Rich C. and Richard C.",
-        "Jo would like to pre-order wine for the tables. Gemma sent the wine list on 15 Dec; Jo's wine order is still to come.",
+        "Wine to have on the tables: 10 bottles house red, 5 bottles house white and 2 bottles Pinot Grigio Blush. If there are more than 5 tables, put 2 reds and 1 white on each (that needs more than 15 bottles, so check with Jo). Both Blush can start on one table. They will order more during the meal.",
         "No table plan. Gemma has asked for someone in the group to direct staff to each guest when the food comes out. Jo suggests Nafeesah, who can list who is on each table once everyone sits down. Guests will have place cards with their meal choice."
       ],
       "courses": [
         {
           "course": "Starters",
           "items": [
+            {
+              "qty": 1,
+              "dish": "Beef carpaccio (bresaola)",
+              "guests": [
+                "Paul B."
+              ],
+              "xmas": true
+            },
             {
               "qty": 8,
               "dish": "Breaded prawns",
@@ -8986,7 +8993,7 @@
               "xmas": true
             },
             {
-              "qty": 9,
+              "qty": 10,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Alessio",
@@ -8997,7 +9004,8 @@
                 "Kathryn",
                 "Lisa B.",
                 "Rod",
-                "Steven"
+                "Steven",
+                "Oli B."
               ],
               "xmas": true
             },
@@ -9041,7 +9049,7 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 15,
+              "qty": 16,
               "dish": "Chicken breast (peppercorn)",
               "guests": [
                 "Jonathan",
@@ -9058,7 +9066,8 @@
                 "Noel",
                 "Richard B.",
                 "Steve P.",
-                "Adriana"
+                "Adriana",
+                "Paul B."
               ],
               "xmas": true
             },
@@ -9122,6 +9131,14 @@
               "xmas": true
             },
             {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Oli B."
+              ],
+              "xmas": true
+            },
+            {
               "qty": 6,
               "dish": "Sausage pasta [CHECK]",
               "guests": [
@@ -9140,7 +9157,7 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 11,
+              "qty": 13,
               "dish": "Honeycomb cheesecake",
               "guests": [
                 "Sadie",
@@ -9153,7 +9170,9 @@
                 "Jake",
                 "Lisa F.H.",
                 "Rich C.",
-                "Will T."
+                "Will T.",
+                "Paul B.",
+                "Oli B."
               ],
               "xmas": true
             },
@@ -9214,6 +9233,11 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "21 Dec: Paul B. added. Beef carpaccio, chicken breast and cheesecake.",
+        "21 Dec: Oli B. confirmed and added. Mushroom crêpe, sausage pasta and cheesecake; now 40 guests.",
+        "21 Dec: Jo pre-ordered wine for the tables: 10 house red, 5 house white and 2 Pinot Grigio Blush."
       ]
     },
     {
