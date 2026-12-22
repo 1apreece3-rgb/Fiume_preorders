@@ -8997,7 +8997,7 @@
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
-      "guests": 40,
+      "guests": 39,
       "name": "Jo P. (Bulleys)",
       "menu": "Christmas set menu",
       "alerts": [
@@ -9076,7 +9076,7 @@
               "xmas": true
             },
             {
-              "qty": 10,
+              "qty": 9,
               "dish": "Mushroom crêpe (crespella)",
               "guests": [
                 "Alessio",
@@ -9085,7 +9085,6 @@
                 "Dave",
                 "Gurmit",
                 "Kathryn",
-                "Lisa B.",
                 "Rod",
                 "Steven",
                 "Oli B."
@@ -9181,7 +9180,7 @@
               "xmas": true
             },
             {
-              "qty": 9,
+              "qty": 8,
               "dish": "Salmon fillet",
               "guests": [
                 "Ecaterina",
@@ -9191,7 +9190,6 @@
                 "Alessio",
                 "Ange",
                 "Gurmit",
-                "Lisa B.",
                 "Gill"
               ],
               "xmas": true
@@ -9240,14 +9238,13 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 13,
+              "qty": 12,
               "dish": "Honeycomb cheesecake",
               "guests": [
                 "Sadie",
                 "Nafeesah",
                 "Rich B.",
                 "Gurmit",
-                "Lisa B.",
                 "Rod",
                 "Steven",
                 "Jake",
@@ -9320,7 +9317,8 @@
       "changes": [
         "21 Dec: Paul B. added. Beef carpaccio, chicken breast and cheesecake.",
         "21 Dec: Oli B. confirmed and added. Mushroom crêpe, sausage pasta and cheesecake; now 40 guests.",
-        "21 Dec: Jo pre-ordered wine for the tables: 10 house red, 5 house white and 2 Pinot Grigio Blush."
+        "21 Dec: Jo pre-ordered wine for the tables: 10 house red, 5 house white and 2 Pinot Grigio Blush.",
+        "22 Dec: Lisa B. cancelled as she is unwell. Removed her mushroom crêpe, salmon fillet and cheesecake; now 39 guests."
       ]
     },
     {
