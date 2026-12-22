@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -9360,6 +9360,110 @@
                 "Anika"
               ],
               "xmas": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-1330-carrie-j",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "guests": 12,
+      "name": "Carrie J. (family birthday)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Table needed back by 16:00.",
+        "Gemma asked for a pre-order off the Christmas set menu (children excluded), but Carrie has ordered from the à la carte menu. Check with Carrie if needed.",
+        "Bread and olives (2) and calamari (1) are starters for the table to share. Linda and David share an antipasto per due, then each have calamari as their main. Nobody else has their own starter.",
+        "Carrie says she dropped her card details in on Saturday 19 Dec: check the booking is secured."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Antipasto per due (shared)",
+              "guests": [
+                "Linda + David"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Bread selection and olives, for the table",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Calamari fritti, for the table",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Calamari fritti, as a main",
+              "guests": [
+                "Linda",
+                "David"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Kids margherita pizza",
+              "guests": [
+                "Emilia",
+                "Bela"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Kids pepperoni pizza",
+              "guests": [
+                "Edward",
+                "Tommy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Mike"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "John"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": [
+                "Andy"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Terri",
+                "Carrie"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Josie"
+              ]
             }
           ]
         }
