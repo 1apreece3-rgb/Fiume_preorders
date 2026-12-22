@@ -8912,6 +8912,88 @@
       ]
     },
     {
+      "id": "2026-12-22-1730-luke-c",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "guests": 14,
+      "name": "Luke C.",
+      "menu": "À la carte",
+      "guestsLabel": "items",
+      "alerts": [],
+      "notes": [
+        "Takeaway for collection at 17:30 tonight, Tuesday 22 December, for Lucy's mum's birthday.",
+        "\"Sienna special\" is not a dish name we recognise: check what Luke means.",
+        "Luke asked for the order to be confirmed by email."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo fritto",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Pasta alla Norma",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta alla pugliese",
+              "guests": []
+            },
+            {
+              "qty": 2,
+              "dish": "Pollo al dolcelatte",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Sea bass (branzino al vino bianco)",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Sienna special [CHECK]",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Patate al forno",
+              "guests": []
+            },
+            {
+              "qty": 2,
+              "dish": "Pizza all'aglio (garlic bread), with cheese",
+              "guests": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
@@ -9481,7 +9563,7 @@
       ],
       "notes": [
         "Arrival time was not in the email: check the diary.",
-        "Gemma has checked the tiramisu: none of the son's allergens are in it and the cocoa powder is fine, but the biscuits may contain traces of nuts and the dessert fridge has a cross-contamination risk. Waiting for Jas to confirm it is suitable for him.",
+        "Tiramisu with cocoa as normal is fine for the son: Jas accepted that the biscuits may contain traces of nuts and the dessert fridge has a cross-contamination risk. They will have him try a little first.",
         "Only the tiramisu is pre-ordered. The number was not given, so 4 is assumed: confirm. Check the rest of the son's meal against his allergies too."
       ],
       "courses": [
@@ -9502,7 +9584,8 @@
         }
       ],
       "changes": [
-        "22 Dec: Gemma confirmed the cocoa powder has none of the son's allergens, so the tiramisu can have cocoa as normal. She warned the biscuits may contain traces of nuts; waiting for Jas to reply."
+        "22 Dec: Gemma confirmed the cocoa powder has none of the son's allergens, so the tiramisu can have cocoa as normal. She warned the biscuits may contain traces of nuts; waiting for Jas to reply.",
+        "22 Dec: Jas confirmed the tiramisu is suitable for her son, accepting the nut trace and cross-contamination risk. He will try a little first."
       ]
     },
     {
