@@ -8934,7 +8934,8 @@
         "Brenda's crêpe, chicken and peppercorn sauce must have no onion, garlic, chives, leeks or shallots.",
         "Rich B. and Richard B. are two different guests, and so are Rich C. and Richard C.",
         "Wine to have on the tables: 10 bottles house red, 5 bottles house white and 2 bottles Pinot Grigio Blush. If there are more than 5 tables, put 2 reds and 1 white on each (that needs more than 15 bottles, so check with Jo). Both Blush can start on one table. They will order more during the meal.",
-        "No table plan. Gemma has asked for someone in the group to direct staff to each guest when the food comes out. Jo suggests Nafeesah, who can list who is on each table once everyone sits down. Guests will have place cards with their meal choice."
+        "No table plan. Gemma has asked for someone in the group to direct staff to each guest when the food comes out. Jo suggests Nafeesah, who can list who is on each table once everyone sits down. Guests will have place cards with their meal choice.",
+        "All drinks go on the one bill (Jo confirmed 22 Dec)."
       ],
       "courses": [
         {
@@ -9375,7 +9376,7 @@
       "alerts": [],
       "notes": [
         "Table needed back by 16:00.",
-        "Gemma asked for a pre-order off the Christmas set menu (children excluded), but Carrie has ordered from the à la carte menu. Check with Carrie if needed.",
+        "Ordered from the à la carte menu; Gemma accepted the pre-order on 22 Dec.",
         "Bread and olives (2) and calamari (1) are starters for the table to share. Linda and David share an antipasto per due, then each have calamari as their main. Nobody else has their own starter.",
         "Carrie says she dropped her card details in on Saturday 19 Dec: check the booking is secured."
       ],
@@ -9480,7 +9481,7 @@
       ],
       "notes": [
         "Arrival time was not in the email: check the diary.",
-        "Kitchen to check the tiramisu ingredients before the day. Jas thinks the cocoa powder contains soya; they are happy to have it without. She asked on 21 Dec for a reply on whether we can cater for him.",
+        "Gemma has checked the tiramisu: none of the son's allergens are in it and the cocoa powder is fine, but the biscuits may contain traces of nuts and the dessert fridge has a cross-contamination risk. Waiting for Jas to confirm it is suitable for him.",
         "Only the tiramisu is pre-ordered. The number was not given, so 4 is assumed: confirm. Check the rest of the son's meal against his allergies too."
       ],
       "courses": [
@@ -9489,7 +9490,7 @@
           "items": [
             {
               "qty": 4,
-              "dish": "Tiramisu, no cocoa powder if it contains soya",
+              "dish": "Tiramisu",
               "guests": [
                 "#1",
                 "#2",
@@ -9499,6 +9500,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "22 Dec: Gemma confirmed the cocoa powder has none of the son's allergens, so the tiramisu can have cocoa as normal. She warned the biscuits may contain traces of nuts; waiting for Jas to reply."
       ]
     },
     {
