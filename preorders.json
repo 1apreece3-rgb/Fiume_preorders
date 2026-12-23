@@ -8994,6 +8994,176 @@
       ]
     },
     {
+      "id": "2026-12-23-1300-kelly",
+      "date": "2026-12-23",
+      "time": "13:00",
+      "guests": 8,
+      "name": "Kelly",
+      "menu": "Christmas set menu and à la carte",
+      "alerts": [
+        "Mon: nut allergy",
+        "Elaine: vegan"
+      ],
+      "notes": [
+        "6 of the 8 are on the set menu. Taken as Rob, Stew, Dave, Ryan, Mon and Kelly, who each have 3 courses off it. Gill (no starter) and Elaine (vegan) taken as à la carte: check before billing.",
+        "Mon has a nut allergy: check the bruschetta, sausage pasta and profiteroles are all safe, including traces.",
+        "Elaine's vegan starter and dessert are not named on the form: check what she is having. Make sure the spaghetti con verdure is fully vegan.",
+        "Rob gave no cooking for his fillet steak: ask him (house default is medium rare).",
+        "All 4 fillet steaks have chips instead of mash."
+      ],
+      "photos": [
+        "photos/2026-12-23-1300-kelly-1.jpg",
+        "photos/2026-12-23-1300-kelly-2.jpg"
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 4,
+              "dish": "Bruschetta",
+              "guests": [
+                "Rob",
+                "Dave",
+                "Mon [NUT ALLERGY]",
+                "Kelly"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Stew"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Pulled pork arancini, no cranberry sauce",
+              "guests": [
+                "Ryan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Vegan starter (check which)",
+              "guests": [
+                "Elaine [VEGAN]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken breast (peppercorn)",
+              "guests": [
+                "Stew"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak, chips instead of mash (check cooking)",
+              "guests": [
+                "Rob"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (medium rare), chips instead of mash",
+              "guests": [
+                "Ryan"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (well done), chips instead of mash",
+              "guests": [
+                "Dave"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Fillet steak (well done), chips instead of mash",
+              "guests": [
+                "Gill"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Salmon fillet",
+              "guests": [
+                "Kelly"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage pasta",
+              "guests": [
+                "Mon [NUT ALLERGY]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Spaghetti con verdure (vegan)",
+              "guests": [
+                "Elaine [VEGAN]"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Profiteroles",
+              "guests": [
+                "Stew",
+                "Ryan",
+                "Mon [NUT ALLERGY]"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 3,
+              "dish": "Tiramisu",
+              "guests": [
+                "Rob",
+                "Dave",
+                "Kelly"
+              ],
+              "xmas": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Gill"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Vegan dessert (check which)",
+              "guests": [
+                "Elaine [VEGAN]"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-1330-jo-p",
       "date": "2026-12-23",
       "time": "13:30",
