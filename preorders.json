@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -9755,6 +9755,42 @@
         "22 Dec: Gemma confirmed the cocoa powder has none of the son's allergens, so the tiramisu can have cocoa as normal. She warned the biscuits may contain traces of nuts; waiting for Jas to reply.",
         "22 Dec: Jas confirmed the tiramisu is suitable for her son, accepting the nut trace and cross-contamination risk. He will try a little first."
       ]
+    },
+    {
+      "id": "2026-12-29-1800-karen-f",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "guests": 5,
+      "name": "Karen F.",
+      "menu": "À la carte",
+      "guestsLabel": "items",
+      "alerts": [
+        "Aubergine parmigiana: gluten free"
+      ],
+      "notes": [
+        "Takeaway for collection at 18:00 on Tuesday 29 December.",
+        "The 4 lasagnas are 9-inch.",
+        "Order given by Adam on 26 Dec."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Aubergine parmigiana (GF)",
+              "guests": []
+            },
+            {
+              "qty": 4,
+              "dish": "Lasagna al forno, 9-inch",
+              "guests": []
+            }
+          ]
+        }
+      ],
+      "highlight": "🛍️ Takeaway · collection, not dine-in",
+      "highlightColor": "green"
     },
     {
       "id": "2026-12-31-1930-ron-t",
