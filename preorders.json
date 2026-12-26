@@ -9793,6 +9793,191 @@
       "highlightColor": "green"
     },
     {
+      "id": "2026-12-31-1645-hana-c",
+      "date": "2026-12-31",
+      "time": "16:45",
+      "guests": 13,
+      "name": "Hana C.",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Table needed back by 19:30.",
+        "Ordered from the à la carte menu; deposit paid (confirmed by Gemma on 25 Nov).",
+        "One person dropped out before the pre-order was sent, so 13 guests, not 14.",
+        "Taken from the corrected sheet Hana sent on 26 Dec (her first email that evening had the wrong one).",
+        "Ash has no starter. Hana and Amy have garlic bread pizza as a side."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Crostini toscani",
+              "guests": [
+                "Ryan D."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Amy"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Liam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Lauren P."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Lauren C."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Polpette della nonna",
+              "guests": [
+                "Dave"
+              ]
+            },
+            {
+              "qty": 6,
+              "dish": "Pulled pork arancini",
+              "guests": [
+                "Hana",
+                "Blake",
+                "Emma",
+                "Ryan B.",
+                "Joel",
+                "Sarge"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Pasta alla bolognese",
+              "guests": [
+                "Dave",
+                "Ash",
+                "Ryan D."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con agnello brasato",
+              "guests": [
+                "Joel"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": [
+                "Blake",
+                "Sarge"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta del maresciallo",
+              "guests": [
+                "Hana"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Amy",
+                "Lauren P."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta salsiccia e gorgonzola, no mushrooms",
+              "guests": [
+                "Emma"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza Lucana, with parmesan and truffle dip",
+              "guests": [
+                "Lauren C."
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza sorpresa",
+              "guests": [
+                "Liam"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Rib eye funghi (medium rare)",
+              "guests": [
+                "Ryan B."
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Lauren C.",
+                "Dave",
+                "Liam"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Tiramisu",
+              "guests": [
+                "Blake",
+                "Ryan B.",
+                "Ash"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Pizza all'aglio (garlic bread)",
+              "guests": [
+                "Hana",
+                "Amy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-1930-ron-t",
       "date": "2026-12-31",
       "time": "19:30",
