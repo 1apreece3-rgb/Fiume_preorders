@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -9793,6 +9793,82 @@
       "highlightColor": "green"
     },
     {
+      "id": "2026-12-31-1700-rachael-c",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "guests": 9,
+      "name": "Rachael C.",
+      "menu": "À la carte",
+      "guestsLabel": "items",
+      "alerts": [
+        "Pasta alla bolognese: made with spaghetti for a special diet (check if both)"
+      ],
+      "notes": [
+        "Takeaway for collection at 17:00 on Thursday 31 December.",
+        "Ordered and paid online on 26 Dec (order #1871897142, £95.30).",
+        "Includes a Fiume Feast: 2 pastas (bolognese, salsiccia piccante), 1 margherita pizza, fries and a Biscoff cheesecake.",
+        "Customer asked for the bolognese to be done with spaghetti for her sister's special diet.",
+        "Her email on 26 Dec mentioned food for 5 adults and 2 children."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Pasta alla bolognese, spaghetti",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo alla cacciatora",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Fries",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Patate al forno",
+              "guests": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-1645-hana-c",
       "date": "2026-12-31",
       "time": "16:45",
@@ -9805,7 +9881,8 @@
         "Ordered from the à la carte menu; deposit paid (confirmed by Gemma on 25 Nov).",
         "One person dropped out before the pre-order was sent, so 13 guests, not 14.",
         "Taken from the corrected sheet Hana sent on 26 Dec (her first email that evening had the wrong one).",
-        "Ash has no starter. Hana and Amy have garlic bread pizza as a side."
+        "Ash has no starter. Hana and Amy have garlic bread pizza as a side.",
+        "Only 6 desserts pre-ordered; the other 7 guests chose no dessert."
       ],
       "courses": [
         {
