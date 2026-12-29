@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -10168,6 +10168,147 @@
                 "Mary",
                 "Bob",
                 "Lesley"
+              ],
+              "nye": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-1500-jo-r",
+      "date": "2026-12-31",
+      "time": "15:00",
+      "guests": 12,
+      "name": "Jo R.",
+      "menu": "New Year's Eve set menu",
+      "alerts": [],
+      "notes": [
+        "Alex's starter, main and dessert are still to be confirmed (TBA on the form).",
+        "Angie has only a main: starter and dessert were left blank on the form, so check with Jo.",
+        "Laura does not want a dessert.",
+        "Menu not stated on the form; taken as the New Year's Eve set menu because every dish is on it. Please confirm, as the sitting is at 15:00.",
+        "Mike wrote \"Chicken\" (taken as the stuffed chicken breast) and Tony wrote \"Cheesecake\" (taken as the strawberry cheesecake).",
+        "No allergies, side dishes or special requests were written on the form."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Arancini (four-cheese and truffle)",
+              "guests": [
+                "Laura"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 3,
+              "dish": "Breaded fried prawns",
+              "guests": [
+                "Darcey",
+                "Tom",
+                "Tony"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 4,
+              "dish": "Fiume sharing platter",
+              "guests": [
+                "Henry",
+                "Angel",
+                "Suzi",
+                "Paul"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Liver pâté",
+              "guests": [
+                "Jo",
+                "Mike"
+              ],
+              "nye": true
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 6,
+              "dish": "Grilled salmon fillet",
+              "guests": [
+                "Jo",
+                "Darcey",
+                "Angie",
+                "Suzi",
+                "Tony",
+                "Paul"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Sausage and nduja pasta",
+              "guests": [
+                "Henry",
+                "Angel"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Stuffed chicken breast",
+              "guests": [
+                "Mike",
+                "Tom"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 1,
+              "dish": "Tagliatelle with Marsala and mushroom",
+              "guests": [
+                "Laura"
+              ],
+              "nye": true
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Profiteroles",
+              "guests": [
+                "Mike",
+                "Angel",
+                "Darcey",
+                "Tom",
+                "Suzi"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Strawberry cheesecake",
+              "guests": [
+                "Henry",
+                "Tony"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Jo",
+                "Paul"
               ],
               "nye": true
             }
