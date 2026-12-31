@@ -9937,7 +9937,7 @@
       "id": "2026-12-31-1645-hana-c",
       "date": "2026-12-31",
       "time": "16:45",
-      "guests": 13,
+      "guests": 12,
       "name": "Hana C.",
       "menu": "À la carte",
       "alerts": [],
@@ -9946,8 +9946,8 @@
         "Ordered from the à la carte menu; deposit paid (confirmed by Gemma on 25 Nov).",
         "One person dropped out before the pre-order was sent, so 13 guests, not 14.",
         "Taken from the corrected sheet Hana sent on 26 Dec (her first email that evening had the wrong one).",
-        "Ash has no starter. Hana and Amy have garlic bread pizza as a side.",
-        "Only 6 desserts pre-ordered; the other 7 guests chose no dessert."
+        "Hana and Amy have garlic bread pizza as a side.",
+        "Only 5 desserts pre-ordered; the other 7 guests chose no dessert."
       ],
       "courses": [
         {
@@ -10013,11 +10013,10 @@
           "course": "Mains",
           "items": [
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Pasta alla bolognese",
               "guests": [
                 "Dave",
-                "Ash",
                 "Ryan D."
               ]
             },
@@ -10094,12 +10093,11 @@
               ]
             },
             {
-              "qty": 3,
+              "qty": 2,
               "dish": "Tiramisu",
               "guests": [
                 "Blake",
-                "Ryan B.",
-                "Ash"
+                "Ryan B."
               ]
             }
           ]
@@ -10117,6 +10115,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "31 Dec: Ash is not coming. Removed his pasta alla bolognese and tiramisu; now 12 guests."
       ]
     },
     {
