@@ -10309,15 +10309,12 @@
       "id": "2026-12-31-1930-ron-t",
       "date": "2026-12-31",
       "time": "19:30",
-      "guests": 7,
+      "guests": 5,
       "name": "Ron T.",
       "menu": "New Year's Eve set menu",
-      "alerts": [
-        "Marg: no potato (check)"
-      ],
+      "alerts": [],
       "notes": [
         "New Year's Eve set menu, £62.50 a head. Ron's fillet of beef has a £7.50 supplement.",
-        "Marg's chicken comes with mash, so leave it off. \"No\" is underlined three times on the sheet: check whether it is an allergy.",
         "Lesley is having the arancini starter as her main, served with the mains.",
         "The £40 a head deposit had not been paid on 3 Dec. Check it has been paid."
       ],
@@ -10329,11 +10326,9 @@
           "course": "Starters",
           "items": [
             {
-              "qty": 6,
+              "qty": 4,
               "dish": "Breaded fried prawns",
               "guests": [
-                "Marg",
-                "Ed",
                 "Mary",
                 "Bob",
                 "Lesley",
@@ -10379,22 +10374,6 @@
                 "Ron"
               ],
               "nye": true
-            },
-            {
-              "qty": 1,
-              "dish": "Stuffed chicken breast",
-              "guests": [
-                "Ed"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 1,
-              "dish": "Stuffed chicken breast, no potato",
-              "guests": [
-                "Marg"
-              ],
-              "nye": true
             }
           ]
         },
@@ -10402,19 +10381,17 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 2,
+              "qty": 1,
               "dish": "Profiteroles",
               "guests": [
-                "Ed",
                 "Ron"
               ],
               "nye": true
             },
             {
-              "qty": 5,
+              "qty": 4,
               "dish": "Tiramisu",
               "guests": [
-                "Marg",
                 "Annie",
                 "Mary",
                 "Bob",
@@ -10424,6 +10401,9 @@
             }
           ]
         }
+      ],
+      "changes": [
+        "31 Dec: Ed and Marg are not here. Removed their prawns, stuffed chicken, profiteroles and tiramisu; now 5 guests."
       ]
     },
     {
