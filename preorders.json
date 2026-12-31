@@ -9793,51 +9793,106 @@
       "highlightColor": "green"
     },
     {
-      "id": "2026-12-31-1700-rachael-c",
+      "id": "2026-12-31-1500-jo-r",
       "date": "2026-12-31",
-      "time": "17:00",
-      "guests": 9,
-      "name": "Rachael C.",
-      "menu": "À la carte",
-      "guestsLabel": "items",
-      "alerts": [
-        "Pasta alla bolognese: made with spaghetti for a special diet (check if both)"
-      ],
+      "time": "15:00",
+      "guests": 12,
+      "name": "Jo R.",
+      "menu": "New Year's Eve set menu",
+      "alerts": [],
       "notes": [
-        "Takeaway for collection at 17:00 on Thursday 31 December.",
-        "Ordered and paid online on 26 Dec (order #1871897142, £95.30).",
-        "Includes a Fiume Feast: 2 pastas (bolognese, salsiccia piccante), 1 margherita pizza, fries and a Biscoff cheesecake.",
-        "Customer asked for the bolognese to be done with spaghetti for her sister's special diet.",
-        "Her email on 26 Dec mentioned food for 5 adults and 2 children."
+        "Alex's starter, main and dessert are still to be confirmed (TBA on the form).",
+        "Angie has only a main: starter and dessert were left blank on the form, so check with Jo.",
+        "Laura does not want a dessert.",
+        "Menu not stated on the form; taken as the New Year's Eve set menu because every dish is on it. Please confirm, as the sitting is at 15:00.",
+        "Mike wrote \"Chicken\" (taken as the stuffed chicken breast) and Tony wrote \"Cheesecake\" (taken as the strawberry cheesecake).",
+        "No allergies, side dishes or special requests were written on the form."
       ],
       "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Arancini (four-cheese and truffle)",
+              "guests": [
+                "Laura"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 3,
+              "dish": "Breaded fried prawns",
+              "guests": [
+                "Darcey",
+                "Tom",
+                "Tony"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 4,
+              "dish": "Fiume sharing platter",
+              "guests": [
+                "Henry",
+                "Angel",
+                "Suzi",
+                "Paul"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Liver pâté",
+              "guests": [
+                "Jo",
+                "Mike"
+              ],
+              "nye": true
+            }
+          ]
+        },
         {
           "course": "Mains",
           "items": [
             {
+              "qty": 6,
+              "dish": "Grilled salmon fillet",
+              "guests": [
+                "Jo",
+                "Darcey",
+                "Angie",
+                "Suzi",
+                "Tony",
+                "Paul"
+              ],
+              "nye": true
+            },
+            {
               "qty": 2,
-              "dish": "Pasta alla bolognese, spaghetti",
-              "guests": []
+              "dish": "Sausage and nduja pasta",
+              "guests": [
+                "Henry",
+                "Angel"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Stuffed chicken breast",
+              "guests": [
+                "Mike",
+                "Tom"
+              ],
+              "nye": true
             },
             {
               "qty": 1,
-              "dish": "Pasta con salsiccia piccante",
-              "guests": []
-            },
-            {
-              "qty": 1,
-              "dish": "Pasta pollo Alfredo",
-              "guests": []
-            },
-            {
-              "qty": 1,
-              "dish": "Pizza margherita",
-              "guests": []
-            },
-            {
-              "qty": 1,
-              "dish": "Pollo alla cacciatora",
-              "guests": []
+              "dish": "Tagliatelle with Marsala and mushroom",
+              "guests": [
+                "Laura"
+              ],
+              "nye": true
             }
           ]
         },
@@ -9845,30 +9900,38 @@
           "course": "Desserts",
           "items": [
             {
-              "qty": 1,
-              "dish": "Biscoff cheesecake",
-              "guests": []
-            }
-          ]
-        },
-        {
-          "course": "Sides and extras",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Fries",
-              "guests": []
+              "qty": 5,
+              "dish": "Profiteroles",
+              "guests": [
+                "Mike",
+                "Angel",
+                "Darcey",
+                "Tom",
+                "Suzi"
+              ],
+              "nye": true
             },
             {
-              "qty": 1,
-              "dish": "Patate al forno",
-              "guests": []
+              "qty": 2,
+              "dish": "Strawberry cheesecake",
+              "guests": [
+                "Henry",
+                "Tony"
+              ],
+              "nye": true
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Jo",
+                "Paul"
+              ],
+              "nye": true
             }
           ]
         }
-      ],
-      "highlight": "🛍️ Takeaway · collection, not dine-in",
-      "highlightColor": "green"
+      ]
     },
     {
       "id": "2026-12-31-1645-hana-c",
@@ -10057,6 +10120,192 @@
       ]
     },
     {
+      "id": "2026-12-31-1700-rachael-c",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "guests": 9,
+      "name": "Rachael C.",
+      "menu": "À la carte",
+      "guestsLabel": "items",
+      "alerts": [
+        "Pasta alla bolognese: made with spaghetti for a special diet (check if both)"
+      ],
+      "notes": [
+        "Takeaway for collection at 17:00 on Thursday 31 December.",
+        "Ordered and paid online on 26 Dec (order #1871897142, £95.30).",
+        "Includes a Fiume Feast: 2 pastas (bolognese, salsiccia piccante), 1 margherita pizza, fries and a Biscoff cheesecake.",
+        "Customer asked for the bolognese to be done with spaghetti for her sister's special diet.",
+        "Her email on 26 Dec mentioned food for 5 adults and 2 children."
+      ],
+      "courses": [
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Pasta alla bolognese, spaghetti",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta con salsiccia piccante",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pasta pollo Alfredo",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo alla cacciatora",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Biscoff cheesecake",
+              "guests": []
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Fries",
+              "guests": []
+            },
+            {
+              "qty": 1,
+              "dish": "Patate al forno",
+              "guests": []
+            }
+          ]
+        }
+      ],
+      "highlight": "🛍️ Takeaway · collection, not dine-in",
+      "highlightColor": "green"
+    },
+    {
+      "id": "2026-12-31-1830-francesca-p",
+      "date": "2026-12-31",
+      "time": "18:30",
+      "guests": 5,
+      "guestsLabel": "guests + 2 babies",
+      "name": "Francesca P.",
+      "menu": "New Year's Eve set menu",
+      "alerts": [],
+      "notes": [
+        "4 adults and Dylan (child) ordering. The 2 babies share their parents' food, no meals.",
+        "Booked as 5 adults, but only 4 adult orders came in. Check if a 5th adult is ordering on the night.",
+        "Beth's fillet of beef has the £7.50 supplement.",
+        "Dylan's starter \"pillows\" is from the children's menu: check which dish."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 3,
+              "dish": "Breaded fried prawns",
+              "guests": [
+                "Jordan",
+                "Frankie",
+                "Scott"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Liver pâté",
+              "guests": [
+                "Beth"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pillows (child) [CHECK]",
+              "guests": [
+                "Dylan (child)"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Chicken goujons (child)",
+              "guests": [
+                "Dylan (child)"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Grilled salmon fillet",
+              "guests": [
+                "Frankie",
+                "Scott"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Prime fillet of beef (medium rare)",
+              "guests": [
+                "Beth"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Sausage and nduja pasta",
+              "guests": [
+                "Jordan"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Ice cream (child)",
+              "guests": [
+                "Dylan (child)"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Profiteroles",
+              "guests": [
+                "Jordan",
+                "Scott"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Tiramisu",
+              "guests": [
+                "Frankie",
+                "Beth"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-1930-ron-t",
       "date": "2026-12-31",
       "time": "19:30",
@@ -10170,147 +10419,6 @@
                 "Mary",
                 "Bob",
                 "Lesley"
-              ],
-              "nye": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-1500-jo-r",
-      "date": "2026-12-31",
-      "time": "15:00",
-      "guests": 12,
-      "name": "Jo R.",
-      "menu": "New Year's Eve set menu",
-      "alerts": [],
-      "notes": [
-        "Alex's starter, main and dessert are still to be confirmed (TBA on the form).",
-        "Angie has only a main: starter and dessert were left blank on the form, so check with Jo.",
-        "Laura does not want a dessert.",
-        "Menu not stated on the form; taken as the New Year's Eve set menu because every dish is on it. Please confirm, as the sitting is at 15:00.",
-        "Mike wrote \"Chicken\" (taken as the stuffed chicken breast) and Tony wrote \"Cheesecake\" (taken as the strawberry cheesecake).",
-        "No allergies, side dishes or special requests were written on the form."
-      ],
-      "courses": [
-        {
-          "course": "Starters",
-          "items": [
-            {
-              "qty": 1,
-              "dish": "Arancini (four-cheese and truffle)",
-              "guests": [
-                "Laura"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 3,
-              "dish": "Breaded fried prawns",
-              "guests": [
-                "Darcey",
-                "Tom",
-                "Tony"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 4,
-              "dish": "Fiume sharing platter",
-              "guests": [
-                "Henry",
-                "Angel",
-                "Suzi",
-                "Paul"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 2,
-              "dish": "Liver pâté",
-              "guests": [
-                "Jo",
-                "Mike"
-              ],
-              "nye": true
-            }
-          ]
-        },
-        {
-          "course": "Mains",
-          "items": [
-            {
-              "qty": 6,
-              "dish": "Grilled salmon fillet",
-              "guests": [
-                "Jo",
-                "Darcey",
-                "Angie",
-                "Suzi",
-                "Tony",
-                "Paul"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 2,
-              "dish": "Sausage and nduja pasta",
-              "guests": [
-                "Henry",
-                "Angel"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 2,
-              "dish": "Stuffed chicken breast",
-              "guests": [
-                "Mike",
-                "Tom"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 1,
-              "dish": "Tagliatelle with Marsala and mushroom",
-              "guests": [
-                "Laura"
-              ],
-              "nye": true
-            }
-          ]
-        },
-        {
-          "course": "Desserts",
-          "items": [
-            {
-              "qty": 5,
-              "dish": "Profiteroles",
-              "guests": [
-                "Mike",
-                "Angel",
-                "Darcey",
-                "Tom",
-                "Suzi"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 2,
-              "dish": "Strawberry cheesecake",
-              "guests": [
-                "Henry",
-                "Tony"
-              ],
-              "nye": true
-            },
-            {
-              "qty": 2,
-              "dish": "Tiramisu",
-              "guests": [
-                "Jo",
-                "Paul"
               ],
               "nye": true
             }
