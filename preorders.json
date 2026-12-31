@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "bookings": [
     {
       "id": "2026-11-25-2230-test-order",
@@ -10313,6 +10313,290 @@
                 "Paul"
               ],
               "nye": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-2000-jessica-d",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "guests": 26,
+      "name": "Jessica D. (Jovaan's 25th birthday)",
+      "menu": "À la carte",
+      "alerts": [],
+      "notes": [
+        "Surprise 25th birthday for Jovaan. Seated in the lounge area, from 8pm.",
+        "Booked for 25, but the pre-order lists 25 guests plus Jovaan, so 26. Check numbers with Jessica.",
+        "Jovaan (birthday boy) orders on the day, as agreed; he is not in the pre-order.",
+        "Gregory and Kapryce want their steaks medium. All other steaks medium rare.",
+        "Mains: 25 pre-ordered plus Jovaan's on the day.",
+        "Sensi and Kaden chose \"Crêpe\" for dessert without saying which; check the filling.",
+        "18 starters: Gee Gee, Gregory, Sensi, Nahid, Char and Kavae have no starter. Only 9 desserts pre-ordered."
+      ],
+      "courses": [
+        {
+          "course": "Starters",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Bread selection and olives",
+              "guests": [
+                "Yvonne"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Bruschetta",
+              "guests": [
+                "Ali"
+              ]
+            },
+            {
+              "qty": 7,
+              "dish": "Calamari fritti",
+              "guests": [
+                "Kaden",
+                "Austin",
+                "Morgz",
+                "Kapryce",
+                "Aminah",
+                "Jaiden",
+                "Marnooo"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Insalata noci, barbabietola e caprino",
+              "guests": [
+                "Keysha",
+                "Tarah"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Mozzarella caprese",
+              "guests": [
+                "Rueben"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Mushroom crêpe (crespella)",
+              "guests": [
+                "Saffron",
+                "Lauren"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Pollo fritto",
+              "guests": [
+                "Daniel",
+                "Elle",
+                "Jenno",
+                "Jess"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Mains",
+          "items": [
+            {
+              "qty": 1,
+              "dish": "Filetto ai funghi (medium)",
+              "guests": [
+                "Kapryce"
+              ]
+            },
+            {
+              "qty": 3,
+              "dish": "Filetto dolcelatte (medium rare)",
+              "guests": [
+                "Keysha",
+                "Aminah",
+                "Jenno"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Flambé di gamberoni",
+              "guests": [
+                "Jaiden"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Lasagna al forno",
+              "guests": [
+                "Elle",
+                "Lauren"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta con agnello brasato",
+              "guests": [
+                "Daniel",
+                "Char"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta gamberi piccante",
+              "guests": [
+                "Sensi",
+                "Austin"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Pasta pollo Alfredo",
+              "guests": [
+                "Kaden",
+                "Rueben"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita",
+              "guests": [
+                "Marnooo"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pizza margherita, with BBQ mayo",
+              "guests": [
+                "Morgz"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Pollo al dolcelatte",
+              "guests": [
+                "Yvonne"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Rib eye funghi (medium)",
+              "guests": [
+                "Gregory"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Rib eye funghi (medium rare)",
+              "guests": [
+                "Mario"
+              ]
+            },
+            {
+              "qty": 4,
+              "dish": "Salmone in crosta",
+              "guests": [
+                "Tarah",
+                "Saffron",
+                "Ali",
+                "Kavae"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Scaloppina ai funghi",
+              "guests": [
+                "Nahid",
+                "Jess"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Sea bass (branzino al vino bianco)",
+              "guests": [
+                "Gee Gee"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Desserts",
+          "items": [
+            {
+              "qty": 2,
+              "dish": "Biscoff cheesecake",
+              "guests": [
+                "Gee Gee",
+                "Nahid"
+              ]
+            },
+            {
+              "qty": 2,
+              "dish": "Crêpe [CHECK]",
+              "guests": [
+                "Sensi",
+                "Kaden"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Gelato affogato",
+              "guests": [
+                "Gregory"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Honeycomb cheesecake",
+              "guests": [
+                "Char"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Nutella crêpe",
+              "guests": [
+                "Kavae"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Profiteroles",
+              "guests": [
+                "Mario"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Tiramisu",
+              "guests": [
+                "Jess"
+              ]
+            }
+          ]
+        },
+        {
+          "course": "Sides and extras",
+          "items": [
+            {
+              "qty": 5,
+              "dish": "Fries",
+              "guests": [
+                "Gee Gee",
+                "Gregory",
+                "Mario",
+                "Jaiden",
+                "Marnooo"
+              ]
+            },
+            {
+              "qty": 1,
+              "dish": "Verdure miste",
+              "guests": [
+                "Yvonne"
+              ]
             }
           ]
         }
